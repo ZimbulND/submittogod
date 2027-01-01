@@ -58,3 +58,30 @@ assert.equal(calculated.results['F009-33C'].actual.total,13110);
 for(const id of ['A38-01-P','A38-02-P','A38-03-P','A38-04-P'])assert.equal(findings.find(f=>f.id===id).status,'pending');
 assert.equal(new Set(findings.map(f=>f.id)).size,findings.length);
 console.log('Full register checks passed; source hashes, continuation rules, exact division, mismatch and incomplete-scan handling verified.');
+
+// Visitor examples use the same published AEV data and fixed constructions; they never
+// substitute a known result for the source read. All complete technical findings remain.
+(async()=>{
+  const getDoc=async path=>{assert.ok(fixtures[path],path);return doc(fixtures[path]);};
+  const corpus=await core.readCorpus(getDoc);
+  assert.equal(corpus.length,114);
+  assert.deepEqual(corpus.map(r=>r.groups),rows.map(r=>r.groups));
+  const selected=['chapters','basmalah','verse-total','basmalah-total','embryo','missing','initials','key','long-number'];
+  const results=Object.fromEntries(await Promise.all(selected.map(async key=>[key,await core.quickCheck(key,getDoc,'بسم الله الرحمن الرحيم',async()=>corpus)])));
+  for(const key of selected)assert.equal(results[key].matches,true,key);
+  assert.equal(results['basmalah-total'].details.unnumberedOpenings,112);
+  assert.equal(results['basmalah-total'].details.numberedOpeningAt1_1,1);
+  assert.equal(results['basmalah-total'].details.embeddedAt27_30,1);
+  assert.equal(results.initials.details.initialedSuras.length,29);
+  assert.equal(results.initials.details.suraSum,822);
+  assert.equal(results['long-number'].details.digits,12692);
+  assert.equal(results['long-number'].details.number,calculated.results['NC-01'].details.number);
+  assert.equal(BigInt(results['long-number'].details.number)%19n,0n);
+  assert.throws(()=>core.numericalCombinationOne(corpus.slice(0,-1)),/complete scan/i);
+  const incorrect=corpus.map(r=>r.sura===96?{...r,matches:false}:r);
+  assert.throws(()=>core.numericalCombinationOne(incorrect),/complete scan/i);
+  await assert.rejects(()=>core.readCorpus(async path=>{if(path==='sura-009.html')throw Error('Source unavailable');return getDoc(path);}),/Source unavailable/);
+  const omitted=await core.quickCheck('basmalah',getDoc,'بسم الله الرحمن');
+  assert.equal(omitted.matches,false);
+  console.log('PASS: all nine visitor examples match; corpus results agree with the complete register; missing or partial source scans and malformed phrase counts are rejected.');
+})().catch(error=>{console.error(error);process.exitCode=1;});

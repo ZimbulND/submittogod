@@ -11,7 +11,7 @@
   const phrase = /In the name of GOD, Most Gracious, Most Merciful/gi;
   const opening = /^In the name of GOD, Most Gracious, Most Merciful\.?\*?$/i;
   const numbered = /^(\d+)\.\s/;
-  const checkKeys = ['chapters','basmalah','verse-total','embryo','missing','key'];
+  const checkKeys = ['chapters','basmalah','verse-total','basmalah-total','embryo','missing','initials','key','long-number'];
 
   function divide(value) {
     const digits = String(value).replace(/\s+/g,'');
@@ -40,6 +40,20 @@
     ensure(same(chapters.map(c=>c.sura),range(1,114)), 'Expected exactly one index row for each sura, in order.');
     return chapters;
   }
+  const initialPrefix=/^((?:(?:‘A|[A-Z])\.\s*)+)(?:\*|,|\s|$)/;
+  function initialGroups(verseTexts) {
+    const initial=text=>{
+      if(/^NuN,?\*/.test(text||''))return 'NuN';
+      const m=initialPrefix.exec(text||'');
+      return m?m[1].replace(/\s+/g,''):null;
+    };
+    const first=initial(verseTexts[0]), groups=first?[first]:[];
+    if(first==='H.M.'){
+      const second=initial(verseTexts[1]);
+      if(second)groups.push(second);
+    }
+    return groups;
+  }
   function analyzeSura(doc, expected) {
     const rows = Array.from(doc.querySelectorAll('div.verse'), row=>clean(row.textContent));
     ensure(rows.length>0, 'No verse rows found in Sura ' + expected.sura + '.');
@@ -57,6 +71,7 @@
       && embeddedAt30===(expected.sura===27?1:0) && phraseCount===expectedPhraseCount;
     return {sura:expected.sura,indexVerses:expected.verses,actualVerses:numbers.length,verseNumbers:numbers,
       sumVerseNumbers:sum(numbers),unnumberedOpening,numberedOpening,embeddedAt30,phraseCount,sequenceOK,openingOK,
+      groups:initialGroups(rows.filter(t=>numbered.test(t)).map(t=>t.replace(numbered,''))),
       matches:sequenceOK && openingOK};
   }
   function basmalahLetters(phraseText) {
@@ -100,7 +115,27 @@
     return {suras:rows.length,numberedVerses,unnumberedBasmalahs,numberedBasmalahs,extraBasmalahs,basmalahs,totalVerses,
       sumSuraNumbers,sumVerseNumbers,grandTotal,matches};
   }
-  async function quickCheck(key, getDoc, displayedPhrase) {
+  async function readCorpus(getDoc) {
+    const chapters=chapterIndex(await getDoc('quran-chapters.html')), rows=new Array(chapters.length);
+    let next=0;
+    async function worker(){
+      while(next<chapters.length){
+        const i=next++, chapter=chapters[i];
+        rows[i]=analyzeSura(await getDoc(suraPath(chapter.sura)),chapter);
+        ensure(rows[i].matches,'Published verse sequence or Basmalah structure differs in Sura '+chapter.sura+'.');
+      }
+    }
+    await Promise.all(Array.from({length:6},()=>worker()));
+    scanTotals(rows); // Validate the complete, ordered corpus before a whole-Quran result.
+    return rows;
+  }
+  function numericalCombinationOne(rows){
+    scanTotals(rows);
+    // Appendix 1, first numerical combination: count then every numbered verse label per sura.
+    const number=rows.map(r=>String(r.actualVerses)+r.verseNumbers.join('')).join('');
+    return {number,digits:number.length,remainder:Number(BigInt(number)%19n)};
+  }
+  async function quickCheck(key, getDoc, displayedPhrase, getCorpus=()=>readCorpus(getDoc)) {
     switch (key) {
       case 'chapters': {
         const rows=chapterIndex(await getDoc('quran-chapters.html'));
@@ -120,6 +155,32 @@
           equations:[n+' + '+documentedUnnumbered+' = '+total,equation(total),String(total).split('').join(' + ')+' = '+digitSum],
           details:{numberedVerses:n,documentedUnnumberedBasmalahs:documentedUnnumbered,totalVerses:total,digitSum,counts:rows},
           sources:['quran-chapters.html','appendix-001.html'],method:'Sum the index verse-count column, add 112 from Appendix 1, and compute the digit sum. Use the full scan for direct page counting.'};
+      }
+      case 'basmalah-total': {
+        const rows=await getCorpus(), t=scanTotals(rows);
+        return {matches:t.basmalahs===114 && t.unnumberedBasmalahs===112 && t.numberedBasmalahs===1 && t.extraBasmalahs===1,
+          summary:'The translated Basmalah appears 114 times in the published AEV.',
+          equations:[t.unnumberedBasmalahs+' + '+t.numberedBasmalahs+' + '+t.extraBasmalahs+' = '+t.basmalahs,equation(t.basmalahs)],
+          details:{unnumberedOpenings:t.unnumberedBasmalahs,numberedOpeningAt1_1:t.numberedBasmalahs,embeddedAt27_30:t.extraBasmalahs,bySura:rows.map(r=>({sura:r.sura,occurrences:r.phraseCount}))},
+          sources:['appendix-001.html','appendix-029.html','sura-001.html','sura-009.html','sura-027.html'],
+          method:'Read all 114 AEV suras and count translated Basmalah occurrences in their verse rows. This counts the published translation, not the original Arabic corpus.'};
+      }
+      case 'initials': {
+        const rows=await getCorpus();
+        scanTotals(rows);
+        const initialed=rows.filter(r=>r.groups.length).map(r=>({sura:r.sura,groups:r.groups}));
+        const total=sum(initialed.map(r=>r.sura));
+        return {matches:initialed.length===29 && total===822,summary:'29 suras begin with Quranic initials in the AEV.',
+          equations:['Initialed suras: '+initialed.length,'Sum of their sura numbers: '+total],
+          details:{initialedSuras:initialed,suraSum:total},sources:['appendix-001.html'],
+          method:'Identify the documented transliterated initial prefixes in the first numbered verse (and the second initial group in Sura 42). This is not a count of Arabic initial letters.'};
+      }
+      case 'long-number': {
+        const data=numericalCombinationOne(await getCorpus());
+        return {matches:data.digits===12692 && data.remainder===0,summary:'The first documented long number is constructed directly from the AEV verse counts and labels.',
+          equations:[data.digits.toLocaleString('en-US')+' digits',data.digits+' ÷ 19 = '+Math.floor(data.digits/19)+', remainder '+data.digits%19,'The complete integer ÷ 19: remainder '+data.remainder],
+          details:{construction:'For every sura in order, concatenate the actual verse count and individual numbered verse labels.',...data},
+          sources:['appendix-001.html'],method:'Concatenate the numeric fields exactly as documented and calculate the remainder using integer arithmetic without rounding. Inspect the complete integer below or download it.'};
       }
       case 'embryo': {
         const chapters=chapterIndex(await getDoc('quran-chapters.html'));
@@ -159,7 +220,7 @@
       default: throw new Error('Unknown check.');
     }
   }
-  const engine={range,sum,same,divide,chapterIndex,analyzeSura,basmalahLetters,footnoteRows,keyNumbers,scanTotals,quickCheck};
+  const engine={range,sum,same,divide,chapterIndex,analyzeSura,initialGroups,basmalahLetters,footnoteRows,keyNumbers,scanTotals,readCorpus,numericalCombinationOne,quickCheck};
   if(typeof module!=='undefined' && module.exports) module.exports=engine;
   if(typeof document==='undefined') return;
   root.Code19Engine=engine;
@@ -168,7 +229,7 @@
   const el=id=>document.getElementById(id);
   const make=(tag,text,cls)=>{const x=document.createElement(tag);if(text!==undefined)x.textContent=text;if(cls)x.className=cls;return x;};
   const records={};
-  let scanRecord=null, scanController=null, runAll=false;
+  let scanRecord=null, scanController=null, runAll=false, quickCorpus=null;
   const cache=new Map();
   const cards=Object.fromEntries(Array.from(document.querySelectorAll('[data-check]'),card=>[card.dataset.check,card]));
   async function getDoc(path,signal) {
@@ -196,6 +257,7 @@
     if(!cache.has(path)) cache.set(path,getDoc(path).catch(e=>{cache.delete(path);throw e;}));
     return cache.get(path);
   };
+  const getQuickCorpus=()=>quickCorpus||(quickCorpus=readCorpus(getCached).catch(e=>{quickCorpus=null;throw e;}));
   function updateSummary(){
     const items=Object.values(records);
     const matched=items.filter(r=>r.status==='match').length;
@@ -223,12 +285,13 @@
     wrap.append(box);
   }
   async function runOne(key){
+    if(!runAll && !checkKeys.some(k=>cards[k].querySelector('.check-state').dataset.state==='running')){cache.clear();quickCorpus=null;}
     const card=cards[key],button=card.querySelector('button');
     button.disabled=true;runQuick.disabled=true;setState(card,'running','Checking…');
     card.querySelector('.check-result').replaceChildren();
     delete records[key];
     try {
-      const result=await quickCheck(key,getCached,el('basmalah-phrase').textContent);
+      const result=await quickCheck(key,getCached,el('basmalah-phrase').textContent,getQuickCorpus);
       records[key]={key,...result,status:result.matches?'match':'error',checkedAt:new Date().toISOString()};
       if(!result.matches)records[key].error='Observed values did not match the documented calculation. Inspect the inputs and source.';
     } catch(error) {
@@ -246,7 +309,7 @@
   const runQuick=el('run-quick');runQuick.hidden=false;
   runQuick.addEventListener('click',async()=>{
     if(runAll || checkKeys.some(k=>cards[k].querySelector('.check-state').dataset.state==='running'))return;
-    runAll=true;runQuick.disabled=true;cache.clear();
+    runAll=true;runQuick.disabled=true;cache.clear();quickCorpus=null;
     checkKeys.forEach(k=>cards[k].querySelector('button').disabled=true);
     try {for(const key of checkKeys)await runOne(key);}
     finally {runAll=false;runQuick.disabled=false;checkKeys.forEach(k=>cards[k].querySelector('button').disabled=false);}

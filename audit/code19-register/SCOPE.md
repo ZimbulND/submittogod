@@ -24,3 +24,7 @@ Keyword indexing identifies existing written AEV footnotes and sections for revi
 ## Release boundary
 
 Keep the AEV text untouched. Use the existing draft PR and preview until editorial, mobile, keyboard/accessibility and technical review is complete. Do not publish findings outside this policy.
+
+## Visitor-first presentation
+
+The primary verification page is an introduction selected from existing documented AEV findings. Its purpose is to help visitors examine the evidence and understand Submission to GOD alone, not to revise, reinterpret, correct, or conduct an editorial challenge to the AEV. Every example must have an explicit source, an actual reproducible computation and an honest result; neither matching values nor failed checks may be hard-coded or suppressed. Keep the complete technical register (all recorded matches, differences, pending checks, methods, source references and downloadable results) separately and readily accessible. The selection of introductory examples is not an assertion of exhaustive verification. Do not alter the AEV.

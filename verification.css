@@ -10,6 +10,7 @@
 .tool-actions { display: flex; flex-wrap: wrap; gap: .65rem; align-items: center; }
 .verification-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
 .check-card { display: flex; flex-direction: column; gap: .7rem; align-items: flex-start; min-width: 0; padding: clamp(1rem, 3vw, 1.65rem); border: 1px solid var(--line); border-radius: 8px; background: white; }
+.feature-check { grid-column: 1 / -1; }
 .check-card header { display: flex; justify-content: space-between; align-items: flex-start; gap: .5rem; width: 100%; }
 .check-card h3 { margin: 0; font-size: 1.25rem; }
 .check-card p { margin: 0; }

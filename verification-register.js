@@ -6,7 +6,6 @@ const clean=x=>String(x||'').replace(/\s+/g,' ').trim();
 const path=n=>'sura-'+String(n).padStart(3,'0')+'.html';
 const insist=(condition,message)=>{if(!condition)throw Error(message);};
 const opening=/^In the name of GOD, Most Gracious, Most Merciful\.?\*?$/i;
-const initialPrefix=/^((?:(?:‘A|[A-Z])\.\s*)+)(?:\*|,|\s|$)/;
 const markers=t=>(t.match(/\bGOD\b/g)||[]).length;
 function inspect(doc,expected){
   const structure=analyzeSura(doc,expected);
@@ -23,18 +22,7 @@ function inspect(doc,expected){
     continuations.push({verse:last.number,markerCount:markers(text)});
   }
   insist(verses.length===expected.verses,'Unexpected group count in Sura '+expected.sura);
-  const groups=[];
-  function initial(text){
-    if(/^NuN,?\*/.test(text))return 'NuN';
-    const m=initialPrefix.exec(text);
-    return m?m[1].replace(/\s/g,''):null;
-  }
-  const first=initial(verses[0].text);
-  if(first)groups.push(first);
-  if(first==='H.M.'&&verses[1]){
-    const second=initial(verses[1].text);
-    if(second)groups.push(second);
-  }
+  const groups=core.initialGroups(verses.map(v=>v.text));
   const godHits=verses.map(v=>({verse:v.number,count:markers(v.text)})).filter(v=>v.count);
   return {...structure,groups,godHits,continuations,nineteenAt30:expected.sura===74&&verses.some(v=>v.number===30&&/^Over it is nineteen\.?\*?$/.test(v.text))};
 }

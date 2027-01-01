@@ -25,22 +25,16 @@
       <div class="wrap narrow">
         <p class="breadcrumb"><a href="evidence.html">Evidence &amp; proof</a> / Verify</p>
         <h1>Verify Code 19</h1>
-        <p class="lede">Examine the Quran's mathematical miracle for yourself. See the source, follow the counting rule, and reproduce the calculation. The tools do not ask you to trust an AI response or an unexplained result.</p>
+        <p class="lede">Explore selected mathematical findings documented in the Authorized English Version (AEV). Follow the source, reproduce the calculations, and reflect on the message: worship GOD alone.</p>
         <div class="reading-links"><a href="appendix-001.html">Appendix 1: One of the Great Miracles</a><a href="sura-074.html#v-30">Quran 74:30–35</a><a href="sura-017.html#v-36">Quran 17:36</a></div>
       </div>
     </section>
     <div class="wrap content">
       <noscript><p class="note-box">JavaScript is required to run the calculations. The source links and manual steps below remain available.</p></noscript>
-      <section class="note-box" aria-labelledby="register-link-title">
-        <h2 id="register-link-title">Verification register</h2>
-        <p>Verify the documented findings in Appendix 1, including all nineteen Simple Facts, GOD markers, and the fifteen long-number constructions. See which calculations can be reproduced and which require further Arabic source verification.</p>
-        <p><strong>Verification only:</strong> We reproduce the mathematical findings documented by Rashad Khalifa in the Authorized English Version (AEV). We do not search for additional miracles, introduce new numerical claims or offer arbitrary-pattern calculators.</p>
-        <a class="tool-button" href="verification-register.html">Open the source-linked register</a>
-      </section>
       <section id="quick">
         <div class="section-head">
-          <div><h2>Verify the documented observations</h2><p>Start with the accessible calculations, then reproduce the documented chapter structure below.</p></div>
-          <button type="button" class="tool-button" id="run-quick" hidden>Run all quick checks</button>
+          <div><h2>Explore the documented examples</h2><p>Choose an example or run all nine. Each follows a fixed AEV finding; no new numerical patterns are sought. The AEV remains unchanged.</p></div>
+          <button type="button" class="tool-button" id="run-quick" hidden>Run all nine examples</button>
         </div>
         <p id="quick-summary" class="status-line" role="status"></p>
         <div class="verification-grid">
@@ -63,10 +57,18 @@
           </article>
           <article class="check-card" data-check="verse-total">
             <header><h3>Total verses</h3><span class="check-state" data-state="idle">Not checked</span></header>
-            <p class="expected">6,234 + 112 = 6,346</p>
+            <p class="expected">6,234 + 112 = 6,346</p><p class="scope-note">6,346 = 19 × 334</p>
             <p>Add the numbered verse counts in the index, then the 112 unnumbered opening Basmalahs documented in Appendix 1. The full scan below can independently count the published pages.</p>
             <a href="quran-chapters.html">Source: chapter index</a><a href="appendix-001.html">Appendix 1, simple fact 3</a>
             <button class="tool-button secondary" type="button" hidden>Calculate total</button>
+            <div class="check-result" aria-live="polite"></div>
+          </article>
+          <article class="check-card" data-check="basmalah-total" id="example-basmalah-total">
+            <header><h3>Occurrences of the Basmalah</h3><span class="check-state" data-state="idle">Not checked</span></header>
+            <p class="expected">114 = 19 × 6</p>
+            <p>Count 112 unnumbered openings, the numbered opening at 1:1, and the additional Basmalah at 27:30 in the published AEV.</p>
+            <a href="appendix-001.html">Source: Appendix 1, simple fact 4</a><a href="appendix-029.html">Appendix 29</a>
+            <button class="tool-button secondary" type="button" hidden>Count all occurrences</button>
             <div class="check-result" aria-live="polite"></div>
           </article>
           <article class="check-card" data-check="embryo">
@@ -85,6 +87,14 @@
             <button class="tool-button secondary" type="button" hidden>Verify and sum</button>
             <div class="check-result" aria-live="polite"></div>
           </article>
+          <article class="check-card" data-check="initials" id="example-initials">
+            <header><h3>Quranic initials</h3><span class="check-state" data-state="idle">Not checked</span></header>
+            <p class="expected">29 initialed suras</p>
+            <p>Identify the suras beginning with the documented transliterated Quranic initials in the AEV. Inspect their labels and initial groups.</p>
+            <a href="appendix-001.html">Source: Appendix 1, simple facts 15–16</a>
+            <button class="tool-button secondary" type="button" hidden>Count the initialed suras</button>
+            <div class="check-result" aria-live="polite"></div>
+          </article>
           <article class="check-card" data-check="key">
             <header><h3>Sura 1: The Key</h3><span class="check-state" data-state="idle">Not checked</span></header>
             <p class="expected">1 1 2 3 4 5 6 7</p>
@@ -92,6 +102,15 @@
             <p class="scope-note">The letter counts and gematrical values are read from the published footnote table, rather than independently counted from an Arabic corpus.</p>
             <a href="sura-001.html#v-1">Source: Sura 1 footnote and table</a>
             <button class="tool-button secondary" type="button" hidden>Verify calculations</button>
+            <div class="check-result" aria-live="polite"></div>
+          </article>
+          <article class="check-card feature-check" data-check="long-number" id="example-long-number">
+            <header><h3>The first documented long number</h3><span class="check-state" data-state="idle">Not checked</span></header>
+            <p class="expected">12,692 digits · remainder 0</p>
+            <p>For every sura, write down the number of verses followed by each numbered verse label, in sequence. Join all 114 suras' numbers and divide the resulting integer by 19.</p>
+            <p class="scope-note">This fixed construction is documented in Appendix 1. The tool reads all 114 published suras and calculates the exact remainder; the full integer is available in the observed inputs and downloaded record.</p>
+            <a href="appendix-001.html">Source: Appendix 1, first numerical combination</a>
+            <button class="tool-button secondary" type="button" hidden>Construct and divide the number</button>
             <div class="check-result" aria-live="polite"></div>
           </article>
         </div>
@@ -112,9 +131,9 @@
       </section>
       <section class="grid two">
         <div class="panel">
-          <h2>Verify the documented calculations</h2>
-          <p>Use the source-linked register for fixed, documented calculations, including the fifteen long-number constructions in Appendix 1. Each has a source, stated expectation, method and actual result. No custom numerical-pattern searches are offered.</p>
-          <p><a href="verification-register.html">Open the verification register</a></p>
+          <h2>Complete technical register</h2>
+          <p>These examples are selected for an accessible introduction. The full register retains every currently registered finding, including matching calculations, differences and pending entries, with source references, methods and results.</p>
+          <p><a href="verification-register.html">Open the complete verification register</a></p>
         </div>
         <div class="panel report-panel">
           <h2>Take the results with you</h2>
@@ -126,7 +145,7 @@
       </section>
       <section class="mission">
         <h2>What these checks establish</h2>
-        <p>The calculations reproduce particular documented observations with visible source material and explicit counting rules. A failed check means that the source was unavailable, did not match the expected structure, or requires investigation; it is not a theological verdict. The complete mathematical miracle encompasses far more than these introductory observations. Arabic letter and word counting is undertaken only when required to reproduce a finding documented in the AEV, using the appropriate source text and documented counting convention.</p>
+        <p>These examples assist anyone who wishes to understand the documented evidence. They check particular AEV calculations and do not independently verify the entire Arabic corpus. All results remain available, and no new miracle claims, source revisions or custom numerical-pattern searches are introduced.</p>
         <p>GOD's declarations are not conditional on our ability to perform these calculations. The purpose of studying the evidence is to recognize our Creator, worship Him alone, follow His guidance, and prepare for our return to Him.</p>
         <div class="actions"><a class="button primary" href="start-here.html#submission">Understand Submission</a><a class="button" href="quran.html">Read the Quran</a></div>
       </section>

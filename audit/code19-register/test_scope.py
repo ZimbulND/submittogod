@@ -23,3 +23,14 @@ for finding in catalog['findings']:
 assert len(catalog['findings'])==164
 assert len(catalog['queue'])==255
 print('PASS: documented-source catalog, verification-only policy and no public arbitrary calculator or custom inputs.')
+# Selected introductory examples do not replace the complete technical register.
+visitor=html.parse(str(root/'verification.html'))
+assert visitor.xpath('//*[@data-check]/@data-check')==['chapters','basmalah','verse-total','basmalah-total','embryo','missing','initials','key','long-number']
+assert visitor.xpath('//a[@href="verification-register.html"]')
+assert 'including matching calculations, differences and pending entries' in visitor.xpath('string(//main)')
+register=html.parse(str(root/'verification-register.html'))
+assert register.xpath('//option[@value="mismatch"]') and register.xpath('//option[@value="pending"]')
+assert register.xpath('//*[@id="download-register"]')
+assert register.xpath('//a[@href="verification.html"]')
+assert len({f['id'] for f in catalog['findings']})==164
+print('PASS: nine fixed examples, complete accessible technical register, difference/pending filters and download maintained.')
