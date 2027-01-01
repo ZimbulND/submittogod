@@ -276,7 +276,26 @@
     const box=make('div',undefined,'result-box'+(record.status==='error'?' error':''));
     box.append(make('p',record.error||record.summary));
     if(record.equations?.length){
-      const list=make('ul');for(const line of record.equations)list.append(make('li',line));box.append(list);
+      const list=make('ul');
+      const equations=record.equations;
+      // Presentation only: retain the complete exact divisions in an accessible disclosure.
+      const longDivisions=record.key==='key' && record.status==='match' && equations.length===5
+        ? equations.slice(2,4).map(line=>line.match(/^(\d+) ÷ 19 = (\d+), remainder (\d+)$/))
+        : [];
+      if(longDivisions.length===2 && longDivisions.every(Boolean)){
+        for(const line of equations.slice(0,2))list.append(make('li',line));
+        longDivisions.forEach((parts,i)=>list.append(make('li',
+          (i===0?'Forward':'Reversed')+' '+parts[1].length+'-digit calculation: remainder '+parts[3])));
+        list.append(make('li',equations[4]));
+        box.append(list);
+        const details=make('details',undefined,'long-calculations'), full=make('ul');
+        for(const line of equations.slice(2,4))full.append(make('li',line));
+        details.append(make('summary','Show both complete long-number divisions'),full);
+        box.append(details);
+      }else{
+        for(const line of equations)list.append(make('li',line));
+        box.append(list);
+      }
     }
     if(record.method)box.append(make('p',record.method,'scope-note'));
     if(record.details){

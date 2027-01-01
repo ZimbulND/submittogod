@@ -8,7 +8,7 @@
 .tool-button:hover:not(:disabled) { background: #e5edf5; color: var(--navy); }
 .tool-button:disabled { cursor: not-allowed; opacity: .58; }
 .tool-actions { display: flex; flex-wrap: wrap; gap: .65rem; align-items: center; }
-.verification-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+.verification-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; align-items: start; }
 .check-card { display: flex; flex-direction: column; gap: .7rem; align-items: flex-start; min-width: 0; padding: clamp(1rem, 3vw, 1.65rem); border: 1px solid var(--line); border-radius: 8px; background: white; }
 .feature-check { grid-column: 1 / -1; }
 .check-card header { display: flex; justify-content: space-between; align-items: flex-start; gap: .5rem; width: 100%; }
@@ -16,7 +16,7 @@
 .check-card p { margin: 0; }
 .check-card a { font-size: .96rem; }
 .check-card .expected { color: var(--navy); font-weight: bold; font-size: clamp(1.25rem, 3vw, 1.65rem); font-variant-numeric: tabular-nums; padding: .2rem 0; overflow-wrap: anywhere; }
-.check-card .tool-button { margin-top: auto; }
+.check-card .tool-button { margin-top: .15rem; }
 .check-card .verify-arabic { width: auto; }
 .check-state { flex: none; color: #526575; background: #f4f7fa; border: 1px solid #d5dfe7; border-radius: 4px; padding: .15rem .45rem; font-size: .77rem; font-weight: 700; white-space: nowrap; }
 .check-state[data-state="match"] { color: #195338; border-color: #a9c9b5; background: #eef8f1; }
@@ -31,6 +31,9 @@
 .result-box ul { margin: .4rem 0 .65rem; padding-left: 1.2rem; }
 .result-box li { overflow-wrap: anywhere; }
 details > summary { cursor: pointer; color: var(--navy); font-weight: 700; padding: .45rem 0; }
+.long-calculations { margin: .45rem 0 .7rem; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.long-calculations summary { font-size: .96rem; }
+.long-calculations li { font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
 details pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .88rem; line-height: 1.6; background: white; padding: .7rem; border: 1px solid var(--line); margin: 0; }
 .status-line { background: var(--soft); border-left: 3px solid var(--navy); margin-bottom: 1rem; padding: .7rem 1rem; }
 .scan-panel { border: 1px solid var(--line); border-radius: 8px; padding: clamp(1.15rem, 3.5vw, 2rem); }
