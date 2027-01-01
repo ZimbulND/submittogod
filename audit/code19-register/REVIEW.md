@@ -35,3 +35,22 @@ The generator references the original pinned source revision. If source pages ch
 ## Next work
 
 Establish a provenance-verified Arabic reference corpus and reproducible normalization/counting conventions consistent with the AEV methodology. Complete the Appendix 1 Arabic frequency claims, examine Table 26 and the other documented tables, then work through Appendices 2, 24, 29, 38, the additional appendices and Quran footnotes. Expand the curated findings only one existing documented AEV claim at a time, as defined in SCOPE.md; do not promote an inventory entry to "matched" until tested. Do not conduct exploratory pattern searches or introduce additional miracle claims.
+
+## Expansion — Appendices 1 and 29
+
+Candidate based on `c440eb7785498736a41d882dac178bd773a8e453`. The catalog now contains 66 detailed entries: 58 matching calculations, one source-text difference, and seven Arabic-corpus-dependent pending entries. The 255 source-review locations and source-revision fingerprints are retained. The six original Appendix 1 images for Tables 12, 13, 16, 17, 18 and 26 were read from the pinned repository blobs (byte-identical to the originals); their SHA-256 fingerprints are included in the register. The existing original AEV pages and images were not edited.
+
+New checks:
+- Table 26: 85 uninitialed suras; 5,733 + 3,491 + 146,842 = 156,066. Table 16: the 29 initialed suras; 822 + 2,743 + 186,568 = 190,133. Table 17: cumulative sura-label sums 15,675 and 237,785.
+- Tables 12 and 13: 79 initials using the documented NuN convention (two Noons), 30 initial-prefixed verses, 931 and 2,052. This uses the AEV transliterated initials, not an original Arabic corpus count.
+- Table 8, 9 and 11 arithmetic from the published table contents; Table 14–15 checked actual AEV structural values against published gematrical inputs. These are documented-input or partial checks rather than independent Arabic frequency computations.
+- 5,263 numbered verses from 2:1 through 68:1 inclusive; 2,641 and 57 uppercase GOD occurrences in and outside that interval. Tables 18–19: 2,432 and 8,170, respectively (AEV English marker, not independent Arabic Allah frequency).
+- Appendix 29: all twelve numbered observations are represented, with existing overlaps cross-linked rather than duplicated. Items 4, 5 and 7–12 added; 513 marker-containing verses; 1,951 numbered verses and 117,673 sum of labels before 27:30; 177 digit-sum-ten labels; odd-sura digit sums 45 and 69; 30- and 1,988-digit concatenations divisible by 19. Tables 1–4 are compared row by row. Item 3's Arabic word count remains pending.
+
+### Source-text difference: T11-PROSE
+
+Table 11 gives a grand total of 44,232. Its printed table note correctly gives 19 × 2,328; exact division yields remainder zero. The preceding prose instead prints 19 × 2,348. Both readings were also checked against extracted text in the supplied `Quran-AEV.pdf`, PDF pages 408–409 (printed pages 385–386). The site therefore agrees with the supplied PDF text. This is a discrepancy in the stated quotient, not a discrepancy in the reproduced Table 11 total. The original source text is preserved unchanged; the public register records and explains the difference.
+
+### Scope and testing
+
+No additional miracle claims or exploratory searches. All calculations come directly from documented passages or tables. The seven remaining Arabic-dependent entries require an appropriate reference text and documented conventions; no substitute corpus was used. Full local register test passed against all 152 pinned source pages and six image hashes, including expected source-text difference, exact arithmetic, mutation of a published Appendix 29 table row, and missing-table rejection. The static scope test confirms only search filters remain as text inputs. Browser qualification follows deployment; editorial, mobile, keyboard/accessibility work remains.

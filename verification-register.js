@@ -36,14 +36,31 @@ function inspect(doc,expected){
     if(second)groups.push(second);
   }
   const godHits=verses.map(v=>({verse:v.number,count:markers(v.text)})).filter(v=>v.count);
-  return {...structure,groups,godHits,continuations};
+  return {...structure,groups,godHits,continuations,nineteenAt30:expected.sura===74&&verses.some(v=>v.number===30&&/^Over it is nineteen\.?\*?$/.test(v.text))};
 }
 function division(number){const s=String(number); insist(/^\d+$/.test(s),'Invalid decimal number');let remainder=0;for(const c of s)remainder=(10*remainder+Number(c))%19;return {digits:s.length,remainder,number:s};}
-function calculate(rows,documentedKeyRows){
+function evidenceTables(doc,numbers){
+  const figures=Array.from(doc.querySelectorAll('figure'));
+  return Object.fromEntries(numbers.map(number=>{
+    const selected=figures.filter(f=>clean(f.querySelector('figcaption')?.textContent).startsWith('Table '+number+':'));
+    insist(selected.length===1,'Missing or ambiguous published table '+number);
+    const rows=Array.from(selected[0].querySelectorAll('tbody tr')).filter(r=>!r.classList.contains('totals')).map(r=>Array.from(r.querySelectorAll('td'),c=>clean(c.textContent)));
+    insist(rows.length>0,'No published rows for Table '+number);
+    return [number,rows];
+  }));
+}
+function calculate(rows,documentedKeyRows,a1,a29){
   insist(rows.length===114&&rows.every((r,i)=>r.sura===i+1&&r.matches),'Complete ordered structural scan required.');
   const results={}, detail={};
   function set(id,actual,details){results[id]={actual};if(details!==undefined)results[id].details=details;}
   const t=core.scanTotals(rows);
+  const numsIn=text=>[...String(text).matchAll(/\d+/g)].map(m=>Number(m[0]));
+  const integer=text=>{insist(/^\d+$/.test(text),'Invalid documented table integer: '+text);return Number(text);};
+  function table(tables,n,columns,count){
+    const data=tables?.[n];insist(Array.isArray(data)&&data.length===count&&data.every(r=>r.length===columns),'Unexpected published Table '+n+' dimensions.');return data;
+  }
+  const digitSum=n=>sum([...String(n)].map(Number));
+  const equalRows=(actual,expected)=>actual.length===expected.length&&actual.every((a,i)=>a.length===expected[i].length&&a.every((v,j)=>v===expected[i][j]));
   const range=rows.filter(r=>r.sura>=9&&r.sura<=27);
   const initialed=rows.filter(r=>r.groups.length), sets=[...new Set(initialed.flatMap(r=>r.groups))].sort(), interval=rows.slice(1,68);
   const runs=interval.reduce((a,r)=>{const initialed=Boolean(r.groups.length),last=a[a.length-1];if(last&&last.initialed===initialed)last.suras.push(r.sura);else a.push({initialed,suras:[r.sura]});return a;},[]);
@@ -71,6 +88,66 @@ function calculate(rows,documentedKeyRows){
   const combine=(f,rs=fields)=>rs.map(f).join('');
   const columnSum=(parts,left)=>{const width=Math.max(...parts.map(p=>p.length));return String(parts.reduce((a,p)=>a+BigInt(left?p.padEnd(width,'0'):p),0n));};
   function big(id,number,includeNumber=false){const d=division(number);const {digits,remainder}=d;set(id,includeNumber?{number:d.number,remainder}:{digits,remainder},d);}
+  // The following calculations reproduce only the existing documented AEV tables and observations.
+  const uninitialed=rows.filter(r=>!r.groups.length);
+  function partition(id,parts){
+    const observed=parts.map(r=>({sura:r.sura,numbered:r.actualVerses,verseSum:r.sumVerseNumbers,total:r.sura+r.actualVerses+r.sumVerseNumbers}));
+    const suraSum=sum(observed.map(r=>r.sura)),numbered=sum(observed.map(r=>r.numbered)),verseSum=sum(observed.map(r=>r.verseSum));
+    set(id,{suras:parts.length,suraSum,numbered,verseSum,total:suraSum+numbered+verseSum},{rows:observed});
+  }
+  partition('T16',initialed);partition('T26',uninitialed);
+  const successive=rows.map((r,i)=>({sura:r.sura,initialed:Boolean(r.groups.length),value:sum(rows.slice(0,i+1).map(x=>x.sura))}));
+  set('T17',{initialed:sum(successive.filter(v=>v.initialed).map(v=>v.value)),uninitialed:sum(successive.filter(v=>!v.initialed).map(v=>v.value))},successive);
+  const within=(s,v)=>s>=2&&(s<68||s===68&&v<=1);
+  const inHits=hits.filter(h=>within(h.sura,h.verse)),outHits=hits.filter(h=>!within(h.sura,h.verse));
+  set('I-01',{verses:sum(rows.map(r=>r.verseNumbers.filter(v=>within(r.sura,v)).length))});
+  set('GOD-03',{inside:sum(inHits.map(h=>h.count)),outside:sum(outHits.map(h=>h.count))},{boundary:'2:1–68:1 inclusive'});
+  const outsideSuras=[...new Set(outHits.map(h=>h.sura))], outSuraSum=sum(outsideSuras),outVerseSum=sum(outHits.map(h=>h.verse));
+  set('T18',{suraSum:outSuraSum,verseSum:outVerseSum,total:outSuraSum+outVerseSum,occurrences:sum(outHits.map(h=>h.count))},{hits:outHits,suras:outsideSuras});
+  const markerSpans=rows.filter(r=>r.godHits.length).map(r=>({sura:r.sura,first:r.godHits[0].verse,last:r.godHits.at(-1).verse,span:r.godHits.at(-1).verse-r.godHits[0].verse+1}));
+  const markerSuraSum=sum(markerSpans.map(r=>r.sura)),inclusiveSpan=sum(markerSpans.map(r=>r.span));
+  set('T19',{suras:markerSpans.length,suraSum:markerSuraSum,inclusiveSpan,total:markerSuraSum+inclusiveSpan},markerSpans);
+  const initialRows=initialed.map(r=>({sura:r.sura,numbered:r.actualVerses,initialedVerses:r.groups.length,initials:sum(r.groups.map(g=>g==='NuN'?2:(g.match(/\./g)||[]).length))}));
+  const initialVerseCount=sum(initialRows.map(r=>r.initialedVerses)),initialCount=sum(initialRows.map(r=>r.initials));
+  set('T12',{suraSum:initialSum,initials:initialCount,initialedVerses:initialVerseCount,total:initialSum+initialCount+initialVerseCount},initialRows);
+  const initialProductSum=sum(initialRows.map(r=>r.sura*r.initials));
+  set('T13',{productSum:initialProductSum,initialedVerses:initialVerseCount,total:initialProductSum+initialVerseCount},initialRows);
+  const t8=table(a1,8,3,14), gematricalSum8=sum(t8.map(r=>integer(r[1]))), firstSuraSum8=sum(t8.map(r=>integer(r[2])));
+  set('T08',{letters:t8.length,gematricalSum:gematricalSum8,firstSuraSum:firstSuraSum8,sum:gematricalSum8+firstSuraSum8,plusSuras:gematricalSum8+initialed.length},t8);
+  const t9=table(a1,9,4,14).map(r=>({letter:r[0],count:integer(r[1]),suras:numsIn(r[2]),publishedTotal:integer(r[3])}));
+  const cnt9=sum(t9.map(r=>r.count)),suraSum9=sum(t9.map(r=>sum(r.suras)));
+  set('T09',{initials:cnt9,suraSum:suraSum9,total:cnt9+suraSum9,matchingRows:t9.filter(r=>r.count+sum(r.suras)===r.publishedTotal).length},t9);
+  const t11=table(a1,11,4,14).map(r=>{
+    const triples=[...r[1].matchAll(/(\d+):(\d+)\s*\((\d+)\)/g)].map(m=>m.slice(1).map(Number));
+    insist(triples.length>0&&r[1].replace(/(\d+):(\d+)\s*\((\d+)\)/g,'').replace(/[\s,]/g,'')==='','Unexpected Table 11 frequency sequence.');
+    return {letter:r[0],triples,first:integer(r[2]),last:integer(r[3])};
+  });
+  const parameterSum=sum(t11.flatMap(r=>r.triples.map(v=>sum(v)))),firstSuraSum=sum(t11.map(r=>r.first)),lastSuraSum=sum(t11.map(r=>r.last)),total11=parameterSum+firstSuraSum+lastSuraSum;
+  const quotient11=Math.floor(total11/19),remainder11=total11%19;
+  set('T11',{parameterSum,firstSuraSum,lastSuraSum,total:total11,quotient:quotient11,remainder:remainder11},t11);
+  set('T11-PROSE',{quotient:quotient11},{computedTotal:total11,tableNoteQuotient:2328,websiteProseQuotient:2348,remainder:remainder11,disposition:'Same readings confirmed in supplied AEV PDF, printed pp. 385–386 (PDF pp. 408–409). Table total matches. Canonical source not altered.'});
+  const t14=table(a1,14,5,29).map(r=>({sura:integer(r[0]),numbered:integer(r[1]),initialedVerses:integer(r[2]),gematrical:sum(numsIn(r[3])),publishedTotal:integer(r[4])}));
+  const observed14=initialRows.map(r=>{const p=t14.find(x=>x.sura===r.sura);insist(p,'Table 14 missing Sura '+r.sura);return {...r,gematrical:p.gematrical,total:r.sura+r.numbered+r.initialedVerses+p.gematrical,published:p};});
+  const gematricalSum=sum(observed14.map(r=>r.gematrical)),numbered14=sum(observed14.map(r=>r.numbered));
+  const matching14=observed14.filter(r=>r.numbered===r.published.numbered&&r.initialedVerses===r.published.initialedVerses&&r.total===r.published.publishedTotal).length;
+  set('T14',{suraSum:initialSum,numbered:numbered14,initialedVerses:initialVerseCount,gematricalSum,total:sum(observed14.map(r=>r.total)),matchingRows:matching14},observed14);
+  const productSum15=sum(observed14.map(r=>r.sura*r.numbered));
+  set('T15',{productSum:productSum15,initialedVerses:initialVerseCount,gematricalSum,total:productSum15+initialVerseCount+gematricalSum},observed14.map(r=>({...r,productTotal:r.sura*r.numbered+r.initialedVerses+r.gematrical})));
+  // Appendix 29: the explicit interval ends at 27:29, before the extra Basmalah.
+  const beforeExtra=range.map(r=>({sura:r.sura,verseNumbers:r.verseNumbers.filter(v=>r.sura<27||v<30),matching:r.godHits.filter(h=>r.sura<27||h.verse<30)}));
+  const b29=beforeExtra.map(r=>({sura:r.sura,numbered:r.verseNumbers.length,verseSum:sum(r.verseNumbers),markerVerses:r.matching.length,digitsTen:r.verseNumbers.filter(v=>digitSum(v)===10).length}));
+  const bNumbered=sum(b29.map(r=>r.numbered)),bVerseSum=sum(b29.map(r=>r.verseSum)),bDigitsTen=sum(b29.map(r=>r.digitsTen));
+  const odds=b29.filter(r=>r.sura%2===1&&r.numbered%2===1),bSuraDigitSum=sum(odds.map(r=>digitSum(r.sura))),bVerseDigitSum=sum(odds.map(r=>digitSum(r.numbered)));
+  const rowMatchCount=(actual,expected)=>actual.filter((r,i)=>expected[i]&&equalRows([r],[expected[i]])).length;
+  const expected1=table(a29,1,2,19).map(r=>r.map(integer)),expected2=table(a29,2,3,19).map(r=>r.map(integer)),expected3=table(a29,3,3,19).map(r=>r.map(integer)),expected4=table(a29,4,4,7).map(r=>r.map(integer));
+  set('B29-04',{sura:27,verse:rows[26].embeddedAt30===1?30:0,sum:27+(rows[26].embeddedAt30===1?30:0)});
+  set('B29-05',{extraBasmalahAt30:rows[26].embeddedAt30===1,nineteenAt30:rows[73].nineteenAt30});
+  set('B29-07',{matchingVerses:sum(b29.map(r=>r.markerVerses)),matchingRows:rowMatchCount(b29.map(r=>[r.sura,r.markerVerses]),expected1)},b29);
+  set('B29-08',{numbered:bNumbered,verseSum:bVerseSum,total:bNumbered+bVerseSum,matchingRows:rowMatchCount(b29.map(r=>[r.sura,r.numbered,r.verseSum]),expected2)},b29);
+  set('B29-09',{numbered:bNumbered,matchingVerses:bDigitsTen,total:bNumbered+bDigitsTen,matchingRows:rowMatchCount(b29.map(r=>[r.sura,r.numbered,r.digitsTen]),expected3)},beforeExtra.map(r=>({sura:r.sura,verseLabels:r.verseNumbers.filter(v=>digitSum(v)===10)})));
+  set('B29-10',{suras:odds.length,suraDigitSum:bSuraDigitSum,verseDigitSum:bVerseDigitSum,total:bSuraDigitSum+bVerseDigitSum,matchingRows:rowMatchCount(odds.map(r=>[r.sura,digitSum(r.sura),r.numbered,digitSum(r.numbered)]),expected4)},odds);
+  big('B29-11',odds.map(r=>String(r.sura)+r.numbered).join(''));
+  big('B29-12',beforeExtra.map(r=>String(r.sura)+r.verseNumbers.map(v=>String(v%10)).join('')).join(''));
   big('T27',columnSum(fields.map(r=>r.s+r.n+r.v+r.a),false));
   big('T28',columnSum(fields.map(r=>r.n+r.a),true),true);
   big('T29',columnSum(fields.map(r=>r.v+r.a),true));
@@ -91,25 +168,26 @@ function evaluate(catalog,calculated){
     return {...f,...r,status:Object.entries(f.values).every(([k,v])=>r.actual[k]===v)?'match':'mismatch'};
   });
 }
-const api={inspect,division,calculate,evaluate};
+const api={inspect,division,calculate,evaluate,evidenceTables};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return;}
 if(typeof document==='undefined')return;
 const el=id=>document.getElementById(id), make=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
 const labels={structure:'AEV structure',marker:'AEV English marker',displayed:'Displayed Arabic phrase',partial:'Partial / documented input',documented:'Documented-input arithmetic',arabic:'Arabic corpus needed',review:'Method review needed'};
 let catalog, records, controller, fullResult;
-const sourceLink=(source,label)=>{const a=make('a',label||source.replace('.html',''));a.href=source;return a;};
+const sourceName=source=>{const m=/^(appendix|sura)-(\d{3})\.html$/.exec(source);if(m)return (m[1]==='appendix'?'Appendix ':'Sura ')+Number(m[2]);const image=/table-(\d+)\.png$/.exec(source);return image?'Original Table '+Number(image[1])+' image':source.replace('.html','');};
+const sourceLink=(source,label)=>{const a=make('a',label||sourceName(source));a.href=source;return a;};
 function pretty(obj){return Object.entries(obj||{}).map(([k,v])=>k.replace(/([a-z])([A-Z])/g,'$1 $2')+': '+(typeof v==='number'?v.toLocaleString('en-US'):v)).join(' · ');}
 function render(){
   const keyword=el('register-search').value.toLowerCase().trim(),filter=el('register-filter').value;
-  const shown=records.filter(f=>(filter==='all'||filter===f.basis||filter===f.status)&&[f.id,f.title,f.expected,f.section,f.method].join(' ').toLowerCase().includes(keyword));
+  const shown=records.filter(f=>(filter==='all'||filter===f.basis||filter===f.status||filter===f.source)&&[f.id,f.title,sourceName(f.source),f.expected,f.section,f.method].join(' ').toLowerCase().includes(keyword));
   const body=el('register-findings');body.replaceChildren();
   for(const f of shown){
     const card=make('article',undefined,'register-card');
     const top=make('div',undefined,'register-top');top.append(make('span',f.id+' · '+labels[f.basis],'register-label'));
-    const state=f.status==='match'?'Matches':f.status==='mismatch'?'Does not match':f.values?'Ready to check':'Pending';
+    const state=f.status==='match'?'Matches':f.status==='mismatch'?(f.id==='T11-PROSE'?'Source-text difference':'Does not match'):f.values?'Ready to check':'Pending';
     top.append(make('span',state,'register-state '+(f.status||'pending')));card.append(top,make('h3',f.title),make('p',f.expected,'register-expected'),make('p',f.method));
-    const links=make('p',undefined,'register-links');links.append(sourceLink(f.source,(f.source=== 'appendix-001.html'?'Appendix 1':'Sura 1')+' — '+f.section));
-    for(const s of f.links)links.append(sourceLink(s,s.replace('.html','').replace('sura-','Sura ')));
+    const links=make('p',undefined,'register-links');links.append(sourceLink(f.source,sourceName(f.source)+' — '+f.section));
+    for(const s of f.links)links.append(sourceLink(s));
     card.append(links);
     if(f.actual){card.append(make('p','Observed: '+pretty(f.actual),'register-observed'));if(f.details){const d=make('details');d.append(make('summary','Calculation evidence (also in download)'));const pre=make('pre',JSON.stringify(f.details,null,2));d.append(pre);card.append(d);}}
     body.append(card);
@@ -142,7 +220,9 @@ el('run-register').addEventListener('click',async()=>{
       data[i]=inspect(doc,expected);if(expected.sura===1)keyRows=footnoteRows(doc);
       completed++;el('register-status').textContent='Reading published AEV pages: '+completed+' of 114.';
     }}));
-    insist(!signal.aborted,'Scan cancelled.');const calculated=calculate(data,keyRows);
+    insist(!signal.aborted,'Scan cancelled.');el('register-status').textContent='Reading documented Appendix 1 and 29 tables…';
+    const [app1,app29]=await Promise.all([getDoc('appendix-001.html',signal),getDoc('appendix-029.html',signal)]);
+    insist(!signal.aborted,'Scan cancelled.');const calculated=calculate(data,keyRows,evidenceTables(app1,[8,9,11,14]),evidenceTables(app29,[1,2,3,4]));
     records=evaluate(catalog,calculated);fullResult={checkedAt:new Date().toISOString(),...calculated};
     const match=records.filter(f=>f.status==='match').length, mismatch=records.filter(f=>f.status==='mismatch').length;
     el('register-status').textContent=match+' matched; '+mismatch+' differed; '+(records.length-match-mismatch)+' pending. Review the scope labels for each result.';render();

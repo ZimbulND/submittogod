@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceRevision": "d56f07fd322f00ad05c03f5fe00240b0d7ef5ac4",
-  "scope": "Verification only: curated documented AEV findings from Appendix 1 and Sura 1; existing written source-review inventory (not exhaustive). No new numerical patterns or miracle claims.",
+  "scope": "Verification only: curated documented AEV findings from Appendices 1 and 29 and Sura 1; existing written source-review inventory (not exhaustive). No new numerical patterns or miracle claims.",
   "findings": [
     {
       "id": "SF-01",
@@ -35,7 +35,7 @@
       "id": "SF-03",
       "title": "Total verses including unnumbered Basmalahs",
       "expected": "6,234 + 112 = 6,346; digit sum 19",
-      "method": "Count numbered verses and unnumbered opening Basmalahs from all pages.",
+      "method": "Count numbered verses and unnumbered opening Basmalahs from all pages. Also documented in Appendix 29, item 6.",
       "basis": "structure",
       "source": "appendix-001.html",
       "section": "The Simple Facts · 3",
@@ -45,7 +45,9 @@
         "total": 6346,
         "digitSum": 19
       },
-      "links": []
+      "links": [
+        "appendix-029.html"
+      ]
     },
     {
       "id": "SF-04",
@@ -62,34 +64,39 @@
       },
       "links": [
         "sura-009.html",
-        "sura-027.html"
+        "sura-027.html",
+        "appendix-029.html"
       ]
     },
     {
       "id": "SF-05",
       "title": "Suras from the missing to the extra Basmalah",
       "expected": "19",
-      "method": "Count suras 9–27 inclusively.",
+      "method": "Count suras 9–27 inclusively. Also documented in Appendix 29, item 2.",
       "basis": "structure",
       "source": "appendix-001.html",
       "section": "The Simple Facts · 5",
       "values": {
         "suras": 19
       },
-      "links": []
+      "links": [
+        "appendix-029.html"
+      ]
     },
     {
       "id": "SF-06",
       "title": "Sum of sura numbers 9–27",
       "expected": "342 = 19 × 18",
-      "method": "Add the inclusive sura numbers.",
+      "method": "Add the inclusive sura numbers. Also documented in Appendix 29, item 3.",
       "basis": "structure",
       "source": "appendix-001.html",
       "section": "The Simple Facts · 6",
       "values": {
         "sum": 342
       },
-      "links": []
+      "links": [
+        "appendix-029.html"
+      ]
     },
     {
       "id": "SF-07",
@@ -101,7 +108,8 @@
       "section": "The Simple Facts · 7",
       "values": null,
       "links": [
-        "sura-027.html"
+        "sura-027.html",
+        "appendix-029.html"
       ]
     },
     {
@@ -344,13 +352,21 @@
     {
       "id": "T26",
       "title": "Totals for the 85 uninitialed suras",
-      "expected": "See Table 26",
-      "method": "Review the original table image and compare its complete values before recording a check.",
-      "basis": "review",
+      "expected": "5,733 + 3,491 + 146,842 = 156,066",
+      "method": "Select uninitialed suras by the published AEV prefixes; sum the sura labels, counts and verse labels. Compare with the original Table 26 image.",
+      "basis": "structure",
       "source": "appendix-001.html",
       "section": "Table 26",
-      "values": null,
-      "links": []
+      "values": {
+        "suras": 85,
+        "suraSum": 5733,
+        "numbered": 3491,
+        "verseSum": 146842,
+        "total": 156066
+      },
+      "links": [
+        "assets/appendix-001/table-26.png"
+      ]
     },
     {
       "id": "T27",
@@ -616,6 +632,363 @@
         "count": 4,
         "remainder": 0,
         "combinedDigits": 38
+      },
+      "links": []
+    },
+    {
+      "id": "T08",
+      "title": "Gematrical values and first suras of 14 initials",
+      "expected": "693 + 295 = 988; 693 + 29 = 722",
+      "method": "Read the fourteen rows of Table 8 and total their documented gematrical values and first-sura labels. The gematrical values are published inputs; 29 initialed suras are read from the AEV.",
+      "basis": "documented",
+      "source": "appendix-001.html",
+      "section": "Table 8",
+      "values": {
+        "letters": 14,
+        "gematricalSum": 693,
+        "firstSuraSum": 295,
+        "sum": 988,
+        "plusSuras": 722
+      },
+      "links": []
+    },
+    {
+      "id": "T09",
+      "title": "Distribution of the Quranic initials",
+      "expected": "79 + 1,954 = 2,033",
+      "method": "Read the counts and sura lists in Table 9 and independently sum each row. Count the two Noons as documented. This checks the published inputs, not full Arabic letter counts.",
+      "basis": "documented",
+      "source": "appendix-001.html",
+      "section": "Table 9",
+      "values": {
+        "initials": 79,
+        "suraSum": 1954,
+        "total": 2033,
+        "matchingRows": 14
+      },
+      "links": []
+    },
+    {
+      "id": "T11",
+      "title": "Parameters of the fourteen initials",
+      "expected": "43,423 + 295 + 514 = 44,232 = 19 × 2,328",
+      "method": "Add the sura labels, verse labels and published frequencies in Table 11, plus first- and last-sura labels. Frequencies are documented inputs. Table 11 (printed AEV p. 386) gives 2,328; the preceding prose (p. 385) gives 2,348, a source-text conflict separately registered as T11-PROSE.",
+      "basis": "documented",
+      "source": "appendix-001.html",
+      "section": "Table 11",
+      "values": {
+        "parameterSum": 43423,
+        "firstSuraSum": 295,
+        "lastSuraSum": 514,
+        "total": 44232,
+        "quotient": 2328,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "T11-PROSE",
+      "title": "Source-text discrepancy: Table 11 quotient",
+      "expected": "Preceding prose (printed p. 385): 44,232 = 19 × 2,348",
+      "method": "Compare the quotient printed in the preceding paragraph with exact division of the table’s recalculated total. Table 11 (printed p. 386) correctly states 2,328. Both readings were confirmed in the supplied AEV PDF, PDF pages 408–409; the table total matches. Preserve both readings unchanged.",
+      "basis": "documented",
+      "source": "appendix-001.html",
+      "section": "Prose introducing Table 11",
+      "values": {
+        "quotient": 2348
+      },
+      "links": []
+    },
+    {
+      "id": "T12",
+      "title": "Initialed suras, initials and initialed verses",
+      "expected": "822 + 79 + 30 = 931",
+      "method": "Read the AEV initial prefixes; count initial labels and verses containing them. Use the documented convention of two Noons for the spelled-out NuN in 68:1. This is not an Arabic corpus count.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Table 12",
+      "values": {
+        "suraSum": 822,
+        "initials": 79,
+        "initialedVerses": 30,
+        "total": 931
+      },
+      "links": [
+        "assets/appendix-001/table-12.png"
+      ]
+    },
+    {
+      "id": "T13",
+      "title": "Products of sura numbers and initial counts",
+      "expected": "2,022 + 30 = 2,052",
+      "method": "Multiply each initialed sura label by its initial count as defined in Table 12, add all products, and add the number of initialed verses.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Table 13",
+      "values": {
+        "productSum": 2022,
+        "initialedVerses": 30,
+        "total": 2052
+      },
+      "links": [
+        "assets/appendix-001/table-13.png"
+      ]
+    },
+    {
+      "id": "T14",
+      "title": "Numbered verses, initialed verses and gematrical values",
+      "expected": "822 + 2,743 + 30 + 3,435 = 7,030",
+      "method": "Read actual AEV sura/verse labels and the declared number of initialed verses; use the corresponding gematrical values printed in Table 14. Compare each row with Table 14.",
+      "basis": "partial",
+      "source": "appendix-001.html",
+      "section": "Table 14",
+      "values": {
+        "suraSum": 822,
+        "numbered": 2743,
+        "initialedVerses": 30,
+        "gematricalSum": 3435,
+        "total": 7030,
+        "matchingRows": 29
+      },
+      "links": []
+    },
+    {
+      "id": "T15",
+      "title": "Products of sura numbers and numbered-verse counts",
+      "expected": "60,071 + 30 + 3,435 = 63,536",
+      "method": "Follow Table 15: multiply sura number by numbered verse count for each initialed sura; add initialed verses and the documented gematrical values from Table 14.",
+      "basis": "partial",
+      "source": "appendix-001.html",
+      "section": "Table 15",
+      "values": {
+        "productSum": 60071,
+        "initialedVerses": 30,
+        "gematricalSum": 3435,
+        "total": 63536
+      },
+      "links": []
+    },
+    {
+      "id": "T16",
+      "title": "Totals for the 29 initialed suras",
+      "expected": "822 + 2,743 + 186,568 = 190,133",
+      "method": "Select initialed suras using published AEV prefixes; sum sura labels, numbered verse counts and verse labels. Compare with the original image.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Table 16",
+      "values": {
+        "suras": 29,
+        "suraSum": 822,
+        "numbered": 2743,
+        "verseSum": 186568,
+        "total": 190133
+      },
+      "links": [
+        "assets/appendix-001/table-16.png"
+      ]
+    },
+    {
+      "id": "T17",
+      "title": "Successive sums of sura labels",
+      "expected": "Initialed: 15,675; uninitialed: 237,785",
+      "method": "For every sura, sum labels 1 through that sura. Add these successive sums separately for initialed and uninitialed suras.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Table 17",
+      "values": {
+        "initialed": 15675,
+        "uninitialed": 237785
+      },
+      "links": [
+        "assets/appendix-001/table-17.png"
+      ]
+    },
+    {
+      "id": "I-01",
+      "title": "Numbered verses between the first and last initials",
+      "expected": "5,263 = 19 × 277",
+      "method": "Count numbered verses from 2:1 to 68:1 inclusively, using the actual AEV verse labels.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "NuN (Noon)",
+      "values": {
+        "verses": 5263
+      },
+      "links": [
+        "sura-002.html",
+        "sura-068.html"
+      ]
+    },
+    {
+      "id": "GOD-03",
+      "title": "GOD markers within and outside the initial boundaries",
+      "expected": "2,641 within; 57 outside",
+      "method": "Count uppercase whole-word GOD in numbered AEV verses from 2:1 through 68:1, and separately outside that interval. This is the English marker, not an independent Arabic Allah count.",
+      "basis": "marker",
+      "source": "appendix-001.html",
+      "section": "NuN (Noon); The Word “God”",
+      "values": {
+        "inside": 2641,
+        "outside": 57
+      },
+      "links": []
+    },
+    {
+      "id": "T18",
+      "title": "Sura and verse labels outside the initial boundaries",
+      "expected": "1,798 + 634 = 2,432; 57 occurrences",
+      "method": "Outside 2:1–68:1, count uppercase GOD markers; add each matching sura label and each matching verse label once. Compare with Table 18.",
+      "basis": "marker",
+      "source": "appendix-001.html",
+      "section": "Table 18",
+      "values": {
+        "suraSum": 1798,
+        "verseSum": 634,
+        "total": 2432,
+        "occurrences": 57
+      },
+      "links": [
+        "assets/appendix-001/table-18.png"
+      ]
+    },
+    {
+      "id": "T19",
+      "title": "First and last GOD-marked verses in each matching sura",
+      "expected": "85 suras; 3,910 + 4,260 = 8,170",
+      "method": "Identify suras with uppercase GOD markers in numbered AEV verses. Add the sura labels and count the inclusive first-to-last verse span for each. This is an English-marker check.",
+      "basis": "marker",
+      "source": "appendix-001.html",
+      "section": "Table 19",
+      "values": {
+        "suras": 85,
+        "suraSum": 3910,
+        "inclusiveSpan": 4260,
+        "total": 8170
+      },
+      "links": []
+    },
+    {
+      "id": "B29-04",
+      "title": "Sura and verse of the extra Basmalah",
+      "expected": "27 + 30 = 57",
+      "method": "Verify the embedded translated Basmalah at 27:30, then add its sura and verse labels.",
+      "basis": "structure",
+      "source": "appendix-029.html",
+      "section": "Item 4",
+      "values": {
+        "sura": 27,
+        "verse": 30,
+        "sum": 57
+      },
+      "links": [
+        "sura-027.html"
+      ]
+    },
+    {
+      "id": "B29-05",
+      "title": "The extra Basmalah and nineteen: verse 30",
+      "expected": "27:30 and 74:30",
+      "method": "Locate the embedded translated Basmalah at 27:30 and the AEV wording of 74:30 (“Over it is nineteen”). This reproduces the documented location observation, not a new numerical claim.",
+      "basis": "structure",
+      "source": "appendix-029.html",
+      "section": "Item 5",
+      "values": {
+        "extraBasmalahAt30": true,
+        "nineteenAt30": true
+      },
+      "links": [
+        "sura-027.html",
+        "sura-074.html"
+      ]
+    },
+    {
+      "id": "B29-07",
+      "title": "Verses containing GOD before the extra Basmalah",
+      "expected": "513 = 19 × 27",
+      "method": "Count numbered AEV verses with the uppercase whole-word marker GOD from 9:1 through 27:29. Compare each sura count with Appendix 29, Table 1. The original Arabic Allah count remains unverified.",
+      "basis": "marker",
+      "source": "appendix-029.html",
+      "section": "Item 7, Table 1",
+      "values": {
+        "matchingVerses": 513,
+        "matchingRows": 19
+      },
+      "links": []
+    },
+    {
+      "id": "B29-08",
+      "title": "Verse count and verse-label sum before the extra Basmalah",
+      "expected": "1,951 + 117,673 = 119,624",
+      "method": "Count numbered verses and sum their verse labels from 9:1 through 27:29, as explicitly listed in Table 2. Compare every sura row.",
+      "basis": "structure",
+      "source": "appendix-029.html",
+      "section": "Item 8, Table 2",
+      "values": {
+        "numbered": 1951,
+        "verseSum": 117673,
+        "total": 119624,
+        "matchingRows": 19
+      },
+      "links": []
+    },
+    {
+      "id": "B29-09",
+      "title": "Verse labels whose digits sum to 10",
+      "expected": "1,951 + 177 = 2,128",
+      "method": "In the documented interval 9:1–27:29, count labels whose decimal digits add to 10. Add the count to the total numbered verses. Compare the published Table 3 rows.",
+      "basis": "structure",
+      "source": "appendix-029.html",
+      "section": "Item 9, Table 3",
+      "values": {
+        "numbered": 1951,
+        "matchingVerses": 177,
+        "total": 2128,
+        "matchingRows": 19
+      },
+      "links": []
+    },
+    {
+      "id": "B29-10",
+      "title": "Odd sura labels and odd verse counts",
+      "expected": "7 suras; digit sums 45 + 69 = 114",
+      "method": "Within 9:1–27:29, select only the odd-numbered suras with odd verse counts. Add the decimal digit sums of the sura labels and verse counts; compare with Table 4.",
+      "basis": "structure",
+      "source": "appendix-029.html",
+      "section": "Item 10, Table 4",
+      "values": {
+        "suras": 7,
+        "suraDigitSum": 45,
+        "verseDigitSum": 69,
+        "total": 114,
+        "matchingRows": 7
+      },
+      "links": []
+    },
+    {
+      "id": "B29-11",
+      "title": "Concatenate the documented seven odd-sura pairs",
+      "expected": "30 digits; remainder 0",
+      "method": "Concatenate the sura number and interval verse count of each of the seven Table 4 suras in order. Divide by 19.",
+      "basis": "structure",
+      "source": "appendix-029.html",
+      "section": "Item 11, Figure 1",
+      "values": {
+        "digits": 30,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "B29-12",
+      "title": "Sura labels and last digits of verse labels",
+      "expected": "1,988 digits; remainder 0",
+      "method": "From 9:1 through 27:29, write each sura label followed by the last digit of each numbered verse label in that sura. Concatenate in Quran order and divide by 19.",
+      "basis": "structure",
+      "source": "appendix-029.html",
+      "section": "Item 12, Figure 2",
+      "values": {
+        "digits": 1988,
+        "remainder": 0
       },
       "links": []
     }
@@ -3438,5 +3811,31 @@
     ],
     "sourceReview": "Inventory existing written AEV documentation only; no exploratory mathematical analysis.",
     "failureHandling": "Retain and disclose differences and pending findings; never modify source or method to force a match."
-  }
+  },
+  "evidenceAssets": [
+    {
+      "path": "assets/appendix-001/table-12.png",
+      "sha256": "38b11f87e95a204dd14e2a01e058fd6109178b2cd2ec4b7ba16b0c39d93c4db1"
+    },
+    {
+      "path": "assets/appendix-001/table-13.png",
+      "sha256": "0ad6f590d53c08f8f1001863105753401355d4fef656833cd4eca97e7e95dbf7"
+    },
+    {
+      "path": "assets/appendix-001/table-16.png",
+      "sha256": "536170e85ea95d660a848ee6df2faf47611afc6210f727ac022994b5e8d4da6d"
+    },
+    {
+      "path": "assets/appendix-001/table-17.png",
+      "sha256": "ba8f1699068ee0fada919870a06a1df6cd1a5e251a77248826e54ed69850c115"
+    },
+    {
+      "path": "assets/appendix-001/table-18.png",
+      "sha256": "33b82975ed51f1144454d4fd8783879ac2457f534e10af7b5b7119a8a42a7557"
+    },
+    {
+      "path": "assets/appendix-001/table-26.png",
+      "sha256": "e29b3f9e9e4b07890d8b5aba783fcbfa1d1d90c2992ec73250bb4019da5e23cd"
+    }
+  ]
 }
