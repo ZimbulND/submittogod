@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceRevision": "d56f07fd322f00ad05c03f5fe00240b0d7ef5ac4",
-  "scope": "Verification only: curated documented AEV findings from Appendices 1, 2, 24 and 29 and Sura 1; existing written source-review inventory (not exhaustive). No new numerical patterns or miracle claims.",
+  "scope": "Verification only: curated documented AEV findings from Appendices 1, 2, 24, 29 and 38 and selected Quran footnotes; existing written source-review inventory (not exhaustive). No new numerical patterns or miracle claims.",
   "findings": [
     {
       "id": "SF-01",
@@ -430,7 +430,9 @@
         "digits": 12692,
         "remainder": 0
       },
-      "links": []
+      "links": [
+        "appendix-024.html"
+      ]
     },
     {
       "id": "NC-02",
@@ -1058,7 +1060,9 @@
       "values": {
         "total": 1349
       },
-      "links": []
+      "links": [
+        "sura-036.html"
+      ]
     },
     {
       "id": "A02-26",
@@ -1158,7 +1162,9 @@
       "values": {
         "numbered": 5472
       },
-      "links": []
+      "links": [
+        "sura-072.html"
+      ]
     },
     {
       "id": "A24-03",
@@ -1171,7 +1177,9 @@
       "values": {
         "occurrences": 1273
       },
-      "links": []
+      "links": [
+        "sura-009.html"
+      ]
     },
     {
       "id": "A24-15",
@@ -1362,6 +1370,1010 @@
       "values": {
         "suras": 7,
         "total": 798
+      },
+      "links": []
+    },
+    {
+      "id": "A02-04",
+      "title": "Selected documented Rashad and Khalifa references",
+      "expected": "171 = 19 × 9",
+      "method": "Add the explicitly listed sura and verse labels, counting Sura 40 once for 40:29 and 40:38.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 4",
+      "values": {
+        "total": 171
+      },
+      "links": [
+        "assets/appendix-002/table-01.png"
+      ]
+    },
+    {
+      "id": "A02-05",
+      "title": "Rashada and Khalifa reference-label sums",
+      "expected": "1,463 = 19 × 77",
+      "method": "Transcribe Appendix 2 Table 1 occurrence-reference groups; sum each sura label once (including the shared Sura 2 only once) and all listed verse labels. This does not independently identify Arabic occurrences.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 5",
+      "values": {
+        "total": 1463
+      },
+      "links": [
+        "assets/appendix-002/table-01.png"
+      ]
+    },
+    {
+      "id": "A02-06",
+      "title": "Separate Rashada and Khalifa reference-label sums",
+      "expected": "1,369 and 94",
+      "method": "Follow Table 1, where 2 is already counted in the Rashada column and omitted as a repeat from the Khalifa sura-label sum. Use published references, not an Arabic corpus recount.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 6",
+      "values": {
+        "rashad": 1369,
+        "khalifa": 94
+      },
+      "links": [
+        "assets/appendix-002/table-01.png"
+      ]
+    },
+    {
+      "id": "A02-09",
+      "title": "Initialed sura labels and published name values",
+      "expected": "822 + 1,230 = 2,052",
+      "method": "Identify initialed suras from AEV prefixes and add their labels to the two published gematrical inputs 505 and 725.",
+      "basis": "partial",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 9",
+      "values": {
+        "total": 2052
+      },
+      "links": []
+    },
+    {
+      "id": "A02-10",
+      "title": "Verse counts in the published Rashada sura list",
+      "expected": "224 + 1,144 = 1,368",
+      "method": "Read the nine suras from Table 3; count their numbered AEV verses and add the sura labels. The selection is documented input.",
+      "basis": "partial",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 10",
+      "values": {
+        "suraSum": 224,
+        "numbered": 1144,
+        "total": 1368
+      },
+      "links": [
+        "assets/appendix-002/table-03.png"
+      ]
+    },
+    {
+      "id": "A02-11",
+      "title": "Documented 11,087-digit construction",
+      "expected": "11,087 digits; remainder 0",
+      "method": "As Item 11 explicitly specifies, start with Sura 2 and its 100 verses (187–286); for each sura concatenate its label, the included verse count, and the included numbered verse labels, ending at 72:21 inclusive.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 11",
+      "values": {
+        "digits": 11087,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "A02-12",
+      "title": "Sura labels and counts from 2:187 to 38:26",
+      "expected": "740 + 3,801 = 4,541",
+      "method": "Table 4 explicitly excludes 2:186 and includes 38:26. Add the sura labels and count the numbered verses within the specified interval.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 12",
+      "values": {
+        "suraSum": 740,
+        "numbered": 3801,
+        "total": 4541
+      },
+      "links": [
+        "assets/appendix-002/table-04.png"
+      ]
+    },
+    {
+      "id": "A02-13",
+      "title": "Documented name values and occurrence-reference construction",
+      "expected": "Remainder 0",
+      "method": "Concatenate 505 and 725, then the grouped Table 1 Rashada sura and verse labels before 38:26, ending with 38 and 26. Arabic word occurrences are documented inputs. The reconstructed number using the grouped Table 1 references gives remainder 4, not 0; the printed construction is abbreviated. Table 1 and the abbreviated construction were confirmed against the supplied AEV PDF, printed pp. 407 and 409 (PDF pp. 430 and 432). Retain this unresolved difference without changing the listed inputs.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 13",
+      "values": {
+        "remainder": 0
+      },
+      "links": [
+        "assets/appendix-002/table-01.png",
+        "assets/appendix-002/box-432-digit-run-2.png"
+      ]
+    },
+    {
+      "id": "A02-14",
+      "title": "Three published name values",
+      "expected": "855 = 19 × 45",
+      "method": "Sum the published letter values for Abraham, Muhammad and Rashad (Table 5). This is documented-input arithmetic.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 14",
+      "values": {
+        "total": 855
+      },
+      "links": [
+        "assets/appendix-002/table-05.png"
+      ]
+    },
+    {
+      "id": "A02-15",
+      "title": "Five published name values",
+      "expected": "1,235 = 19 × 65",
+      "method": "Transcribe and add the individual published letter values for the five names in Table 5.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 15",
+      "values": {
+        "total": 1235
+      },
+      "links": [
+        "assets/appendix-002/table-05.png"
+      ]
+    },
+    {
+      "id": "A02-16",
+      "title": "Published name values and verse 81",
+      "expected": "1,311 = 19 × 69",
+      "method": "Add documented values 505 and 725 and the verse label 81. Item 17 repeats this calculation; see footnote 3:81.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 16",
+      "values": {
+        "total": 1311
+      },
+      "links": [
+        "sura-003.html"
+      ]
+    },
+    {
+      "id": "A02-21",
+      "title": "Position of Sura 36 among initialed suras",
+      "expected": "19th",
+      "method": "Order the AEV initialed suras by their actual labels and find the position of Sura 36.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 21",
+      "values": {
+        "position": 19
+      },
+      "links": [
+        "sura-036.html"
+      ]
+    },
+    {
+      "id": "A02-22",
+      "title": "Published phrase and name values with 36:3",
+      "expected": "1,881 = 19 × 99",
+      "method": "Add the published phrase value 612, documented name values 505 and 725 and labels 36 and 3.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 22",
+      "values": {
+        "total": 1881
+      },
+      "links": []
+    },
+    {
+      "id": "A02-24",
+      "title": "Numbered verses from 3:81 to the start of Sura 36",
+      "expected": "3,330 + 1,230 = 4,560",
+      "method": "Include 3:81 and all succeeding verses through the end of Sura 35 (before the beginning of Sura 36); add documented name value 1,230.",
+      "basis": "partial",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 24",
+      "values": {
+        "numbered": 3330,
+        "total": 4560
+      },
+      "links": []
+    },
+    {
+      "id": "A02-25",
+      "title": "Numbered verses from 3:81 through 36:3",
+      "expected": "3,333 + 505 = 3,838",
+      "method": "Count the numbered verses in the inclusive interval and add documented name value 505.",
+      "basis": "partial",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 25",
+      "values": {
+        "numbered": 3333,
+        "total": 3838
+      },
+      "links": []
+    },
+    {
+      "id": "A02-28",
+      "title": "Sura labels 1–36 and published gematrical values",
+      "expected": "666 + 505 + 725 + 612 = 2,508",
+      "method": "Add sura labels 1–36 and the three documented values.",
+      "basis": "partial",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 28",
+      "values": {
+        "suraSum": 666,
+        "total": 2508
+      },
+      "links": []
+    },
+    {
+      "id": "A02-32",
+      "title": "Published name values with 5:19",
+      "expected": "1,254 = 19 × 66",
+      "method": "Add the documented name value 1,230 and labels 5 and 19. Also documented in footnote 5:19.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 32",
+      "values": {
+        "total": 1254
+      },
+      "links": [
+        "sura-005.html"
+      ]
+    },
+    {
+      "id": "A02-34",
+      "title": "Published name values with 98:2",
+      "expected": "1,330 = 19 × 70",
+      "method": "Add documented values 505 and 725 and labels 98 and 2. Also documented in footnote 98:1–2.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 34",
+      "values": {
+        "total": 1330
+      },
+      "links": [
+        "sura-098.html"
+      ]
+    },
+    {
+      "id": "A02-37",
+      "title": "Labels of 44:13",
+      "expected": "57 = 19 × 3",
+      "method": "Add the sura and verse labels 44 and 13. Also documented in footnote 44:13.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 37",
+      "values": {
+        "total": 57
+      },
+      "links": [
+        "sura-044.html"
+      ]
+    },
+    {
+      "id": "A02-39B",
+      "title": "Published Rashada references in Sura 72 and name value",
+      "expected": "1,349 = 19 × 71",
+      "method": "Add documented name value 1,230, Sura 72 and the four published occurrence verse labels 2, 10, 14 and 21. This is not an independent Arabic root count.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "Item 39, second calculation",
+      "values": {
+        "total": 1349
+      },
+      "links": [
+        "assets/appendix-002/table-01.png"
+      ]
+    },
+    {
+      "id": "A02-40",
+      "title": "Published gematrical values of the phrase in 72:27",
+      "expected": "1,919 = 19 × 101",
+      "method": "Add the sixteen individual values printed in Table 11, without reconstructing Arabic spelling or independently counting the Arabic text.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 40",
+      "values": {
+        "total": 1919
+      },
+      "links": [
+        "assets/appendix-002/table-11.png",
+        "sura-072.html"
+      ]
+    },
+    {
+      "id": "A02-03",
+      "title": "Occurrences of the Rashada root",
+      "expected": "19 occurrences",
+      "method": "Requires an appropriate Arabic reference and the documented orthographic or word-root convention. Do not infer Arabic counts from English equivalents.",
+      "basis": "arabic",
+      "source": "appendix-002.html",
+      "section": "Item 3",
+      "values": null,
+      "links": []
+    },
+    {
+      "id": "A02-19",
+      "title": "Gematrical value of 3:81",
+      "expected": "13,148",
+      "method": "Requires an appropriate Arabic reference and the documented orthographic or word-root convention. Do not infer Arabic counts from English equivalents.",
+      "basis": "arabic",
+      "source": "appendix-002.html",
+      "section": "Item 19",
+      "values": null,
+      "links": []
+    },
+    {
+      "id": "A02-20",
+      "title": "Gematrical value of the phrase in 3:81",
+      "expected": "836",
+      "method": "Requires an appropriate Arabic reference and the documented orthographic or word-root convention. Do not infer Arabic counts from English equivalents.",
+      "basis": "arabic",
+      "source": "appendix-002.html",
+      "section": "Item 20",
+      "values": null,
+      "links": []
+    },
+    {
+      "id": "A02-35",
+      "title": "Occurrences of Bayyinah",
+      "expected": "19 occurrences",
+      "method": "Requires an appropriate Arabic reference and the documented orthographic or word-root convention. Do not infer Arabic counts from English equivalents.",
+      "basis": "arabic",
+      "source": "appendix-002.html",
+      "section": "Item 35",
+      "values": null,
+      "links": []
+    },
+    {
+      "id": "A24-05",
+      "title": "GOD-marked verses in uninitialed suras",
+      "expected": "57 suras; 1,045 matching verses",
+      "method": "Select the uninitialed suras containing uppercase whole-word GOD and count the numbered verses containing that marker, not Arabic occurrences. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "marker",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 5",
+      "values": {
+        "suras": 57,
+        "matchingVerses": 1045
+      },
+      "links": []
+    },
+    {
+      "id": "A24-16",
+      "title": "Uninitialed sura totals from Sura 9 to the end",
+      "expected": "116,090 = 19 × 6,110",
+      "method": "Read Table 6; sum the labels, numbered verse counts and verse-label sums of the selected suras. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 16",
+      "values": {
+        "total": 116090
+      },
+      "links": []
+    },
+    {
+      "id": "A24-19",
+      "title": "Verse labels with decimal digits summing to 10 before 27:30",
+      "expected": "2,470 = 19 × 130",
+      "method": "As shown in Table 8, add the sura labels, actual verse counts, and counts of verse labels whose digits sum to 10 in 9:1–27:29. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 19",
+      "values": {
+        "total": 2470
+      },
+      "links": []
+    },
+    {
+      "id": "A24-20",
+      "title": "Sura numbers and verse totals ending in digit 9",
+      "expected": "748 + 627 + 22,280 = 23,655",
+      "method": "Select the suras whose numbered-verse count ends in 9, as the Table 23 rows specify, and sum the labels, counts and verse labels. Also discussed in Item 39. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 20",
+      "values": {
+        "suraSum": 748,
+        "numbered": 627,
+        "verseSum": 22280,
+        "total": 23655
+      },
+      "links": []
+    },
+    {
+      "id": "A24-21",
+      "title": "Digit 1 in every numbered verse label",
+      "expected": "2,546 = 19 × 134",
+      "method": "Count every occurrence of the decimal digit 1 in actual numbered verse labels (Table 11). Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 21",
+      "values": {
+        "ones": 2546
+      },
+      "links": [
+        "assets/appendix-024/table-011.png"
+      ]
+    },
+    {
+      "id": "A24-22",
+      "title": "Digit 1 in uninitialed sura verse labels",
+      "expected": "1,406 = 19 × 74",
+      "method": "Count every occurrence of digit 1 in numbered verse labels of the uninitialed suras (Table 10). Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 22",
+      "values": {
+        "ones": 1406
+      },
+      "links": []
+    },
+    {
+      "id": "A24-23",
+      "title": "Digits 1, 2, 8 and 9 in numbered verse labels",
+      "expected": "2,546 + 3,382 = 5,928",
+      "method": "Count occurrences of the four stated digits in all numbered verse labels; compare each total with the original Table 11 image. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 23",
+      "values": {
+        "twos": 1641,
+        "eights": 908,
+        "nines": 833,
+        "otherDigits": 3382,
+        "total": 5928
+      },
+      "links": [
+        "assets/appendix-024/table-011.png"
+      ]
+    },
+    {
+      "id": "A24-24",
+      "title": "Digits in the verse labels of uninitialed suras",
+      "expected": "27,075",
+      "method": "The wording states total count of digits 1 through 9; confirm the exact operation against the original source before implementation. No alternative rule will be chosen merely because it yields the expected total.",
+      "basis": "review",
+      "source": "appendix-024.html",
+      "section": "Item 24",
+      "values": null,
+      "links": []
+    },
+    {
+      "id": "A24-30",
+      "title": "Digit sums in suras with prime numbered-verse counts",
+      "expected": "137 + 129 = 266",
+      "method": "Apply the literal written criterion (all suras with prime numbered-verse counts). The source list is narrower, so this check differs. The published list and wording were confirmed in the supplied AEV PDF (printed p. 452, PDF p. 475). The published list is separately checked in A24-30-LIST. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 30",
+      "values": {
+        "suraDigitSum": 137,
+        "verseDigitSum": 129,
+        "total": 266
+      },
+      "links": []
+    },
+    {
+      "id": "A24-30-LIST",
+      "title": "Prime-count suras: published list arithmetic",
+      "expected": "137 + 129 = 266",
+      "method": "Use the exact 18 sura labels listed in Item 30, read their numbered verse counts, and sum the decimal digits. The broader literal criterion is checked separately; this match does not establish that the list includes all prime-count suras.",
+      "basis": "partial",
+      "source": "appendix-024.html",
+      "section": "Item 30, explicitly listed suras",
+      "values": {
+        "suraDigitSum": 137,
+        "verseDigitSum": 129,
+        "total": 266
+      },
+      "links": []
+    },
+    {
+      "id": "A24-31",
+      "title": "Three-digit verse counts divisible by three",
+      "expected": "71 + 765 = 836",
+      "method": "Select three-digit numbered verse counts divisible by three; add the associated sura labels and counts (Table 16). Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 31",
+      "values": {
+        "suras": 6,
+        "total": 836
+      },
+      "links": []
+    },
+    {
+      "id": "A24-32",
+      "title": "Suras with at least 129 numbered verses",
+      "expected": "8 suras; 1,577 = 19 × 83",
+      "method": "Select suras with the documented minimum of 129 actual verses and add their verse counts (Table 17). Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 32",
+      "values": {
+        "suras": 8,
+        "numbered": 1577
+      },
+      "links": []
+    },
+    {
+      "id": "A24-42",
+      "title": "Digit 7 in the final two verse labels of every sura",
+      "expected": "38 = 19 × 2",
+      "method": "Count every digit 7 in the final two actual verse labels of all suras (Table 26). Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 42",
+      "values": {
+        "sevens": 38
+      },
+      "links": []
+    },
+    {
+      "id": "A24-46",
+      "title": "Digit sums of the last two verse labels",
+      "expected": "1,824 = 19 × 96",
+      "method": "Add individual decimal digits of the last two numbered verse labels of every sura, as Table 30 specifies. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 46",
+      "values": {
+        "total": 1824
+      },
+      "links": []
+    },
+    {
+      "id": "A24-47",
+      "title": "Last digits of three-digit verse counts",
+      "expected": "18 suras; 76 = 19 × 4",
+      "method": "Select all three-digit verse counts and sum their final decimal digits. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 47",
+      "values": {
+        "suras": 18,
+        "total": 76
+      },
+      "links": []
+    },
+    {
+      "id": "A24-48",
+      "title": "Last digits of odd three-digit verse counts",
+      "expected": "8 suras; 38 = 19 × 2",
+      "method": "Select odd three-digit verse counts and sum the final digits (Table 31). Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 48",
+      "values": {
+        "suras": 8,
+        "total": 38
+      },
+      "links": []
+    },
+    {
+      "id": "A24-49",
+      "title": "Odd suras with odd three-digit verse counts",
+      "expected": "3 suras; 361 = 19 × 19",
+      "method": "Select odd-numbered suras with odd three-digit verse counts; add the counts as shown in Table 32. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 49",
+      "values": {
+        "suras": 3,
+        "numbered": 361
+      },
+      "links": []
+    },
+    {
+      "id": "A24-50",
+      "title": "Digit sums of the three verse counts in Table 32",
+      "expected": "19",
+      "method": "From the same documented selection, sum the individual digits of the verse counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 50",
+      "values": {
+        "total": 19
+      },
+      "links": []
+    },
+    {
+      "id": "A24-51",
+      "title": "Sura-label digit sums for the Table 32 selection",
+      "expected": "19",
+      "method": "From the same documented selection, sum the individual digits of the sura labels. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 51",
+      "values": {
+        "total": 19
+      },
+      "links": []
+    },
+    {
+      "id": "A24-52",
+      "title": "Odd suras with odd three-digit verse counts divisible by three",
+      "expected": "19",
+      "method": "Select the stated four conditions and sum digits of both labels and verse counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 52",
+      "values": {
+        "total": 19
+      },
+      "links": []
+    },
+    {
+      "id": "A24-53",
+      "title": "Documented odd-sura and prime-count selection",
+      "expected": "38 = 19 × 2",
+      "method": "Select odd sura labels divisible by 9 (hence also 3), with prime verse counts ending in 7; add all digits of the labels and counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 53",
+      "values": {
+        "total": 38
+      },
+      "links": []
+    },
+    {
+      "id": "A24-56",
+      "title": "Odd suras divisible by 3 with verse counts divisible by 3 ending in 9",
+      "expected": "114 = 19 × 6",
+      "method": "Select odd sura labels divisible by 3 whose verse counts are divisible by 3 and end in 9; add sura labels and verse counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 56",
+      "values": {
+        "suras": 1,
+        "total": 114
+      },
+      "links": []
+    },
+    {
+      "id": "A24-61",
+      "title": "Published phrase-reference verse labels before the extra Basmalah",
+      "expected": "323 = 19 × 17",
+      "method": "Add the seven verse labels listed in Table 40. This reproduces the published reference arithmetic, not an independent Arabic phrase search. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "documented",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 61",
+      "values": {
+        "total": 323
+      },
+      "links": []
+    },
+    {
+      "id": "A24-63",
+      "title": "Sura 9 numbered-verse construction",
+      "expected": "Remainder 0",
+      "method": "Concatenate sura label 9, actual numbered-verse count and all numbered verse labels in Sura 9; divide by 19. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 63",
+      "values": {
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "A24-64",
+      "title": "Odd-numbered verse final-digit construction",
+      "expected": "3,371 digits; remainder 0",
+      "method": "For each sura, concatenate its numbered verse count and the last digit of each odd-numbered verse label; concatenate all suras in order. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 64",
+      "values": {
+        "digits": 3371,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "A24-65",
+      "title": "Uninitialed sura verse-label construction",
+      "expected": "6,635 digits; remainder 0",
+      "method": "Concatenate all numbered verse labels of the 85 uninitialed suras in Quran order, without sura labels or verse counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 65",
+      "values": {
+        "digits": 6635,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "A24-66",
+      "title": "Documented name values and Sura 9 count construction",
+      "expected": "5,057,259,127; remainder 0",
+      "method": "Concatenate documented values 505 and 725, sura label 9 and its actual numbered verse count. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "partial",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 66",
+      "values": {
+        "number": "5057259127",
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "A24-67",
+      "title": "Numbered verses after 3:81 through 9:127",
+      "expected": "988 = 19 × 52",
+      "method": "Table 41 lists 119 verses of Sura 3 (82–200), excluding 3:81. Count the remaining numbered verses through 9:127 inclusive. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 67",
+      "values": {
+        "numbered": 988
+      },
+      "links": []
+    },
+    {
+      "id": "A24-68",
+      "title": "Sum of verse labels including 3:81 through 9:127",
+      "expected": "85,690 = 19 × 4,510",
+      "method": "Table 41 explicitly gives 16,860 for Sura 3, the sum of labels 81–200; sum the labels from 3:81 through 9:127. The count in Item 67 excludes 3:81 (119 verses of Sura 3), whereas this table sum includes it. Both values were confirmed in the supplied AEV PDF, printed p. 463 (PDF p. 486). Both boundaries are disclosed. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 68",
+      "values": {
+        "verseSum": 85690
+      },
+      "links": []
+    },
+    {
+      "id": "A24-69",
+      "title": "Cumulative GOD markers at 3:78",
+      "expected": "361 = 19 × 19",
+      "method": "Count uppercase whole-word GOD on numbered AEV verse rows up to and including 3:78; also confirm a marker occurs in 3:78. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "marker",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 69",
+      "values": {
+        "occurrences": 361,
+        "markerAt378": true
+      },
+      "links": []
+    },
+    {
+      "id": "A24-70",
+      "title": "GOD markers after 3:78 through 9:127 (Table 42)",
+      "expected": "912 = 19 × 48",
+      "method": "Table 42 gives 132 markers for Sura 3. Reproduce that row by counting after 3:78, through 9:127. Including 3:78 yields 915 because the AEV has three uppercase GOD markers in that verse; report both readings. The table row and prose were confirmed in the supplied AEV PDF, printed p. 463 (PDF p. 486). Not an Arabic Allah recount. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "marker",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 70",
+      "values": {
+        "occurrences": 912
+      },
+      "links": []
+    },
+    {
+      "id": "A38-01-P",
+      "title": "Astronomical alignment cycle (source review)",
+      "expected": "AEV reports a 19-year cycle",
+      "method": "The cited calendar reference and the exact astronomical definition of alignment require separate review. No independent physical verification is claimed.",
+      "basis": "review",
+      "source": "appendix-038.html",
+      "section": "Documented examples",
+      "values": null,
+      "links": []
+    },
+    {
+      "id": "A38-02",
+      "title": "Comet period example — arithmetic only",
+      "expected": "76 = 19 × 4",
+      "method": "Divide the number 76 stated in Appendix 38 by 19. This checks arithmetic only; it does not establish that a comet has a constant orbital period.",
+      "basis": "documented",
+      "source": "appendix-038.html",
+      "section": "Documented examples",
+      "values": {
+        "quotient": 4,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "A38-02-P",
+      "title": "Comet period example (source review)",
+      "expected": "AEV uses 76 years",
+      "method": "Review the underlying astronomical reference and variability of orbital periods separately. The arithmetic match is not independent evidence of the physical premise.",
+      "basis": "review",
+      "source": "appendix-038.html",
+      "section": "Documented examples",
+      "values": null,
+      "links": []
+    },
+    {
+      "id": "A38-03",
+      "title": "Bone-count example — arithmetic only",
+      "expected": "209 = 19 × 11",
+      "method": "Divide the number 209 stated in Appendix 38 by 19. This is not validation of anatomical counts or an assertion about the number of bones in any person.",
+      "basis": "documented",
+      "source": "appendix-038.html",
+      "section": "Documented examples",
+      "values": {
+        "quotient": 11,
+        "remainder": 0
+      },
+      "links": [
+        "sura-022.html"
+      ]
+    },
+    {
+      "id": "A38-03-P",
+      "title": "Bone-count example (source review)",
+      "expected": "AEV uses 209",
+      "method": "Review the cited or underlying anatomical counting convention and age/source definitions separately; no independent anatomical verification is claimed.",
+      "basis": "review",
+      "source": "appendix-038.html",
+      "section": "Documented examples",
+      "values": null,
+      "links": [
+        "sura-022.html"
+      ]
+    },
+    {
+      "id": "A38-04",
+      "title": "Pregnancy-duration example — arithmetic only",
+      "expected": "266 = 19 × 14; 38 = 19 × 2",
+      "method": "Divide the two numbers printed in the AEV quotation from the cited textbook by 19. This calculation does not independently establish pregnancy duration or validate a medical claim.",
+      "basis": "documented",
+      "source": "appendix-038.html",
+      "section": "Documented examples",
+      "values": {
+        "dayQuotient": 14,
+        "dayRemainder": 0,
+        "weekQuotient": 2,
+        "weekRemainder": 0
+      },
+      "links": [
+        "sura-022.html"
+      ]
+    },
+    {
+      "id": "A38-04-P",
+      "title": "Pregnancy-duration example (source review)",
+      "expected": "AEV cites 266 days and 38 weeks",
+      "method": "The precise edition and cited passage require separate review. Clinical estimates are not verified by checking divisibility. See also footnote 22:5.",
+      "basis": "review",
+      "source": "appendix-038.html",
+      "section": "Documented examples",
+      "values": null,
+      "links": [
+        "sura-022.html"
+      ]
+    },
+    {
+      "id": "F005-38",
+      "title": "Documented label relationships in 5:38, 12:31 and 12:50",
+      "expected": "43 = 43; difference 19",
+      "method": "Add the stated sura and verse labels and subtract 31 from 50. This checks the numerical relationship, not an independent Arabic word comparison.",
+      "basis": "structure",
+      "source": "sura-005.html",
+      "section": "Footnote 5:38",
+      "values": {
+        "first": 43,
+        "second": 43,
+        "interval": 19
+      },
+      "links": []
+    },
+    {
+      "id": "F009-24",
+      "title": "Published name values and verse label 24",
+      "expected": "1,254 = 19 × 66",
+      "method": "Add the two published gematrical values and verse label 24.",
+      "basis": "documented",
+      "source": "sura-009.html",
+      "section": "Footnote 9:24",
+      "values": {
+        "total": 1254
+      },
+      "links": []
+    },
+    {
+      "id": "F009-33A",
+      "title": "Documented name values and verse-reference construction",
+      "expected": "505725933619; remainder 0",
+      "method": "Concatenate 505 and 725 then the labels 9, 33, 61 and 9. The Arabic identity of the two passages is not independently established.",
+      "basis": "documented",
+      "source": "sura-009.html",
+      "section": "Footnote 9:33",
+      "values": {
+        "number": "505725933619",
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "F009-33B",
+      "title": "Verse count and verse-reference totals",
+      "expected": "3,902 + 9 + 33 + 61 + 9 + 1,230 = 5,244",
+      "method": "Use the literal inclusive range 9:33–61:9 and add the stated labels and name value. The footnote states 3,902 verses, while the inclusive count is 3,903. The saved AEV PDF (printed p. 113, PDF p. 136) confirms the wording and number. The precise exclusion convention is not stated; retain the difference rather than select an endpoint to force the match.",
+      "basis": "partial",
+      "source": "sura-009.html",
+      "section": "Footnote 9:33",
+      "values": {
+        "numbered": 3902,
+        "total": 5244
+      },
+      "links": []
+    },
+    {
+      "id": "F009-33C",
+      "title": "Published letter count and gematrical inputs plus verse count",
+      "expected": "13,110 = 19 × 690",
+      "method": "Add the four values printed in the footnote: 7,858, 120, 3,902 and 1,230. This is input arithmetic only; the inclusive range count differs as reported in F009-33B. Not an independent Arabic recount.",
+      "basis": "documented",
+      "source": "sura-009.html",
+      "section": "Footnote 9:33",
+      "values": {
+        "total": 13110
+      },
+      "links": []
+    },
+    {
+      "id": "F017-46",
+      "title": "Published references for the word alone",
+      "expected": "361 = 19 × 19",
+      "method": "Add the sura labels once per sura and the verse labels listed in the footnote. The semantic and Arabic word-reference selection is supplied by the AEV.",
+      "basis": "documented",
+      "source": "sura-017.html",
+      "section": "Footnote 17:46",
+      "values": {
+        "total": 361
+      },
+      "links": []
+    },
+    {
+      "id": "F027-82",
+      "title": "Decimal digits of 27:82",
+      "expected": "19",
+      "method": "Add the four digits of the published sura and verse labels.",
+      "basis": "structure",
+      "source": "sura-027.html",
+      "section": "Footnote 27:82",
+      "values": {
+        "total": 19
+      },
+      "links": []
+    },
+    {
+      "id": "F072-01",
+      "title": "Sura 72 verse count and published name values",
+      "expected": "532; 1,330; digit sum 19",
+      "method": "Read the actual numbered verse count and apply the three explicitly documented calculations using name values 504 and 1,230.",
+      "basis": "partial",
+      "source": "sura-072.html",
+      "section": "Footnote 72:1–28",
+      "values": {
+        "first": 532,
+        "second": 1330,
+        "digitTotal": 19
+      },
+      "links": []
+    },
+    {
+      "id": "F081-19",
+      "title": "Published name values and 81:19",
+      "expected": "1,330 = 19 × 70",
+      "method": "Add the given gematrical values and sura and verse labels.",
+      "basis": "documented",
+      "source": "sura-081.html",
+      "section": "Footnote 81:19",
+      "values": {
+        "total": 1330
       },
       "links": []
     }
@@ -4221,6 +5233,34 @@
     {
       "path": "assets/appendix-002/table-08.png",
       "sha256": "746a780b413cb87275485c56bfb05fe37deb8a7c4bac733e43be92aa301eeb98"
+    },
+    {
+      "path": "assets/appendix-002/table-01.png",
+      "sha256": "41b20f05963af65c86576b10c8366596cbc4bd523c637075781c26ad67fd430e"
+    },
+    {
+      "path": "assets/appendix-002/table-03.png",
+      "sha256": "e512e3a1661e004ae72fb882250281f228497cc88adc9522e9cd60c4ac805ab9"
+    },
+    {
+      "path": "assets/appendix-002/table-04.png",
+      "sha256": "b895106f5cfac407dfb37f073190b2e87d20142d4946665778e3b72c7f0ff141"
+    },
+    {
+      "path": "assets/appendix-002/table-05.png",
+      "sha256": "b23ca02643d5af8428940cdda1136997aa36726fa5c5dff5fe642c6e17e49360"
+    },
+    {
+      "path": "assets/appendix-002/table-11.png",
+      "sha256": "1df35d626ac5a8ec6967a297f1b9b6015faba4ad5897ce1bd9b9a1f7606e7239"
+    },
+    {
+      "path": "assets/appendix-024/table-011.png",
+      "sha256": "cc8922dbb8f0e31e6033352d942aab24fba603f5bdcdeddb27e1fa531941b172"
+    },
+    {
+      "path": "assets/appendix-002/box-432-digit-run-2.png",
+      "sha256": "2298b416aa13d204cf659e88b01ca2de0e31057e5da6f5617c33af19d6531557"
     }
   ]
 }

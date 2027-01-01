@@ -20,6 +20,6 @@ assert catalog['verificationPolicy']['mode']=='verification-only'
 for finding in catalog['findings']:
     assert re.fullmatch(r'(appendix|sura)-\d{3}\.html',finding['source']), finding
     assert finding['section'] and finding['expected'] and finding['method'], finding
-assert len(catalog['findings'])==92
+assert len(catalog['findings'])==164
 assert len(catalog['queue'])==255
 print('PASS: documented-source catalog, verification-only policy and no public arbitrary calculator or custom inputs.')

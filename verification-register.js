@@ -208,6 +208,108 @@ function calculate(rows,documentedKeyRows,a1,a29){
   a24selected('A24-37',rows.filter(r=>digitSum(r.sura)===9&&digitSum(r.actualVerses)===10),'numbered');
   a24selected('A24-40',rows.filter(r=>r.sura%2===1&&r.actualVerses%10===9));
   a24selected('A24-41',rows.filter(r=>r.actualVerses%10===7));
+  // Additional Appendix 2 checks. The occurrence lists and letter values are transcribed from
+  // the identified source tables, not a new Arabic corpus search.
+  const rashada=[[2,[186,256]],[4,[6]],[7,[146]],[11,[78,87,97]],[18,[10,17,24,66]],[21,[51]],[40,[29,38]],[49,[7]],[72,[2,10,14,21]]];
+  const khalifa=[[2,[30]],[38,[26]]];
+  const documentedRefs=[...rashada,...khalifa];
+  insist(documentedRefs.every(([s,vs])=>vs.every(v=>rows[s-1].verseNumbers.includes(v))),'Documented reference not found.');
+  const rashadaSuraSum=sum(rashada.map(r=>r[0])),rashadaVerseSum=sum(rashada.flatMap(r=>r[1]));
+  const khalifaSuraSum=sum(khalifa.filter(r=>!rashada.some(x=>x[0]===r[0])).map(r=>r[0])),khalifaVerseSum=sum(khalifa.flatMap(r=>r[1]));
+  set('A02-04',{total:40+29+38+38+26},{references:[[40,29],[40,38],[38,26]]});
+  set('A02-05',{total:rashadaSuraSum+rashadaVerseSum+khalifaSuraSum+khalifaVerseSum},{rashada,khalifa,repeatSura2CountedOnce:true});
+  set('A02-06',{rashad:rashadaSuraSum+rashadaVerseSum,khalifa:khalifaSuraSum+khalifaVerseSum},{rashada,khalifa,repeatSura2CountedOnce:true});
+  set('A02-09',{total:initialSum+505+725},{suras:initialed.map(r=>r.sura),documentedValues:[505,725]});
+  const rootRows=rashada.map(([s])=>rows[s-1]);
+  set('A02-10',{suraSum:rashadaSuraSum,numbered:sum(rootRows.map(r=>r.actualVerses)),total:rashadaSuraSum+sum(rootRows.map(r=>r.actualVerses))},rootRows.map(r=>[r.sura,r.actualVerses]));
+  const range2long=rows.slice(1,72).map(r=>({sura:r.sura,labels:r.verseNumbers.filter(v=>(r.sura!==2||v>=187)&&(r.sura!==72||v<=21))}));
+  big('A02-11',range2long.map(r=>String(r.sura)+r.labels.length+r.labels.join('')).join(''));
+  const a2t4=span(2,187,38,26),a2t4tot=spanTotals(a2t4);
+  set('A02-12',{suraSum:a2t4tot.suraSum,numbered:a2t4tot.numbered,total:a2t4tot.suraSum+a2t4tot.numbered},a2t4);
+  big('A02-13','505725'+rashada.filter(r=>r[0]<38).map(r=>String(r[0])+r[1].join('')).join('')+'3826');
+  const nameValues=[[1,2,200,5,10,40],[1,60,40,70,10,30],[1,60,8,100],[40,8,40,4],[200,300,1,4]];
+  const nameTotals=nameValues.map(sum);
+  set('A02-14',{total:nameTotals[0]+nameTotals[3]+nameTotals[4]},nameValues);
+  set('A02-15',{total:sum(nameTotals)},{nameValues,nameTotals});
+  set('A02-16',{total:505+725+81},{documentedValues:[505,725],reference:'3:81'});
+  set('A02-21',{position:initialed.findIndex(r=>r.sura===36)+1},{suras:initialed.map(r=>r.sura)});
+  set('A02-22',{total:36+3+612+505+725},{documentedValues:[612,505,725],reference:'36:3'});
+  const a2to35=span(3,81,35,rows[34].actualVerses),a2to36part=span(3,81,36,3);
+  set('A02-24',{numbered:spanTotals(a2to35).numbered,total:spanTotals(a2to35).numbered+1230},a2to35);
+  set('A02-25',{numbered:spanTotals(a2to36part).numbered,total:spanTotals(a2to36part).numbered+505},a2to36part);
+  set('A02-28',{suraSum:a2to36Totals.suraSum,total:a2to36Totals.suraSum+505+725+612},{documentedValues:[505,725,612]});
+  set('A02-32',{total:1230+5+19},{documentedValues:[1230],reference:'5:19'});
+  set('A02-34',{total:505+725+98+2},{documentedValues:[505,725],reference:'98:2'});
+  set('A02-37',{total:44+13},{reference:'44:13'});
+  set('A02-39B',{total:1230+72+sum(rashada.find(r=>r[0]===72)[1])},{documentedNameValue:1230,documentedVerseLabels:rashada.find(r=>r[0]===72)[1]});
+  const a2phrase=[1,30,1,40,50,1,200,400,800,10,40,50,200,60,6,30];
+  set('A02-40',{total:sum(a2phrase)},a2phrase);
+
+  // Additional Appendix 24 structural, marker, and documented-input checks.
+  const a24unmarked=uninitialed.filter(r=>r.godHits.length);
+  set('A24-05',{suras:a24unmarked.length,matchingVerses:sum(a24unmarked.map(r=>r.godHits.length))},a24unmarked.map(r=>({sura:r.sura,matchingVerses:r.godHits.length})));
+  const a24toEnd=uninitialed.filter(r=>r.sura>=9).map(r=>({sura:r.sura,numbered:r.actualVerses,verseSum:r.sumVerseNumbers})),a24endTotals=spanTotals(a24toEnd);
+  set('A24-16',{total:a24endTotals.suraSum+a24endTotals.numbered+a24endTotals.verseSum},a24toEnd);
+  set('A24-19',{total:sum(b29.map(r=>r.sura+r.numbered+r.digitsTen))},b29);
+  const a24ends9=rows.filter(r=>r.actualVerses%10===9).map(r=>({sura:r.sura,numbered:r.actualVerses,verseSum:r.sumVerseNumbers})),a24ends9Totals=spanTotals(a24ends9);
+  set('A24-20',{suraSum:a24ends9Totals.suraSum,numbered:a24ends9Totals.numbered,verseSum:a24ends9Totals.verseSum,total:a24ends9Totals.suraSum+a24ends9Totals.numbered+a24ends9Totals.verseSum},a24ends9);
+  function countDigit(rs,d){return sum(rs.flatMap(r=>r.verseNumbers.map(v=>[...String(v)].filter(x=>x===d).length)));}
+  const a24digitTotals=Object.fromEntries(['1','2','8','9'].map(d=>[d,countDigit(rows,d)]));
+  set('A24-21',{ones:a24digitTotals['1']},a24digitTotals);
+  set('A24-22',{ones:countDigit(uninitialed,'1')});
+  set('A24-23',{twos:a24digitTotals['2'],eights:a24digitTotals['8'],nines:a24digitTotals['9'],otherDigits:a24digitTotals['2']+a24digitTotals['8']+a24digitTotals['9'],total:sum(Object.values(a24digitTotals))},a24digitTotals);
+  const prime=n=>n>=2&&Array.from({length:Math.max(0,Math.floor(Math.sqrt(n))-1)},(_,i)=>i+2).every(d=>n%d!==0);
+  const a24prime=rows.filter(r=>prime(r.actualVerses));
+  a24digits('A24-30',a24prime);
+  const listedPrime=[1,9,13,33,43,45,57,63,81,87,93,97,101,103,105,107,111,113];
+  a24digits('A24-30-LIST',listedPrime.map(n=>rows[n-1]));
+  const threeDigit=rows.filter(r=>r.actualVerses>=100&&r.actualVerses<=999);
+  a24selected('A24-31',threeDigit.filter(r=>r.actualVerses%3===0));
+  a24selected('A24-32',rows.filter(r=>r.actualVerses>=129),'numbered');
+  const lastTwo=rows.map(r=>({sura:r.sura,labels:r.verseNumbers.slice(-2)}));
+  set('A24-42',{sevens:sum(lastTwo.flatMap(r=>r.labels.map(v=>[...String(v)].filter(d=>d==='7').length)))},lastTwo);
+  set('A24-46',{total:sum(lastTwo.flatMap(r=>r.labels.map(digitSum)))},lastTwo);
+  const threeOdd=threeDigit.filter(r=>r.actualVerses%2===1),threeOddBoth=threeOdd.filter(r=>r.sura%2===1);
+  set('A24-47',{suras:threeDigit.length,total:sum(threeDigit.map(r=>r.actualVerses%10))},threeDigit.map(r=>[r.sura,r.actualVerses]));
+  set('A24-48',{suras:threeOdd.length,total:sum(threeOdd.map(r=>r.actualVerses%10))},threeOdd.map(r=>[r.sura,r.actualVerses]));
+  a24selected('A24-49',threeOddBoth,'numbered');
+  set('A24-50',{total:sum(threeOddBoth.map(r=>digitSum(r.actualVerses)))},threeOddBoth.map(r=>[r.sura,r.actualVerses]));
+  set('A24-51',{total:sum(threeOddBoth.map(r=>digitSum(r.sura)))},threeOddBoth.map(r=>[r.sura,r.actualVerses]));
+  a24digits('A24-52',threeOddBoth.filter(r=>r.actualVerses%3===0));
+  a24digits('A24-53',rows.filter(r=>r.sura%2===1&&r.sura%9===0&&r.actualVerses%10===7&&prime(r.actualVerses)));
+  a24selected('A24-56',rows.filter(r=>r.sura%2===1&&r.sura%3===0&&r.actualVerses%3===0&&r.actualVerses%10===9));
+  const phraseRefs=[[9,31],[11,14],[13,30],[20,8],[20,98],[23,116],[27,26]];
+  set('A24-61',{total:sum(phraseRefs.map(r=>r[1]))},{documentedReferences:phraseRefs});
+  big('A24-63','9'+rows[8].actualVerses+rows[8].verseNumbers.join(''));
+  big('A24-64',rows.map(r=>String(r.actualVerses)+r.verseNumbers.filter(v=>v%2===1).map(v=>v%10).join('')).join(''));
+  big('A24-65',uninitialed.map(r=>r.verseNumbers.join('')).join(''));
+  big('A24-66','5057259'+rows[8].actualVerses,true);
+  const a24t41=span(3,82,9,127),a24t41tot=spanTotals(a24t41);
+  set('A24-67',{numbered:a24t41tot.numbered},a24t41);
+  const a24t41sum=span(3,81,9,127);
+  set('A24-68',{verseSum:spanTotals(a24t41sum).verseSum},{rows:a24t41sum,tableFirstRowSum:16860,intervalExcluding3_81:a24t41tot.verseSum,explanation:'Table 41 gives 119 verses of Sura 3 for the count, but its sum of 16,860 includes 3:81. These are two distinct table-specified boundaries.'});
+  const through378=hits.filter(h=>h.sura<3||h.sura===3&&h.verse<=78),from378=hits.filter(h=>(h.sura>3||h.sura===3&&h.verse>=78)&&h.sura<=9);
+  set('A24-69',{occurrences:sum(through378.map(h=>h.count)),markerAt378:through378.some(h=>h.sura===3&&h.verse===78)});
+  const after378=from378.filter(h=>!(h.sura===3&&h.verse===78));
+  set('A24-70',{occurrences:sum(after378.map(h=>h.count))},{hits:after378,including3_78:sum(from378.map(h=>h.count)),markersAt3_78:sum(from378.filter(h=>h.sura===3&&h.verse===78).map(h=>h.count)),sura3TableCount:132,explanation:'Table 42 gives 132 for the remaining part of Sura 3; the published English-marker count after 3:78 agrees. Including 3:78 gives three additional markers.'});
+
+  // Appendix 38: arithmetic on explicitly stated quantities only, not scientific validation.
+  set('A38-02',{quotient:Math.floor(76/19),remainder:76%19},{documentedInput:76});
+  set('A38-03',{quotient:Math.floor(209/19),remainder:209%19},{documentedInput:209});
+  set('A38-04',{dayQuotient:Math.floor(266/19),dayRemainder:266%19,weekQuotient:Math.floor(38/19),weekRemainder:38%19},{documentedInputs:[266,38]});
+
+  // Selected Quran footnotes, using the published verse labels and explicit inputs only.
+  set('F005-38',{first:5+38,second:12+31,interval:50-31},{references:[[5,38],[12,31],[12,50]]});
+  set('F009-24',{total:505+725+24},{documentedValues:[505,725],reference:'9:24'});
+  big('F009-33A','505725933619',true);
+  const foot933=span(9,33,61,9),foot933tot=spanTotals(foot933);
+  set('F009-33B',{numbered:foot933tot.numbered,total:foot933tot.numbered+9+33+61+9+1230},foot933);
+  set('F009-33C',{total:7858+120+3902+1230},{documentedValues:[7858,120,3902,1230],inclusiveObservedCount:foot933tot.numbered,explanation:'The published-input sum matches. The separate inclusive verse range check differs; the arithmetic does not independently validate the input 3,902.'});
+  const aloneRefs=[[7,[70]],[39,[45]],[40,[12,84]],[60,[4]]];
+  set('F017-46',{total:sum(aloneRefs.map(r=>r[0]+sum(r[1])))},{documentedReferences:aloneRefs});
+  set('F027-82',{total:digitSum(27)+digitSum(82)},{reference:'27:82'});
+  set('F072-01',{first:504+rows[71].actualVerses,second:1230+72+rows[71].actualVerses,digitTotal:digitSum(72)+digitSum(rows[71].actualVerses)},{documentedValues:[504,1230],numbered:rows[71].actualVerses});
+  set('F081-19',{total:81+19+505+725},{documentedValues:[505,725]});
   big('T27',columnSum(fields.map(r=>r.s+r.n+r.v+r.a),false));
   big('T28',columnSum(fields.map(r=>r.n+r.a),true),true);
   big('T29',columnSum(fields.map(r=>r.v+r.a),true));
@@ -234,17 +336,17 @@ if(typeof document==='undefined')return;
 const el=id=>document.getElementById(id), make=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
 const labels={structure:'AEV structure',marker:'AEV English marker',displayed:'Displayed Arabic phrase',partial:'Partial / documented input',documented:'Documented-input arithmetic',arabic:'Arabic corpus needed',review:'Method review needed'};
 let catalog, records, controller, fullResult;
-const sourceName=source=>{const m=/^(appendix|sura)-(\d{3})\.html$/.exec(source);if(m)return (m[1]==='appendix'?'Appendix ':'Sura ')+Number(m[2]);const image=/table-(\d+)\.png$/.exec(source);return image?'Original Table '+Number(image[1])+' image':source.replace('.html','');};
+const sourceName=source=>{const m=/^(appendix|sura)-(\d{3})\.html$/.exec(source);if(m)return (m[1]==='appendix'?'Appendix ':'Sura ')+Number(m[2]);const image=/table-(\d+)\.png$/.exec(source);return image?'Original Table '+Number(image[1])+' image':source.endsWith('.png')?'Original source image':source.replace('.html','');};
 const sourceLink=(source,label)=>{const a=make('a',label||sourceName(source));a.href=source;return a;};
 function pretty(obj){return Object.entries(obj||{}).map(([k,v])=>k.replace(/([a-z])([A-Z])/g,'$1 $2')+': '+(typeof v==='number'?v.toLocaleString('en-US'):v)).join(' · ');}
 function render(){
   const keyword=el('register-search').value.toLowerCase().trim(),filter=el('register-filter').value;
-  const shown=records.filter(f=>(filter==='all'||filter===f.basis||filter===f.status||filter===f.source)&&[f.id,f.title,sourceName(f.source),f.expected,f.section,f.method].join(' ').toLowerCase().includes(keyword));
+  const shown=records.filter(f=>(filter==='all'||filter===f.basis||filter===f.status||filter===f.source||f.links.includes(filter)||filter==='footnotes'&&f.source.startsWith('sura-'))&&[f.id,f.title,sourceName(f.source),f.expected,f.section,f.method].join(' ').toLowerCase().includes(keyword));
   const body=el('register-findings');body.replaceChildren();
   for(const f of shown){
     const card=make('article',undefined,'register-card');
     const top=make('div',undefined,'register-top');top.append(make('span',f.id+' · '+labels[f.basis],'register-label'));
-    const state=f.status==='match'?'Matches':f.status==='mismatch'?(f.id==='T11-PROSE'?'Source-text difference':'Does not match'):f.values?'Ready to check':'Pending';
+    const state=f.status==='match'?'Matches':f.status==='mismatch'?(f.id==='T11-PROSE'?'Source-text difference':'Difference — review'):f.values?'Ready to check':'Pending';
     top.append(make('span',state,'register-state '+(f.status||'pending')));card.append(top,make('h3',f.title),make('p',f.expected,'register-expected'),make('p',f.method));
     const links=make('p',undefined,'register-links');links.append(sourceLink(f.source,sourceName(f.source)+' — '+f.section));
     for(const s of f.links)links.append(sourceLink(s));
