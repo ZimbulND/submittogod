@@ -35,9 +35,11 @@
     return Array.from(doc.querySelectorAll('table tr')).map(function (row) {
       var cells = row.querySelectorAll('td');
       var link = row.querySelector('a[href]');
-      if (!cells.length || !link) return null;
-      var match = /^sura-(\d{3})\.html$/.exec(link.getAttribute('href'));
-      if (!match || !/^\d+$/.test(cells[0].textContent.trim())) return null;
+      if (!cells.length || !/^\d+$/.test(cells[0].textContent.trim())) return null;
+      // Netlify's pretty URLs rewrite links to /sura-NNN; raw files use sura-NNN.html.
+      assert(link);
+      var match = /^\/?sura-(\d{3})(?:\.html)?$/.exec(link.getAttribute('href'));
+      assert(match);
       assert(Number(match[1]) === Number(cells[0].textContent.trim()));
       return Number(match[1]);
     }).filter(function (n) { return n !== null; });

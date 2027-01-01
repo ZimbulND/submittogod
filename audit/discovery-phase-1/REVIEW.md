@@ -32,3 +32,7 @@ The candidate changes no verified Sura or Appendix HTML. The quote check uses th
 ## Release gate
 
 Review the draft content, then run a real browser against the candidate using a local static server or an authorized preview deployment. Confirm all four checks, absence of horizontal overflow at narrow widths, keyboard navigation, verse anchor behavior and no console errors. Confirm repository diff remains confined to the three editorial pages, their dedicated CSS and JavaScript, and this review note. Do not merge or publish until this review is complete.
+
+## Preview-specific correction
+
+The initial Netlify deploy preview confirmed desktop rendering of all three pages and the 52:35 direct verse link. The chapter-count check correctly failed rather than returning a false result: Netlify rewrites chapter links from `sura-NNN.html` to `/sura-NNN`. The checker now recognizes both formats and still rejects missing or mismatched numeric rows. Both formats are tested in the fixture harness. Retest the four checks in the updated preview.
