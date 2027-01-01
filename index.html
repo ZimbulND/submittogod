@@ -1,501 +1,69 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Submit To God Alone</title>
-<link rel="canonical" href="https://submittogod.org/">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<style>
-body{
-font-family:Arial,sans-serif;
-margin:0;
-line-height:1.7;
-color:#222;
-background:#fff;
-}
-
-nav{
-display:flex;
-justify-content:space-between;
-align-items:center;
-padding:18px 45px;
-border-bottom:1px solid #eee;
-background:white;
-position:sticky;
-top:0;
-z-index:1000;
-}
-
-.logo{
-font-size:20px;
-font-weight:bold;
-color:#0d3b66;
-}
-
-nav a{
-margin-left:20px;
-text-decoration:none;
-font-weight:bold;
-color:#0d3b66;
-}
-
-.hero{
-    text-align:center;
-    padding:15px 20px 15px;
-    background:linear-gradient(180deg,#f7f9fc 0%,#ffffff 100%);
-    }
-    
-    .hero-quote{
-font-size:22px;
-font-style:italic;
-max-width:900px;
-margin:16px auto 6px;
-line-height:1.5;
-}
-
-.hero-quote p{
-margin:0 0 6px;
-}
-
-.hero-quote strong{
-font-size:18px;
-font-style:normal;
-}
-.hero-reminder{
-    margin:20px 0 35px 0;
-    text-align:center;
-}
-
-.hero-reminder p{
-    font-style:italic;
-    font-size:18px;
-    margin-bottom:6px;
-}
-
-.hero-reminder strong{
-    font-size:16px;
-}
-
-    
-.hero h1{
-font-size:40px;
-color:#0d3b66;
-margin:0 0 18px;
-line-height:1.2;
-}
-
-.hero p{
-font-size:23px;
-max-width:850px;
-margin:14px auto;
-}
-
-.button{
-display:inline-block;
-padding:15px 28px;
-margin:8px;
-background:#0d3b66;
-color:white;
-text-decoration:none;
-border-radius:6px;
-font-weight:bold;
-font-size:17px;
-transition:0.3s;
-}
-
-.button:hover{
-opacity:0.9;
-}
-
-.button-light{
-display:inline-block;
-padding:15px 28px;
-margin:8px;
-background:white;
-color:#0d3b66;
-text-decoration:none;
-border:2px solid #0d3b66;
-border-radius:6px;
-font-weight:bold;
-font-size:17px;
-transition:0.3s;
-}
-
-.button-light:hover{
-background:#0d3b66;
-color:white;
-}
-
-.container{
-max-width:1000px;
-margin:auto;
-padding:28px 30px;
-}
-
-h2{
-color:#0d3b66;
-font-size:34px;
-margin-top:28px;
-margin-bottom:14px;
-}
-
-h3{
-color:#0d3b66;
-margin-top:0;
-}
-
-p{
-margin-top:10px;
-margin-bottom:14px;
-}
-
-.mission{
-background:#fff8e6;
-padding:28px;
-border-left:5px solid #d4af37;
-border-radius:8px;
-margin:10px 0 22px;
-}
-
-.gold-box{
-background:#fff8e6;
-border-left:5px solid #d4af37;
-padding:26px 28px;
-border-radius:8px;
-margin:22px 0;
-}
-
-.gold-box h2{
-margin-top:0;
-}
-
-.card-grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:18px;
-margin-top:18px;
-margin-bottom:24px;
-}
-
-.card{
-border:1px solid #ddd;
-padding:22px;
-border-radius:8px;
-background:#fafafa;
-transition:0.3s;
-}
-
-.card:hover{
-transform:translateY(-4px);
-box-shadow:0 8px 18px rgba(0,0,0,0.08);
-}
-
-.quote-box{
-background:#f7f9fc;
-border-left:5px solid #0d3b66;
-padding:24px 26px;
-border-radius:8px;
-margin:20px auto 26px;
-max-width:900px;
-}
-
-.quote-box h3{
-margin-top:0;
-margin-bottom:12px;
-color:#0d3b66;
-}
-
-.quote-box p{
-font-size:20px;
-font-style:italic;
-line-height:1.7;
-margin-bottom:0;
-}
-
-footer{
-text-align:center;
-background:#0d3b66;
-color:white;
-padding:36px 20px;
-margin-top:38px;
-}
-
-footer h3{
-color:white;
-}
-
-footer a{
-color:white;
-}
-
-@media(max-width:700px){
-
-nav{
-display:block;
-text-align:center;
-padding:18px;
-}
-
-.logo{
-font-size:28px;
-margin-bottom:14px;
-}
-
-nav a{
-display:block;
-margin:10px 0;
-font-size:20px;
-}
-
-.hero{
-padding:20px 22px 20px;
-}
-
-.hero h1{
-font-size:42px;
-line-height:1.1;
-}
-
-.hero p{
-font-size:20px;
-line-height:1.6;
-}
-
-.container{
-padding:18px 22px;
-}
-
-h2{
-font-size:30px;
-margin-top:15px;
-}
-
-h3{
-font-size:23px;
-}
-
-p,
-li{
-font-size:20px;
-line-height:1.8;
-}
-
-.card-grid{
-grid-template-columns:1fr;
-gap:15px;
-}
-
-.card{
-padding:22px;
-}
-
-.mission,
-.gold-box,
-.quote-box{
-padding:24px;
-}
-
-.quote-box p{
-font-size:20px;
-}
-
-.button,
-.button-light{
-font-size:18px;
-padding:15px 24px;
-}
-
-footer{
-font-size:18px;
-padding:34px 20px;
-}
-
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submit To GOD Alone | Explore the Quran &amp; Submission</title>
+  <meta name="description" content="Explore the questions of creation, GOD’s existence, the Quran’s mathematical miracle, and living in Submission to GOD alone.">
+  <link rel="canonical" href="https://submittogod.org/">
+  <link rel="stylesheet" href="discovery.css">
+  
 </head>
-
 <body>
-
-<nav>
-<div class="logo">Submit To God Alone</div>
-
-<div>
-<a href="index.html">Home</a>
-<a href="start-here.html">Start Here</a>
-<a href="quran.html">Quran</a>
-<a href="evidence.html">Evidence</a>
-<a href="appendices.html">Appendices</a>
-<a href="contact.html">Contact</a>
-</div>
-</nav>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">Submit To GOD Alone</a>
+      <nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="start-here.html">Start Here</a><a href="quran.html">Quran</a><a href="evidence.html">Evidence</a><a href="appendices.html">Appendices</a><a href="contact.html">Contact</a></nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
 
 <section class="hero">
-
-<h1>Submit To God Alone</h1>
-
-<p>
-Worship God Alone. Read the Quran directly. Verify everything personally. Seek guidance from God Alone and prepare for the Hereafter.
-</p>
-
-<div class="hero-quote">
-<p>
-"Your god is one god; there is no god but He, Most Gracious, Most Merciful."
-</p>
-<strong>Quran 2:163</strong>
-</div>
-
-<a href="start-here.html" class="button">Start Here</a>
-<a href="quran.html" class="button-light">Read The Quran</a>
-<a href="evidence.html" class="button-light">Evidence & Proof</a>
-<div class="hero-reminder">
-    <p>"You alone we worship. You alone we ask for help."</p>
-    <strong>Quran 1:5</strong>
-</div>
+  <div class="wrap hero-inner">
+    <div>
+      <h1>Submit to GOD Alone</h1>
+      <p class="hero-question">Where did we come from?<br>Why are we here?<br>Where are we going?</p>
+      <p class="lede">Whether you believe in GOD, have doubts, consider yourself agnostic, or do not believe, you are invited to reflect on these questions, examine the evidence, and read the Quran for yourself.</p>
+      <div class="actions"><a class="button primary" href="start-here.html">Begin Exploring</a><a class="button" href="evidence.html">Examine the Evidence</a><a class="button" href="quran.html">Read the Quran</a></div>
+    </div>
+    <div class="hero-aside">
+      <figure class="scripture" data-sura="2" data-verse="163"><blockquote>Your god is one god; there is no god but He, Most Gracious, Most Merciful.</blockquote><figcaption><a href="sura-002.html#v-163">Quran 2:163</a> · Authorized English Version</figcaption></figure>
+      <p>There is one Creator, Lord and Master of all humanity. To Him alone belongs all worship.</p>
+    </div>
+  </div>
 </section>
-
-<div class="container">
-
-<div class="mission">
-<h2>Our Mission</h2>
-
-<p>
-This website is dedicated to the worship of God Alone and the Quran as the complete and sufficient source of religious guidance.
-
-Visitors are encouraged to read, reflect, verify, and seek guidance directly from God.
-</p>
-
-<p>
-The purpose is not to pressure anyone, but to encourage reflection, verification, and submission to God Alone.
-</p>
+<div class="wrap content">
+  <section aria-labelledby="choose-heading">
+    <h2 id="choose-heading">Where would you like to begin?</h2>
+    <div class="grid three">
+      <article class="panel"><h3>Exploring GOD's existence</h3><p>Reflect on creation, the origin of life, our limited knowledge, and the reason for our existence.</p><a class="text-link" href="start-here.html#creation">Explore the questions of life</a></article>
+      <article class="panel"><h3>The Quran's divine origin</h3><p>Investigate the mathematical miracle based on 19, the Quran's challenge, and the documented evidence.</p><a class="text-link" href="evidence.html#verify">Examine Code 19</a></article>
+      <article class="panel"><h3>Living in Submission</h3><p>Learn what it means to worship GOD alone, follow His guidance, and prepare for the Hereafter.</p><a class="text-link" href="start-here.html#submission">Understand Submission</a></article>
+    </div>
+  </section>
+  <section class="split feature">
+    <div><h2>Read GOD's final scripture</h2><p>The Quran is the complete and sufficient source of religious guidance. GOD's revelations remain true and authoritative forever, regardless of changes in human knowledge, opinions, or technology.</p><p>Read the <em>Authorized English Version</em> translated by Rashad Khalifa, including the footnotes, introduction, and appendices.</p><div class="actions"><a class="button primary" href="sura-001.html">Begin with Sura 1</a><a class="button" href="quran-chapters.html">Browse all 114 suras</a><a class="button" href="quran.html">Full AEV contents</a></div></div>
+    <div class="soft"><figure class="scripture" data-sura="17" data-verse="36"><blockquote>You shall not accept any information, unless you verify it for yourself. I have given you the hearing, the eyesight, and the brain, and you are responsible for using them.</blockquote><figcaption><a href="sura-017.html#v-36">Quran 17:36</a> · Authorized English Version</figcaption></figure><p>Examine the evidence personally. Our understanding may be corrected; GOD's revelations are not subject to correction by human beings.</p></div>
+  </section>
+  <section class="mission">
+    <h2>One purpose</h2>
+    <p>SubmitToGod.org is dedicated to inviting humanity to recognize GOD, worship Him alone, follow His guidance, and prepare for the day we will be called to account. No person, institution, or technology can take the place of GOD. There is no compulsion in religion.</p>
+    <p>Seek guidance from GOD alone. Read, reflect, and verify.</p>
+    <figure class="scripture" data-sura="1" data-verse="5"><blockquote>You alone we worship. You alone we ask for help.</blockquote><figcaption><a href="sura-001.html#v-5">Quran 1:5</a> · Authorized English Version</figcaption></figure>
+  </section>
 </div>
 
-<div class="gold-box">
-<h2>What You Will Find Here</h2>
-
-<ul>
-<li>The Quran and the call to worship God Alone.</li>
-<li>Evidence for the Quran's divine authorship and preservation.</li>
-<li>Evidence for the Quran's mathematical structure and preservation.</li>
-<li>Appendices and study material for deeper verification.</li>
-<li>Reminders to read, reflect, investigate, and verify personally.</li>
-</ul>
-</div>
-
-<h2>What This Website Is About</h2>
-
-<div class="card-grid">
-
-<div class="card">
-<h3>God Alone</h3>
-<p>
-All worship, prayer, devotion, trust, and ultimate authority belong to God Alone.
-</p>
-</div>
-
-<div class="card">
-<h3>The Quran</h3>
-<p>
-The Quran is God's final scripture and the foundation for guidance, verification, and understanding Submission.
-</p>
-</div>
-
-<div class="card">
-<h3>Evidence</h3>
-<p>
-Study the evidence for the Quran's divine authorship, preservation, and mathematical structure.
-</p>
-</div>
-
-</div>
-
-<h2>Begin With The Quran</h2>
-
-<p>
-The strongest way to begin is simple: read the Quran from beginning to end while asking God Alone for guidance.
-</p>
-
-<p>
-Do not accept information blindly. Read, reflect, investigate, and verify personally.
-</p>
-
-<p>
-<a href="sura-001.html" class="button">Begin with Sura 1</a>
-<a href="quran-chapters.html" class="button-light">Browse all 114 Suras</a>
-</p>
-
-<div class="quote-box">
-<h3>Quran 17:36</h3>
-<p>
-"You shall not accept any information, unless you verify it for yourself. I have given you the hearing, the eyesight, and the brain, and you are responsible for using them."
-</p>
-</div>
-
-<h2>Explore The Site</h2>
-
-<div class="card-grid">
-
-<div class="card">
-<h3>Start Here</h3>
-<p>
-A simple introduction to Submission and the foundation of worshiping God Alone.
-</p>
-<a href="start-here.html" class="button">Start Here</a>
-</div>
-
-<div class="card">
-<h3>Authorized English Version</h3>
-<p>
-Open the AEV Contents hub for Proclaiming, Preface, Introduction, Quran Chapters, Index, and Appendices.
-</p>
-<a href="quran.html" class="button">AEV Contents</a>
-</div>
-
-<div class="card">
-<h3>Evidence & Proof</h3>
-<p>
-Study the Quran's mathematical miracle and the number 19 as God's signature upon the Quran.
-</p>
-<a href="evidence.html" class="button">Evidence</a>
-</div>
-
-<div class="card">
-<h3>Appendices</h3>
-<p>
-Explore additional explanations, evidence, and study material related to the Quran and Submission.
-</p>
-<a href="appendices.html" class="button">Appendices</a>
-</div>
-
-</div>
-
-<div class="quote-box">
-<h3>Quran 39:45</h3>
-<p>
-"When God ALONE is mentioned, the hearts of those who do not believe in the Hereafter shrink with aversion. But when others are mentioned beside Him, they become satisfied."
-</p>
-</div>
-
-<h2>Important Reminder</h2>
-
-<p>
-The message remains simple: worship God Alone, follow His guidance,
-lead a righteous life, and prepare for the Hereafter.
-</p>
-
-</div>
-
-<footer>
-
-<h3>Submit To God Alone</h3>
-<p><strong>Read. Reflect. Verify.</strong></p>
-
-<p>"You alone we worship. You alone we ask for help."</p>
-<p>Quran 1:5</p>
-
-<p>info@submittogod.org</p>    
-
-</footer>
-
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><strong>SubmitToGod.org</strong><p>Worship GOD Alone.</p></div>
+      <div class="footer-links">
+        <a href="quran.html">Authorized English Version</a>
+        <a href="contact.html">Contact</a>
+        <a href="mailto:info@submittogod.org">info@submittogod.org</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
-```
