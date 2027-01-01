@@ -162,6 +162,8 @@
   const engine={range,sum,same,divide,chapterIndex,analyzeSura,basmalahLetters,footnoteRows,keyNumbers,scanTotals,quickCheck};
   if(typeof module!=='undefined' && module.exports) module.exports=engine;
   if(typeof document==='undefined') return;
+  root.Code19Engine=engine;
+  if(!document.getElementById('run-quick')) return;
 
   const el=id=>document.getElementById(id);
   const make=(tag,text,cls)=>{const x=document.createElement(tag);if(text!==undefined)x.textContent=text;if(cls)x.className=cls;return x;};
