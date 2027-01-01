@@ -12,7 +12,7 @@ const rows=index.map(e=>reg.inspect(doc(fixtures['sura-'+String(e.sura).padStart
 const calculated=reg.calculate(rows,core.footnoteRows(doc(fixtures['sura-001.html'])),fixtures['appendix-001.html'],fixtures['appendix-029.html']);
 const findings=reg.evaluate(catalog,calculated);
 for(const f of findings.filter(x=>x.values))console.log(f.id,f.status,JSON.stringify(f.actual));
-assert.equal(findings.filter(f=>f.status==='match').length,58);
+assert.equal(findings.filter(f=>f.status==='match').length,84);
 assert.equal(findings.filter(f=>f.status==='pending').length,7);
 assert.deepEqual(findings.filter(f=>f.status==='mismatch').map(f=>f.id),['T11-PROSE']);
 assert.deepEqual(rows.flatMap(r=>r.continuations.map(c=>[r.sura,c.verse,c.markerCount])),[[12,81,0],[17,110,0],[29,17,2],[42,13,1],[47,38,0],[57,10,2]]);
@@ -36,4 +36,9 @@ assert.throws(()=>reg.calculate(rows,core.footnoteRows(doc(fixtures['sura-001.ht
 const changed=JSON.parse(JSON.stringify(fixtures['appendix-029.html']));changed[1][0][1]='101';
 const mutation=reg.calculate(rows,core.footnoteRows(doc(fixtures['sura-001.html'])),fixtures['appendix-001.html'],changed);
 assert.equal(reg.evaluate(catalog,mutation).find(f=>f.id==='B29-07').status,'mismatch');
+assert.deepEqual(calculated.results['A02-07'].details.rows,[{sura:1,numbered:7,verseSum:28},{sura:2,numbered:185,verseSum:17205}]);
+assert.deepEqual(calculated.results['A02-26'].details.at(-1),{sura:36,numbered:2,verseSum:3});
+assert.deepEqual(calculated.results['A02-29'].details[0],{sura:2,numbered:101,verseSum:23836});
+assert.deepEqual(calculated.results['A02-29'].details.at(-1),{sura:36,numbered:3,verseSum:6});
+assert.deepEqual(calculated.results['A24-37'].details.map(r=>r.sura),[9,45,54,72]);
 console.log('Full register checks passed; source hashes, continuation rules, exact division, mismatch and incomplete-scan handling verified.');

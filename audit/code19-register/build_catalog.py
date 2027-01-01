@@ -83,6 +83,43 @@ b29(10,'Odd sura labels and odd verse counts','7 suras; digit sums 45 + 69 = 114
 b29(11,'Concatenate the documented seven odd-sura pairs','30 digits; remainder 0','Concatenate the sura number and interval verse count of each of the seven Table 4 suras in order. Divide by 19.',values={'digits':30,'remainder':0},section='Item 11, Figure 1')
 b29(12,'Sura labels and last digits of verse labels','1,988 digits; remainder 0','From 9:1 through 27:29, write each sura label followed by the last digit of each numbered verse label in that sura. Concatenate in Quran order and divide by 19.',values={'digits':1988,'remainder':0},section='Item 12, Figure 2')
 
+# Appendix 2 and 24: fixed, explicitly documented calculations only.
+def a2(n,title,expected,method,values,basis='structure'):
+    add(f'A02-{n:02}',title,expected,method,basis,'appendix-002.html',f'The Proof · Item {n}',values)
+a2(7,'Gematrical inputs plus the range before 2:186','1,425 = 19 × 75','Table 2 explicitly lists 185 verses of Sura 2: read 1:1–2:185 inclusively and sum sura labels; add the documented inputs 505 and 725. The Arabic name values and occurrence boundary are supplied by the AEV, not independently counted.',{'total':1425},'partial')
+a2(8,'Sum of verse labels before 2:186','17,233 = 19 × 907','Sum actual numbered verse labels from 1:1 through 2:185, as Table 2 explicitly specifies.',{'verseSum':17233})
+a2(18,'Sura labels and verse count through 3:81','380 = 19 × 20','Add sura labels and inclusive numbered verse count from 1:1 to 3:81.',{'total':380})
+a2(23,'Sura 36 and the documented name values','1,349 = 19 × 71','Read the count of numbered verses in Sura 36, add sura label 36 and the documented gematrical inputs 505 and 725.',{'total':1349},'partial')
+a2(26,'Numbered verses before 36:3','3,705 = 19 × 195','Count numbered verses from 1:1 through 36:2: Table 7 explicitly lists two verses of Sura 36, excluding 36:3.',{'numbered':3705})
+a2(27,'Sum of verse labels before 36:3','257,925 = 19 × 13,575','Sum numbered verse labels from 1:1 through 36:2, as Table 7 explicitly specifies.',{'verseSum':257925})
+a2(29,'Verse labels, sura count and sura labels in 2:186–36:3','241,395 = 19 × 12,705','Sum actual verse labels, number of distinct suras and their labels in the inclusive documented interval.',{'total':241395})
+a2(30,'Sura count and label sum in 2:186–36:3','35 suras; 665 = 19 × 35','Count distinct suras in the documented interval and add their labels.',{'suras':35,'suraSum':665})
+a2(33,'Sura labels and verse count through 5:19','703 = 19 × 37','Add sura labels and inclusive numbered verse count from 1:1 to 5:19.',{'total':703})
+a2(36,'Sura labels and verse count through 44:13','5,415 = 19 × 19 × 15','Add sura labels and inclusive numbered verse count from 1:1 through 44:13.',{'total':5415})
+a2(39,'Numbered verses through 72:27','5,472 = 19 × 72 × 4','Count numbered verses from 1:1 through 72:27. This entry does not independently identify Arabic root occurrences.',{'numbered':5472})
+def a24(n,title,expected,method,values,basis='structure'):
+    add(f'A24-{n:02}',title,expected,method+' Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.',basis,'appendix-024.html',f'The Physical Evidence · Item {n}',values)
+a24(3,'GOD markers through Sura 9','1,273 = 19 × 67','Count whole-word uppercase GOD in numbered AEV verses from 1:1 to the end of Sura 9; not an Arabic Allah recount.',{'occurrences':1273},'marker')
+a24(15,'Uninitialed suras through Sura 9','703 = 19 × 37','Add the sura labels and actual numbered verse counts in uninitialed suras 1–9.',{'total':703})
+a24(18,'Sura labels, verse counts and verse labels from 9:1 to 74:30','207,670 = 19 × 10,930','Add the three quantities in the specified inclusive range using numbered AEV rows.',{'total':207670})
+a24(25,'Digit sums of sura labels and verse counts','975 + 906 = 1,881','For every sura, add decimal digits of its label and of its actual verse count; total these sums separately.',{'suraDigitSum':975,'verseDigitSum':906,'total':1881})
+a24(26,'Products of sura-label and verse-count digit sums','7,771 = 19 × 409','Multiply the two individual digit sums for each sura, then add the products.',{'total':7771})
+a24(27,'Digit sums for odd-numbered suras','513 + 437 = 950','Select odd-numbered suras and total the decimal-digit sums of their labels and verse counts.',{'suraDigitSum':513,'verseDigitSum':437,'total':950})
+a24(28,'Suras with at most 127 numbered verses','105 suras; 10,963 = 19 × 577','Select suras with numbered verse counts of 127 or less; add sura labels and numbered verse counts.',{'suras':105,'total':10963})
+a24(29,'Odd sura labels with odd numbered-verse counts','27 suras; 2,774 = 19 × 146','Select odd-numbered suras with odd numbered-verse counts; add labels and counts.',{'suras':27,'total':2774})
+a24(33,'Verse counts containing digits 1 and 2','1,159 = 19 × 61','Select suras whose decimal verse count contains both 1 and 2; add labels and counts.',{'total':1159})
+a24(34,'Single-digit suras with verse counts containing 1 and 2','2 suras; 247 = 19 × 13','Restrict the documented preceding selection to single-digit sura labels; sum their numbered verse counts.',{'suras':2,'numbered':247})
+a24(35,'Verse counts beginning with digit 1','30 suras; 126,122 = 19 × 6,638','Select suras whose verse count begins with 1; sum actual numbered verse labels in those suras.',{'suras':30,'verseSum':126122})
+a24(36,'Sura and verse-count digit sums totaling 19','10 suras; 1,216 = 19 × 64','Select suras whose label digit sum plus verse-count digit sum equals 19; add their actual labels and verse counts.',{'suras':10,'total':1216})
+a24(37,'Sura-label digit sum 9 and verse-count digit sum 10','247 = 19 × 13','Select suras satisfying the two explicitly stated decimal-digit sums and add their numbered verse counts.',{'numbered':247})
+a24(40,'Odd suras with verse counts ending in 9','646 = 19 × 34','Select odd-numbered suras whose numbered verse count ends in 9; add labels and counts.',{'total':646})
+a24(41,'Suras with verse counts ending in 7','7 suras; 798 = 19 × 42','Select suras whose numbered verse count ends in 7; add labels and counts.',{'suras':7,'total':798})
+# Cross-reference previously registered overlapping Appendix 24 observations.
+for f in findings:
+    img={ 'A02-07':2,'A02-08':2,'A02-26':7,'A02-27':7,'A02-29':8,'A02-30':8 }.get(f['id'])
+    if img: f['links'].append(f'assets/appendix-002/table-{img:02}.png')
+    if f['id'] in ['GOD-01','GOD-02','GOD-03','B29-07','SF-03','T25','T26']: f['links'].append('appendix-024.html')
+
 # Inventory source tables and mathematical footnote candidates; not an exhaustive semantic enumeration.
 sources=[]; queue=[]
 for path in sorted([*ROOT.glob('appendix-???.html'),*ROOT.glob('sura-???.html')]):
@@ -104,8 +141,9 @@ for path in sorted([*ROOT.glob('appendix-???.html'),*ROOT.glob('sura-???.html')]
             if re.search(r'\b(?:mathematical|gematrical|19-based|multiples? of 19|divisib\w* by 19|19\s*[x×]\s*\d+|code (?:of )?19)\b',s,re.I):
                 m=re.match(r'\*+\s*(\d+:\d+(?:-\d+)?)',s)
                 queue.append({'id':f'S{n:03}-F{i:02}','kind':'Quran footnote candidate','source':path.name,'title':(f'Footnote {m.group(1)}' if m else f'Footnote block {i}'),'locator':f'Footnote block {i}','priority':True})
-data={'schemaVersion':1,'sourceRevision':'d56f07fd322f00ad05c03f5fe00240b0d7ef5ac4','scope':'Verification only: curated documented AEV findings from Appendices 1 and 29 and Sura 1; existing written source-review inventory (not exhaustive). No new numerical patterns or miracle claims.','findings':findings,'sources':sources,'queue':queue}
+data={'schemaVersion':1,'sourceRevision':'d56f07fd322f00ad05c03f5fe00240b0d7ef5ac4','scope':'Verification only: curated documented AEV findings from Appendices 1, 2, 24 and 29 and Sura 1; existing written source-review inventory (not exhaustive). No new numerical patterns or miracle claims.','findings':findings,'sources':sources,'queue':queue}
 data['verificationPolicy']={'id': 'aev-documented-findings-only', 'mode': 'verification-only', 'authority': 'Mathematical findings documented by Rashad Khalifa in the Authorized English Version (AEV): appendices and Quran footnotes.', 'arabicCounting': 'Only when needed to reproduce a documented finding, using provenance-verified text and explicit documented counting conventions.', 'prohibited': ['Exploratory pattern searches', 'Arbitrary numerical inputs or combinations', 'New miracle claims', 'AI-generated interpretations of the mathematical code', 'Changing data or counting rules to force a match'], 'sourceReview': 'Inventory existing written AEV documentation only; no exploratory mathematical analysis.', 'failureHandling': 'Retain and disclose differences and pending findings; never modify source or method to force a match.'}
 data['evidenceAssets']=[{'path':f'assets/appendix-001/table-{i:02}.png','sha256':hashlib.sha256((ROOT/f'assets/appendix-001/table-{i:02}.png').read_bytes()).hexdigest()} for i in [12,13,16,17,18,26]]
+data['evidenceAssets'] += [{'path':f'assets/appendix-002/table-{i:02}.png','sha256':hashlib.sha256((ROOT/f'assets/appendix-002/table-{i:02}.png').read_bytes()).hexdigest()} for i in [2,7,8]]
 (ROOT/'verification-register-data.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 print('Findings:',len(findings),'calculable:',sum(f['values'] is not None for f in findings),'sources:',len(sources),'queue:',len(queue))

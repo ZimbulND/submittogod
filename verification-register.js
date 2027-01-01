@@ -148,6 +148,66 @@ function calculate(rows,documentedKeyRows,a1,a29){
   set('B29-10',{suras:odds.length,suraDigitSum:bSuraDigitSum,verseDigitSum:bVerseDigitSum,total:bSuraDigitSum+bVerseDigitSum,matchingRows:rowMatchCount(odds.map(r=>[r.sura,digitSum(r.sura),r.numbered,digitSum(r.numbered)]),expected4)},odds);
   big('B29-11',odds.map(r=>String(r.sura)+r.numbered).join(''));
   big('B29-12',beforeExtra.map(r=>String(r.sura)+r.verseNumbers.map(v=>String(v%10)).join('')).join(''));
+  // Appendix 2: Table 2 ends at 2:185; Table 7 ends at 36:2; Table 8 includes 2:186 and 36:3.
+  // The published table boundaries, not a choice of endpoint to force divisibility, define the ranges.
+  function span(s1,v1,s2,v2){
+    return rows.filter(r=>r.sura>=s1&&r.sura<=s2).map(r=>{
+      const verseNumbers=r.verseNumbers.filter(v=>(r.sura>s1||v>=v1)&&(r.sura<s2||v<=v2));
+      return {sura:r.sura,numbered:verseNumbers.length,verseSum:sum(verseNumbers)};
+    });
+  }
+  const spanTotals=rs=>({suras:rs.length,suraSum:sum(rs.map(r=>r.sura)),numbered:sum(rs.map(r=>r.numbered)),verseSum:sum(rs.map(r=>r.verseSum))});
+  const a2first=span(1,1,2,185), a2firstTotals=spanTotals(a2first);
+  set('A02-07',{total:505+725+a2firstTotals.suraSum+a2firstTotals.numbered},{rows:a2first,documentedGematricalValues:[505,725]});
+  set('A02-08',{verseSum:a2firstTotals.verseSum},a2first);
+  const a2to81=span(1,1,3,81),a2to81Totals=spanTotals(a2to81);
+  set('A02-18',{total:a2to81Totals.suraSum+a2to81Totals.numbered},a2to81);
+  set('A02-23',{total:36+rows[35].actualVerses+505+725},{sura:36,numbered:rows[35].actualVerses,documentedGematricalValues:[505,725]});
+  const a2to36=span(1,1,36,2),a2to36Totals=spanTotals(a2to36);
+  set('A02-26',{numbered:a2to36Totals.numbered},a2to36);
+  set('A02-27',{verseSum:a2to36Totals.verseSum},a2to36);
+  const a2from186=span(2,186,36,3),a2from186Totals=spanTotals(a2from186);
+  set('A02-29',{total:a2from186Totals.verseSum+a2from186Totals.suras+a2from186Totals.suraSum},a2from186);
+  set('A02-30',{suras:a2from186Totals.suras,suraSum:a2from186Totals.suraSum},a2from186);
+  const a2to5=span(1,1,5,19),a2to5Totals=spanTotals(a2to5);
+  set('A02-33',{total:a2to5Totals.suraSum+a2to5Totals.numbered},a2to5);
+  const a2to44=span(1,1,44,13),a2to44Totals=spanTotals(a2to44);
+  set('A02-36',{total:a2to44Totals.suraSum+a2to44Totals.numbered},a2to44);
+  const a2to72=span(1,1,72,27);
+  set('A02-39',{numbered:spanTotals(a2to72).numbered},a2to72);
+
+  // Appendix 24: reproduce the stated criteria on the AEV edition only.
+  const a24hits=hits.filter(h=>h.sura<=9);
+  set('A24-03',{occurrences:sum(a24hits.map(h=>h.count))},{hits:a24hits});
+  function a24selected(id,rs,kind='counts'){
+    const parts=rs.map(r=>({sura:r.sura,numbered:r.actualVerses,verseSum:r.sumVerseNumbers}));
+    const v=spanTotals(parts);
+    if(kind==='labels')set(id,{suras:v.suras,verseSum:v.verseSum},parts);
+    else if(kind==='numbered')set(id,{suras:v.suras,numbered:v.numbered},parts);
+    else set(id,{suras:v.suras,total:v.suraSum+v.numbered},parts);
+  }
+  a24selected('A24-15',uninitialed.filter(r=>r.sura<=9));
+  const a24range=span(9,1,74,30),a24rangeTotals=spanTotals(a24range);
+  set('A24-18',{total:a24rangeTotals.suraSum+a24rangeTotals.numbered+a24rangeTotals.verseSum},a24range);
+  function a24digits(id,rs,product=false){
+    const parts=rs.map(r=>({sura:r.sura,numbered:r.actualVerses,suraDigits:digitSum(r.sura),verseDigits:digitSum(r.actualVerses)}));
+    const suraDigitSum=sum(parts.map(r=>r.suraDigits)),verseDigitSum=sum(parts.map(r=>r.verseDigits));
+    if(product)set(id,{total:sum(parts.map(r=>r.suraDigits*r.verseDigits))},parts);
+    else set(id,{suraDigitSum,verseDigitSum,total:suraDigitSum+verseDigitSum},parts);
+  }
+  a24digits('A24-25',rows);
+  a24digits('A24-26',rows,true);
+  a24digits('A24-27',rows.filter(r=>r.sura%2===1));
+  a24selected('A24-28',rows.filter(r=>r.actualVerses<=127));
+  a24selected('A24-29',rows.filter(r=>r.sura%2===1&&r.actualVerses%2===1));
+  const both12=r=>String(r.actualVerses).includes('1')&&String(r.actualVerses).includes('2');
+  a24selected('A24-33',rows.filter(both12));
+  a24selected('A24-34',rows.filter(r=>r.sura<10&&both12(r)),'numbered');
+  a24selected('A24-35',rows.filter(r=>String(r.actualVerses).startsWith('1')),'labels');
+  a24selected('A24-36',rows.filter(r=>digitSum(r.sura)+digitSum(r.actualVerses)===19));
+  a24selected('A24-37',rows.filter(r=>digitSum(r.sura)===9&&digitSum(r.actualVerses)===10),'numbered');
+  a24selected('A24-40',rows.filter(r=>r.sura%2===1&&r.actualVerses%10===9));
+  a24selected('A24-41',rows.filter(r=>r.actualVerses%10===7));
   big('T27',columnSum(fields.map(r=>r.s+r.n+r.v+r.a),false));
   big('T28',columnSum(fields.map(r=>r.n+r.a),true),true);
   big('T29',columnSum(fields.map(r=>r.v+r.a),true));

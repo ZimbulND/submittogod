@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceRevision": "d56f07fd322f00ad05c03f5fe00240b0d7ef5ac4",
-  "scope": "Verification only: curated documented AEV findings from Appendices 1 and 29 and Sura 1; existing written source-review inventory (not exhaustive). No new numerical patterns or miracle claims.",
+  "scope": "Verification only: curated documented AEV findings from Appendices 1, 2, 24 and 29 and Sura 1; existing written source-review inventory (not exhaustive). No new numerical patterns or miracle claims.",
   "findings": [
     {
       "id": "SF-01",
@@ -46,7 +46,8 @@
         "digitSum": 19
       },
       "links": [
-        "appendix-029.html"
+        "appendix-029.html",
+        "appendix-024.html"
       ]
     },
     {
@@ -287,7 +288,9 @@
       "values": {
         "occurrences": 2698
       },
-      "links": []
+      "links": [
+        "appendix-024.html"
+      ]
     },
     {
       "id": "GOD-02",
@@ -300,7 +303,9 @@
       "values": {
         "sum": 118123
       },
-      "links": []
+      "links": [
+        "appendix-024.html"
+      ]
     },
     {
       "id": "Q-01",
@@ -347,7 +352,9 @@
         "verseSum": 333410,
         "total": 346199
       },
-      "links": []
+      "links": [
+        "appendix-024.html"
+      ]
     },
     {
       "id": "T26",
@@ -365,7 +372,8 @@
         "total": 156066
       },
       "links": [
-        "assets/appendix-001/table-26.png"
+        "assets/appendix-001/table-26.png",
+        "appendix-024.html"
       ]
     },
     {
@@ -831,7 +839,9 @@
         "inside": 2641,
         "outside": 57
       },
-      "links": []
+      "links": [
+        "appendix-024.html"
+      ]
     },
     {
       "id": "T18",
@@ -913,7 +923,9 @@
         "matchingVerses": 513,
         "matchingRows": 19
       },
-      "links": []
+      "links": [
+        "appendix-024.html"
+      ]
     },
     {
       "id": "B29-08",
@@ -989,6 +1001,367 @@
       "values": {
         "digits": 1988,
         "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "A02-07",
+      "title": "Gematrical inputs plus the range before 2:186",
+      "expected": "1,425 = 19 × 75",
+      "method": "Table 2 explicitly lists 185 verses of Sura 2: read 1:1–2:185 inclusively and sum sura labels; add the documented inputs 505 and 725. The Arabic name values and occurrence boundary are supplied by the AEV, not independently counted.",
+      "basis": "partial",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 7",
+      "values": {
+        "total": 1425
+      },
+      "links": [
+        "assets/appendix-002/table-02.png"
+      ]
+    },
+    {
+      "id": "A02-08",
+      "title": "Sum of verse labels before 2:186",
+      "expected": "17,233 = 19 × 907",
+      "method": "Sum actual numbered verse labels from 1:1 through 2:185, as Table 2 explicitly specifies.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 8",
+      "values": {
+        "verseSum": 17233
+      },
+      "links": [
+        "assets/appendix-002/table-02.png"
+      ]
+    },
+    {
+      "id": "A02-18",
+      "title": "Sura labels and verse count through 3:81",
+      "expected": "380 = 19 × 20",
+      "method": "Add sura labels and inclusive numbered verse count from 1:1 to 3:81.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 18",
+      "values": {
+        "total": 380
+      },
+      "links": []
+    },
+    {
+      "id": "A02-23",
+      "title": "Sura 36 and the documented name values",
+      "expected": "1,349 = 19 × 71",
+      "method": "Read the count of numbered verses in Sura 36, add sura label 36 and the documented gematrical inputs 505 and 725.",
+      "basis": "partial",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 23",
+      "values": {
+        "total": 1349
+      },
+      "links": []
+    },
+    {
+      "id": "A02-26",
+      "title": "Numbered verses before 36:3",
+      "expected": "3,705 = 19 × 195",
+      "method": "Count numbered verses from 1:1 through 36:2: Table 7 explicitly lists two verses of Sura 36, excluding 36:3.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 26",
+      "values": {
+        "numbered": 3705
+      },
+      "links": [
+        "assets/appendix-002/table-07.png"
+      ]
+    },
+    {
+      "id": "A02-27",
+      "title": "Sum of verse labels before 36:3",
+      "expected": "257,925 = 19 × 13,575",
+      "method": "Sum numbered verse labels from 1:1 through 36:2, as Table 7 explicitly specifies.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 27",
+      "values": {
+        "verseSum": 257925
+      },
+      "links": [
+        "assets/appendix-002/table-07.png"
+      ]
+    },
+    {
+      "id": "A02-29",
+      "title": "Verse labels, sura count and sura labels in 2:186–36:3",
+      "expected": "241,395 = 19 × 12,705",
+      "method": "Sum actual verse labels, number of distinct suras and their labels in the inclusive documented interval.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 29",
+      "values": {
+        "total": 241395
+      },
+      "links": [
+        "assets/appendix-002/table-08.png"
+      ]
+    },
+    {
+      "id": "A02-30",
+      "title": "Sura count and label sum in 2:186–36:3",
+      "expected": "35 suras; 665 = 19 × 35",
+      "method": "Count distinct suras in the documented interval and add their labels.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 30",
+      "values": {
+        "suras": 35,
+        "suraSum": 665
+      },
+      "links": [
+        "assets/appendix-002/table-08.png"
+      ]
+    },
+    {
+      "id": "A02-33",
+      "title": "Sura labels and verse count through 5:19",
+      "expected": "703 = 19 × 37",
+      "method": "Add sura labels and inclusive numbered verse count from 1:1 to 5:19.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 33",
+      "values": {
+        "total": 703
+      },
+      "links": []
+    },
+    {
+      "id": "A02-36",
+      "title": "Sura labels and verse count through 44:13",
+      "expected": "5,415 = 19 × 19 × 15",
+      "method": "Add sura labels and inclusive numbered verse count from 1:1 through 44:13.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 36",
+      "values": {
+        "total": 5415
+      },
+      "links": []
+    },
+    {
+      "id": "A02-39",
+      "title": "Numbered verses through 72:27",
+      "expected": "5,472 = 19 × 72 × 4",
+      "method": "Count numbered verses from 1:1 through 72:27. This entry does not independently identify Arabic root occurrences.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 39",
+      "values": {
+        "numbered": 5472
+      },
+      "links": []
+    },
+    {
+      "id": "A24-03",
+      "title": "GOD markers through Sura 9",
+      "expected": "1,273 = 19 × 67",
+      "method": "Count whole-word uppercase GOD in numbered AEV verses from 1:1 to the end of Sura 9; not an Arabic Allah recount. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "marker",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 3",
+      "values": {
+        "occurrences": 1273
+      },
+      "links": []
+    },
+    {
+      "id": "A24-15",
+      "title": "Uninitialed suras through Sura 9",
+      "expected": "703 = 19 × 37",
+      "method": "Add the sura labels and actual numbered verse counts in uninitialed suras 1–9. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 15",
+      "values": {
+        "total": 703
+      },
+      "links": []
+    },
+    {
+      "id": "A24-18",
+      "title": "Sura labels, verse counts and verse labels from 9:1 to 74:30",
+      "expected": "207,670 = 19 × 10,930",
+      "method": "Add the three quantities in the specified inclusive range using numbered AEV rows. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 18",
+      "values": {
+        "total": 207670
+      },
+      "links": []
+    },
+    {
+      "id": "A24-25",
+      "title": "Digit sums of sura labels and verse counts",
+      "expected": "975 + 906 = 1,881",
+      "method": "For every sura, add decimal digits of its label and of its actual verse count; total these sums separately. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 25",
+      "values": {
+        "suraDigitSum": 975,
+        "verseDigitSum": 906,
+        "total": 1881
+      },
+      "links": []
+    },
+    {
+      "id": "A24-26",
+      "title": "Products of sura-label and verse-count digit sums",
+      "expected": "7,771 = 19 × 409",
+      "method": "Multiply the two individual digit sums for each sura, then add the products. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 26",
+      "values": {
+        "total": 7771
+      },
+      "links": []
+    },
+    {
+      "id": "A24-27",
+      "title": "Digit sums for odd-numbered suras",
+      "expected": "513 + 437 = 950",
+      "method": "Select odd-numbered suras and total the decimal-digit sums of their labels and verse counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 27",
+      "values": {
+        "suraDigitSum": 513,
+        "verseDigitSum": 437,
+        "total": 950
+      },
+      "links": []
+    },
+    {
+      "id": "A24-28",
+      "title": "Suras with at most 127 numbered verses",
+      "expected": "105 suras; 10,963 = 19 × 577",
+      "method": "Select suras with numbered verse counts of 127 or less; add sura labels and numbered verse counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 28",
+      "values": {
+        "suras": 105,
+        "total": 10963
+      },
+      "links": []
+    },
+    {
+      "id": "A24-29",
+      "title": "Odd sura labels with odd numbered-verse counts",
+      "expected": "27 suras; 2,774 = 19 × 146",
+      "method": "Select odd-numbered suras with odd numbered-verse counts; add labels and counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 29",
+      "values": {
+        "suras": 27,
+        "total": 2774
+      },
+      "links": []
+    },
+    {
+      "id": "A24-33",
+      "title": "Verse counts containing digits 1 and 2",
+      "expected": "1,159 = 19 × 61",
+      "method": "Select suras whose decimal verse count contains both 1 and 2; add labels and counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 33",
+      "values": {
+        "total": 1159
+      },
+      "links": []
+    },
+    {
+      "id": "A24-34",
+      "title": "Single-digit suras with verse counts containing 1 and 2",
+      "expected": "2 suras; 247 = 19 × 13",
+      "method": "Restrict the documented preceding selection to single-digit sura labels; sum their numbered verse counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 34",
+      "values": {
+        "suras": 2,
+        "numbered": 247
+      },
+      "links": []
+    },
+    {
+      "id": "A24-35",
+      "title": "Verse counts beginning with digit 1",
+      "expected": "30 suras; 126,122 = 19 × 6,638",
+      "method": "Select suras whose verse count begins with 1; sum actual numbered verse labels in those suras. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 35",
+      "values": {
+        "suras": 30,
+        "verseSum": 126122
+      },
+      "links": []
+    },
+    {
+      "id": "A24-36",
+      "title": "Sura and verse-count digit sums totaling 19",
+      "expected": "10 suras; 1,216 = 19 × 64",
+      "method": "Select suras whose label digit sum plus verse-count digit sum equals 19; add their actual labels and verse counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 36",
+      "values": {
+        "suras": 10,
+        "total": 1216
+      },
+      "links": []
+    },
+    {
+      "id": "A24-37",
+      "title": "Sura-label digit sum 9 and verse-count digit sum 10",
+      "expected": "247 = 19 × 13",
+      "method": "Select suras satisfying the two explicitly stated decimal-digit sums and add their numbered verse counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 37",
+      "values": {
+        "numbered": 247
+      },
+      "links": []
+    },
+    {
+      "id": "A24-40",
+      "title": "Odd suras with verse counts ending in 9",
+      "expected": "646 = 19 × 34",
+      "method": "Select odd-numbered suras whose numbered verse count ends in 9; add labels and counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 40",
+      "values": {
+        "total": 646
+      },
+      "links": []
+    },
+    {
+      "id": "A24-41",
+      "title": "Suras with verse counts ending in 7",
+      "expected": "7 suras; 798 = 19 × 42",
+      "method": "Select suras whose numbered verse count ends in 7; add labels and counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 41",
+      "values": {
+        "suras": 7,
+        "total": 798
       },
       "links": []
     }
@@ -3836,6 +4209,18 @@
     {
       "path": "assets/appendix-001/table-26.png",
       "sha256": "e29b3f9e9e4b07890d8b5aba783fcbfa1d1d90c2992ec73250bb4019da5e23cd"
+    },
+    {
+      "path": "assets/appendix-002/table-02.png",
+      "sha256": "cdb9d919f2c1dea9f360d70647cbd1d0355394c96cc7e33193ab9b60c7319ce0"
+    },
+    {
+      "path": "assets/appendix-002/table-07.png",
+      "sha256": "b6568bc74d0ba21fd29b8600dee57c1370d35c9ed999daadfef4475c088add2a"
+    },
+    {
+      "path": "assets/appendix-002/table-08.png",
+      "sha256": "746a780b413cb87275485c56bfb05fe37deb8a7c4bac733e43be92aa301eeb98"
     }
   ]
 }
