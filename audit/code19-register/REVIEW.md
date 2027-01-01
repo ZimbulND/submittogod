@@ -34,4 +34,4 @@ The generator references the original pinned source revision. If source pages ch
 
 ## Next work
 
-Establish a provenance-verified Arabic reference corpus and reproducible normalization/counting conventions consistent with the AEV methodology. Complete the Appendix 1 Arabic frequency claims, examine Table 26 and the other documented tables, then work through Appendices 2, 24, 29, 38, the additional appendices and Quran footnotes. Expand the curated findings one source claim at a time; do not promote an inventory entry to "matched" until tested.
+Establish a provenance-verified Arabic reference corpus and reproducible normalization/counting conventions consistent with the AEV methodology. Complete the Appendix 1 Arabic frequency claims, examine Table 26 and the other documented tables, then work through Appendices 2, 24, 29, 38, the additional appendices and Quran footnotes. Expand the curated findings only one existing documented AEV claim at a time, as defined in SCOPE.md; do not promote an inventory entry to "matched" until tested. Do not conduct exploratory pattern searches or introduce additional miracle claims.

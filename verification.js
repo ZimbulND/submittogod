@@ -327,17 +327,9 @@
       scanController=null;start.disabled=false;cancel.hidden=true;updateSummary();
     }
   });
-  const input=el('number-input'),output=el('calculator-output');
-  el('calculate').disabled=false;el('sample').disabled=false;
-  el('sample').addEventListener('click',()=>{input.value='1 1 2 3 4 5 6 7';input.focus();});
-  el('calculator').addEventListener('submit',event=>{
-    event.preventDefault();
-    try{const d=divide(input.value);output.textContent='Quotient: '+d.quotient+'\nRemainder: '+d.remainder+'\n'+(d.divisible?'Divisible by 19.':'Not divisible by 19.');}
-    catch(e){output.textContent=e.message;}
-  });
   el('export-results').addEventListener('click',()=>{
     const data={format:'SubmitToGod.org Code 19 verification record v1',generatedAt:new Date().toISOString(),sourceSite:location.origin,
-      scope:'Published AEV structure, displayed Arabic phrase, and Sura 1 documented footnote values. Not an independent audit of the original Arabic corpus.',
+      scope:'Verification of documented AEV observations only; no new miracle claims. Published AEV structure, displayed Arabic phrase, and Sura 1 documented footnote values. Not an independent audit of the original Arabic corpus.',
       quickChecks:checkKeys.filter(k=>records[k]).map(k=>records[k]),fullScan:scanRecord};
     const blob=new Blob([JSON.stringify(data,null,2)+'\n'],{type:'application/json'});
     const url=URL.createObjectURL(blob),a=make('a');a.href=url;a.download='code-19-verification.json';document.body.append(a);a.click();a.remove();

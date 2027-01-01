@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceRevision": "d56f07fd322f00ad05c03f5fe00240b0d7ef5ac4",
-  "scope": "Curated detailed findings from Appendix 1 and Sura 1; automated table, priority-heading and keyword footnote review inventory (not exhaustive claim enumeration).",
+  "scope": "Verification only: curated documented AEV findings from Appendix 1 and Sura 1; existing written source-review inventory (not exhaustive). No new numerical patterns or miracle claims.",
   "findings": [
     {
       "id": "SF-01",
@@ -3423,5 +3423,20 @@
       "locator": "Footnote block 1",
       "priority": true
     }
-  ]
+  ],
+  "verificationPolicy": {
+    "id": "aev-documented-findings-only",
+    "mode": "verification-only",
+    "authority": "Mathematical findings documented by Rashad Khalifa in the Authorized English Version (AEV): appendices and Quran footnotes.",
+    "arabicCounting": "Only when needed to reproduce a documented finding, using provenance-verified text and explicit documented counting conventions.",
+    "prohibited": [
+      "Exploratory pattern searches",
+      "Arbitrary numerical inputs or combinations",
+      "New miracle claims",
+      "AI-generated interpretations of the mathematical code",
+      "Changing data or counting rules to force a match"
+    ],
+    "sourceReview": "Inventory existing written AEV documentation only; no exploratory mathematical analysis.",
+    "failureHandling": "Retain and disclose differences and pending findings; never modify source or method to force a match."
+  }
 }
