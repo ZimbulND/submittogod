@@ -76,7 +76,20 @@ p:last-child { margin-bottom: 0; }
 .example h3 { font-size: 1.3rem; }
 .equation { font-size: clamp(1.18rem, 3vw, 1.65rem); font-weight: 700; color: var(--navy); font-variant-numeric: tabular-nums; padding: .85rem 0; margin-bottom: .7rem; }
 .arabic { font-size: clamp(1.55rem, 4vw, 2rem); line-height: 1.6; width: 100%; text-align: center; margin-bottom: 0; }
-.example button { margin-top: auto; }
+.example button { margin-top: .15rem; }
+.evidence-grid { align-items: start; }
+.worked-example { width: 100%; min-width: 0; border: 1px solid var(--line); border-radius: 5px; padding: .2rem .75rem; background: var(--soft); overflow-wrap: anywhere; }
+.worked-example > summary { cursor: pointer; color: var(--navy); font-weight: 700; padding: .65rem 0; }
+.worked-example[open] > summary { border-bottom: 1px solid var(--line); }
+.worked-body { padding: .65rem 0 .75rem; }
+.worked-body p + p, .worked-body li + li { margin-top: .55rem; }
+.worked-list { padding-left: 1.25rem; margin: .3rem 0; }
+.worked-list li + li { margin-top: .35rem; }
+.worked-equation { color: var(--navy); font-weight: 700; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.word-counts { display: grid; grid-template-columns: repeat(auto-fit, minmax(4.6rem, 1fr)); gap: .35rem; width: 100%; margin: .2rem 0 .45rem; }
+.word-counts > div { min-width: 0; padding: .4rem .2rem; text-align: center; border: 1px solid var(--line); border-radius: 4px; background: var(--soft); }
+.word-counts dt { font-size: 1.35rem; line-height: 1.5; }
+.word-counts dd { font-size: .83rem; margin: 0; }
 .example button:disabled { cursor: wait; background: #526575; color: white; }
 .result:not(:empty) { margin: .8rem 0 0; padding: .65rem .8rem; background: var(--soft); border-left: 3px solid var(--navy); width: 100%; overflow-wrap: anywhere; }
 .result[data-state="failure"] { border-left-color: #a12e2e; background: #fff4f4; color: #742424; }

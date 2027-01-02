@@ -45,7 +45,7 @@
     <article class="panel example">
       <h3>114 suras</h3>
       <div class="equation">114 = 19 × 6</div>
-      <p>Count the distinct, numbered suras in the AEV chapter index, from 1 to 114. The total is divisible by 19.</p>
+      <p>A sura is a chapter of the Quran. Count the numbered suras in the AEV chapter index, from 1 through 114. Dividing 114 by 19 gives 6 with nothing left over (remainder 0).</p>
       <p><a href="quran-chapters.html">Open the Quran chapter index</a></p>
       <button type="button" hidden data-verify="chapters">Check the chapter index</button><p role="status" class="result" id="result-chapters"></p>
     </article>
@@ -53,7 +53,8 @@
       <h3>The Basmalah</h3>
       <p class="arabic" dir="rtl" lang="ar">بسم الله الرحمن الرحيم</p>
       <div class="equation">3 + 4 + 6 + 6 = 19</div>
-      <p>Count the base Arabic letters in each word of the displayed Basmalah. Spaces and vowel marks are not counted. This demonstrates the letter count for the displayed spelling, not a count of the entire Arabic corpus.</p>
+      <dl class="word-counts" aria-label="Arabic words and letter counts"><div><dt><span lang="ar" dir="rtl">بسم</span></dt><dd>3 letters</dd></div><div><dt><span lang="ar" dir="rtl">الله</span></dt><dd>4 letters</dd></div><div><dt><span lang="ar" dir="rtl">الرحمن</span></dt><dd>6 letters</dd></div><div><dt><span lang="ar" dir="rtl">الرحيم</span></dt><dd>6 letters</dd></div></dl>
+      <p>Read the four words in order and add their letter counts. Spaces and vowel marks are not counted. This checks the displayed spelling, not the entire Arabic Quran.</p>
       <p><a href="sura-001.html#v-1">Read 1:1 and its footnote</a></p>
       <button type="button" hidden data-verify="basmalah">Count these Arabic letters</button><p role="status" class="result" id="result-basmalah"></p>
     </article>
@@ -68,7 +69,8 @@
     <article class="panel example">
       <h3>The missing Basmalah</h3>
       <div class="equation">27 − 9 + 1 = 19</div>
-      <p>Sura 9 has no opening Basmalah. Sura 27 has an opening Basmalah and another within verse 30. From Sura 9 through Sura 27, inclusive, there are 19 suras.</p>
+      <p>Sura 9 has no opening Basmalah. Sura 27 has an opening Basmalah and another within verse 30. Subtracting 9 from 27 gives 18; adding 1 includes both endpoints, giving 19 suras.</p>
+      <p>To also check the documented sum of those sura numbers (342), <a href="verification.html#example-missing">open the worked verification example</a>.</p>
       <p><a href="sura-009.html#v-1">Read 9:1 and its footnote</a> · <a href="sura-027.html#v-30">Read 27:30</a> · <a href="appendix-029.html">Appendix 29: The Missing Basmalah</a></p>
       <button type="button" hidden data-verify="missing">Check the two suras</button><p role="status" class="result" id="result-missing"></p>
     </article>
