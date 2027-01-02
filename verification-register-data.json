@@ -1,0 +1,5266 @@
+{
+  "schemaVersion": 1,
+  "sourceRevision": "d56f07fd322f00ad05c03f5fe00240b0d7ef5ac4",
+  "scope": "Verification only: curated documented AEV findings from Appendices 1, 2, 24, 29 and 38 and selected Quran footnotes; existing written source-review inventory (not exhaustive). No new numerical patterns or miracle claims.",
+  "findings": [
+    {
+      "id": "SF-01",
+      "title": "Letters of the Basmalah",
+      "expected": "19 letters (3 + 4 + 6 + 6)",
+      "method": "Count base letters in the displayed Arabic phrase; exclude spaces and diacritics.",
+      "basis": "displayed",
+      "source": "appendix-001.html",
+      "section": "The Simple Facts · 1",
+      "values": {
+        "letters": 19
+      },
+      "links": [
+        "sura-001.html"
+      ]
+    },
+    {
+      "id": "SF-02",
+      "title": "Number of suras",
+      "expected": "114 = 19 × 6",
+      "method": "Count suras in the index and confirm published verse sequences.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "The Simple Facts · 2",
+      "values": {
+        "suras": 114
+      },
+      "links": []
+    },
+    {
+      "id": "SF-03",
+      "title": "Total verses including unnumbered Basmalahs",
+      "expected": "6,234 + 112 = 6,346; digit sum 19",
+      "method": "Count numbered verses and unnumbered opening Basmalahs from all pages. Also documented in Appendix 29, item 6.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "The Simple Facts · 3",
+      "values": {
+        "numbered": 6234,
+        "openings": 112,
+        "total": 6346,
+        "digitSum": 19
+      },
+      "links": [
+        "appendix-029.html",
+        "appendix-024.html"
+      ]
+    },
+    {
+      "id": "SF-04",
+      "title": "Occurrences of the Basmalah",
+      "expected": "114; absent in 9, twice in 27",
+      "method": "Count the translated phrase in verse rows, including 1:1 and 27:30.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "The Simple Facts · 4",
+      "values": {
+        "occurrences": 114,
+        "sura9": 0,
+        "sura27": 2
+      },
+      "links": [
+        "sura-009.html",
+        "sura-027.html",
+        "appendix-029.html"
+      ]
+    },
+    {
+      "id": "SF-05",
+      "title": "Suras from the missing to the extra Basmalah",
+      "expected": "19",
+      "method": "Count suras 9–27 inclusively. Also documented in Appendix 29, item 2.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "The Simple Facts · 5",
+      "values": {
+        "suras": 19
+      },
+      "links": [
+        "appendix-029.html"
+      ]
+    },
+    {
+      "id": "SF-06",
+      "title": "Sum of sura numbers 9–27",
+      "expected": "342 = 19 × 18",
+      "method": "Add the inclusive sura numbers. Also documented in Appendix 29, item 3.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "The Simple Facts · 6",
+      "values": {
+        "sum": 342
+      },
+      "links": [
+        "appendix-029.html"
+      ]
+    },
+    {
+      "id": "SF-07",
+      "title": "Words between the two Basmalahs in Sura 27",
+      "expected": "342 Arabic words",
+      "method": "Requires the Arabic textual boundary and token-counting convention.",
+      "basis": "arabic",
+      "source": "appendix-001.html",
+      "section": "The Simple Facts · 7",
+      "values": null,
+      "links": [
+        "sura-027.html",
+        "appendix-029.html"
+      ]
+    },
+    {
+      "id": "SF-08",
+      "title": "First revelation, 96:1–5: words",
+      "expected": "19 Arabic words",
+      "method": "Requires verified Arabic text and token-counting rules.",
+      "basis": "arabic",
+      "source": "appendix-001.html",
+      "section": "The Simple Facts · 8",
+      "values": null,
+      "links": [
+        "sura-096.html"
+      ]
+    },
+    {
+      "id": "SF-09",
+      "title": "First revelation, 96:1–5: letters",
+      "expected": "76 Arabic letters",
+      "method": "Requires verified Arabic text and letter-counting rules.",
+      "basis": "arabic",
+      "source": "appendix-001.html",
+      "section": "The Simple Facts · 9",
+      "values": null,
+      "links": [
+        "sura-096.html"
+      ]
+    },
+    {
+      "id": "SF-10",
+      "title": "Number of verses in Sura 96",
+      "expected": "19",
+      "method": "Count numbered verse rows in Sura 96.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "The Simple Facts · 10",
+      "values": {
+        "verses": 19
+      },
+      "links": [
+        "sura-096.html"
+      ]
+    },
+    {
+      "id": "SF-11",
+      "title": "Position of Sura 96 from the end",
+      "expected": "19th",
+      "method": "Count suras 96–114 inclusive.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "The Simple Facts · 11",
+      "values": {
+        "position": 19
+      },
+      "links": []
+    },
+    {
+      "id": "SF-12",
+      "title": "Letters in Sura 96",
+      "expected": "304 Arabic letters",
+      "method": "Requires verified Arabic text and letter-counting rules.",
+      "basis": "arabic",
+      "source": "appendix-001.html",
+      "section": "The Simple Facts · 12",
+      "values": null,
+      "links": [
+        "sura-096.html"
+      ]
+    },
+    {
+      "id": "SF-13",
+      "title": "Last revelation, Sura 110: words",
+      "expected": "19 Arabic words",
+      "method": "Requires verified Arabic text and word-counting rules.",
+      "basis": "arabic",
+      "source": "appendix-001.html",
+      "section": "The Simple Facts · 13",
+      "values": null,
+      "links": [
+        "sura-110.html"
+      ]
+    },
+    {
+      "id": "SF-14",
+      "title": "First verse of Sura 110: letters",
+      "expected": "19 Arabic letters",
+      "method": "Requires verified Arabic text and letter-counting rules.",
+      "basis": "arabic",
+      "source": "appendix-001.html",
+      "section": "The Simple Facts · 14",
+      "values": null,
+      "links": [
+        "sura-110.html"
+      ]
+    },
+    {
+      "id": "SF-15",
+      "title": "Quranic initials: letters, sets and suras",
+      "expected": "14 + 14 + 29 = 57",
+      "method": "Detect AEV initial prefixes; reproduce 14 sets and 29 suras. The 14 distinct Arabic letters are a documented input, not independently counted.",
+      "basis": "partial",
+      "source": "appendix-001.html",
+      "section": "The Simple Facts · 15",
+      "values": {
+        "sets": 14,
+        "suras": 29,
+        "documentedArabicLetters": 14,
+        "sum": 57
+      },
+      "links": []
+    },
+    {
+      "id": "SF-16",
+      "title": "Sum of initialed sura numbers plus sets",
+      "expected": "822 + 14 = 836",
+      "method": "Detect initialed suras and sets from AEV prefixes.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "The Simple Facts · 16",
+      "values": {
+        "suraSum": 822,
+        "sets": 14,
+        "sum": 836
+      },
+      "links": []
+    },
+    {
+      "id": "SF-17",
+      "title": "Uninitialed suras between 2 and 68",
+      "expected": "38",
+      "method": "Count uninitialed suras in the inclusive interval.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "The Simple Facts · 17",
+      "values": {
+        "suras": 38
+      },
+      "links": []
+    },
+    {
+      "id": "SF-18",
+      "title": "Alternating initialed/uninitialed runs",
+      "expected": "19",
+      "method": "Count contiguous runs of the two categories from 2 through 68.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "The Simple Facts · 18",
+      "values": {
+        "runs": 19
+      },
+      "links": []
+    },
+    {
+      "id": "SF-19",
+      "title": "Different numbers mentioned in the Quran",
+      "expected": "30 numbers; sum 162,146",
+      "method": "Recalculate the list printed in Appendix 1; identifying all number words in Arabic remains pending.",
+      "basis": "documented",
+      "source": "appendix-001.html",
+      "section": "The Simple Facts · 19",
+      "values": {
+        "count": 30,
+        "sum": 162146
+      },
+      "links": []
+    },
+    {
+      "id": "GOD-01",
+      "title": "Occurrences of GOD",
+      "expected": "2,698 = 19 × 142",
+      "method": "Count case-sensitive whole-word GOD in numbered AEV verses, joining continuation rows. Exclude headings, footnotes and unnumbered openings. English marker only; independent Arabic Allah count pending.",
+      "basis": "marker",
+      "source": "appendix-001.html",
+      "section": "Opening observations",
+      "values": {
+        "occurrences": 2698
+      },
+      "links": [
+        "appendix-024.html"
+      ]
+    },
+    {
+      "id": "GOD-02",
+      "title": "Sum of verse numbers containing GOD",
+      "expected": "118,123 = 19 × 6,217",
+      "method": "Sum each numbered verse label once when its grouped AEV verse contains uppercase GOD; repeat occurrences within a verse do not repeat the verse label.",
+      "basis": "marker",
+      "source": "appendix-001.html",
+      "section": "Opening observations",
+      "values": {
+        "sum": 118123
+      },
+      "links": [
+        "appendix-024.html"
+      ]
+    },
+    {
+      "id": "Q-01",
+      "title": "Sura 42 and Sura 50: sura number plus verse count",
+      "expected": "42 + 53 = 50 + 45 = 95",
+      "method": "Count actual verse rows and add sura number. This does not count Arabic Q initials.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "The Initial Q (Qaaf)",
+      "values": {
+        "sura42": 95,
+        "sura50": 95
+      },
+      "links": [
+        "sura-042.html",
+        "sura-050.html"
+      ]
+    },
+    {
+      "id": "Q-02",
+      "title": "Occurrences of Q in Suras 42 and 50",
+      "expected": "57 + 57 = 114",
+      "method": "Requires verified Arabic text and orthographic counting rules.",
+      "basis": "arabic",
+      "source": "appendix-001.html",
+      "section": "The Initial Q (Qaaf)",
+      "values": null,
+      "links": [
+        "sura-042.html",
+        "sura-050.html"
+      ]
+    },
+    {
+      "id": "T25",
+      "title": "Sura and verse number totals",
+      "expected": "6,555 + 6,234 + 333,410 = 346,199",
+      "method": "Sum actual sura labels, numbered verse counts, and numbered verse labels.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Table 25",
+      "values": {
+        "suraSum": 6555,
+        "numbered": 6234,
+        "verseSum": 333410,
+        "total": 346199
+      },
+      "links": [
+        "appendix-024.html"
+      ]
+    },
+    {
+      "id": "T26",
+      "title": "Totals for the 85 uninitialed suras",
+      "expected": "5,733 + 3,491 + 146,842 = 156,066",
+      "method": "Select uninitialed suras by the published AEV prefixes; sum the sura labels, counts and verse labels. Compare with the original Table 26 image.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Table 26",
+      "values": {
+        "suras": 85,
+        "suraSum": 5733,
+        "numbered": 3491,
+        "verseSum": 146842,
+        "total": 156066
+      },
+      "links": [
+        "assets/appendix-001/table-26.png",
+        "appendix-024.html"
+      ]
+    },
+    {
+      "id": "T27",
+      "title": "Sura number, counts, labels and sums",
+      "expected": "759 digits; remainder 0",
+      "method": "Concatenate each sura number, verse count, verse labels and their sum; add the resulting integers.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Table 27",
+      "values": {
+        "digits": 759,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "T28",
+      "title": "Verse counts and sums, left-justified",
+      "expected": "4,859,309,774; remainder 0",
+      "method": "Concatenate verse count and verse-label sum for each sura, pad to common width on the right with zeroes, then add.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Table 28",
+      "values": {
+        "number": "4859309774",
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "T29",
+      "title": "Verse labels and sums, left-justified",
+      "expected": "757 digits; remainder 0",
+      "method": "Concatenate verse labels and their sum for each sura; pad to common width on the right with zeroes, then add.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Table 29",
+      "values": {
+        "digits": 757,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "NC-01",
+      "title": "Numerical combination 1",
+      "expected": "12,692 digits; remainder 0",
+      "method": "Verse count, then verse labels per sura. Concatenate decimal representations without separators and divide by 19.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Superhuman Numerical Combinations · 1",
+      "values": {
+        "digits": 12692,
+        "remainder": 0
+      },
+      "links": [
+        "appendix-024.html"
+      ]
+    },
+    {
+      "id": "NC-02",
+      "title": "Numerical combination 2",
+      "expected": "12,696 digits; remainder 0 (digit length derived from the method)",
+      "method": "Verse labels, then verse count per sura; append total numbered verses. Concatenate decimal representations without separators and divide by 19.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Superhuman Numerical Combinations · 2",
+      "values": {
+        "digits": 12696,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "NC-03",
+      "title": "Numerical combination 3",
+      "expected": "12,930 digits; remainder 0",
+      "method": "Verse labels, sura number, verse count per sura; append total numbered verses. Concatenate decimal representations without separators and divide by 19.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Superhuman Numerical Combinations · 3",
+      "values": {
+        "digits": 12930,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "NC-04",
+      "title": "Numerical combination 4",
+      "expected": "12,930 digits; remainder 0",
+      "method": "Verse count, verse labels, sura number per sura; append total numbered verses. Concatenate decimal representations without separators and divide by 19.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Superhuman Numerical Combinations · 4",
+      "values": {
+        "digits": 12930,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "NC-05",
+      "title": "Numerical combination 5",
+      "expected": "12,836 digits; remainder 0",
+      "method": "Verse labels, then sum of labels per sura. Concatenate decimal representations without separators and divide by 19.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Superhuman Numerical Combinations · 5",
+      "values": {
+        "digits": 12836,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "NC-06",
+      "title": "Numerical combination 6",
+      "expected": "12,836 digits; remainder 0",
+      "method": "Sum of labels, then verse labels per sura. Concatenate decimal representations without separators and divide by 19.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Superhuman Numerical Combinations · 6",
+      "values": {
+        "digits": 12836,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "NC-07",
+      "title": "Numerical combination 7",
+      "expected": "12,836 digits; remainder 0",
+      "method": "Verse labels, then sum of labels per sura, in reverse sura order. Concatenate decimal representations without separators and divide by 19.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Superhuman Numerical Combinations · 7",
+      "values": {
+        "digits": 12836,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "NC-08",
+      "title": "Numerical combination 8",
+      "expected": "474 digits; remainder 0",
+      "method": "Total verse-label sum, total numbered verses, sura count; then sura number and verse count per sura. Concatenate decimal representations without separators and divide by 19.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Superhuman Numerical Combinations · 8",
+      "values": {
+        "digits": 474,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "NC-09",
+      "title": "Numerical combination 9",
+      "expected": "474 digits; remainder 0",
+      "method": "Same prefix as eighth number; then verse count and sura number per sura. Concatenate decimal representations without separators and divide by 19.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Superhuman Numerical Combinations · 9",
+      "values": {
+        "digits": 474,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "NC-10",
+      "title": "Numerical combination 10",
+      "expected": "377 digits; remainder 0",
+      "method": "Sum of verse labels per sura; append grand sum of verse labels. Concatenate decimal representations without separators and divide by 19.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Superhuman Numerical Combinations · 10",
+      "values": {
+        "digits": 377,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "NC-11",
+      "title": "Numerical combination 11",
+      "expected": "612 digits; remainder 0",
+      "method": "Sura count, total numbered verses; then sura number and sum of verse labels per sura. Concatenate decimal representations without separators and divide by 19.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Superhuman Numerical Combinations · 11",
+      "values": {
+        "digits": 612,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "NC-12",
+      "title": "Numerical combination 12",
+      "expected": "12,712 digits; remainder 0",
+      "method": "Sura count, total numbered verses, grand sum; then sura number and verse labels per sura. Concatenate decimal representations without separators and divide by 19.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Superhuman Numerical Combinations · 12",
+      "values": {
+        "digits": 12712,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "NC-13",
+      "title": "Numerical combination 13",
+      "expected": "235 digits; remainder 0",
+      "method": "Total numbered verses; verse count per sura; total numbered verses. Concatenate decimal representations without separators and divide by 19.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Superhuman Numerical Combinations · 13",
+      "values": {
+        "digits": 235,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "NC-14",
+      "title": "Numerical combination 14",
+      "expected": "12,479 digits; remainder 0",
+      "method": "Total numbered verses, sura count; all verse labels; total numbered verses, sura count. Concatenate decimal representations without separators and divide by 19.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Superhuman Numerical Combinations · 14",
+      "values": {
+        "digits": 12479,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "NC-15",
+      "title": "Numerical combination 15",
+      "expected": "12,774 digits; remainder 0",
+      "method": "Verse labels, then sura number plus verse count per sura. Concatenate decimal representations without separators and divide by 19.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Superhuman Numerical Combinations · 15",
+      "values": {
+        "digits": 12774,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "KEY",
+      "title": "The Key: Sura 1 footnote calculations",
+      "expected": "Four integers divisible by 19; combined integer has 38 digits",
+      "method": "Read the seven documented footnote rows and construct the four integers. Letter counts and gematrical values are documented inputs, not recounted Arabic values.",
+      "basis": "documented",
+      "source": "sura-001.html",
+      "section": "Footnote 1:1–7",
+      "values": {
+        "count": 4,
+        "remainder": 0,
+        "combinedDigits": 38
+      },
+      "links": []
+    },
+    {
+      "id": "T08",
+      "title": "Gematrical values and first suras of 14 initials",
+      "expected": "693 + 295 = 988; 693 + 29 = 722",
+      "method": "Read the fourteen rows of Table 8 and total their documented gematrical values and first-sura labels. The gematrical values are published inputs; 29 initialed suras are read from the AEV.",
+      "basis": "documented",
+      "source": "appendix-001.html",
+      "section": "Table 8",
+      "values": {
+        "letters": 14,
+        "gematricalSum": 693,
+        "firstSuraSum": 295,
+        "sum": 988,
+        "plusSuras": 722
+      },
+      "links": []
+    },
+    {
+      "id": "T09",
+      "title": "Distribution of the Quranic initials",
+      "expected": "79 + 1,954 = 2,033",
+      "method": "Read the counts and sura lists in Table 9 and independently sum each row. Count the two Noons as documented. This checks the published inputs, not full Arabic letter counts.",
+      "basis": "documented",
+      "source": "appendix-001.html",
+      "section": "Table 9",
+      "values": {
+        "initials": 79,
+        "suraSum": 1954,
+        "total": 2033,
+        "matchingRows": 14
+      },
+      "links": []
+    },
+    {
+      "id": "T11",
+      "title": "Parameters of the fourteen initials",
+      "expected": "43,423 + 295 + 514 = 44,232 = 19 × 2,328",
+      "method": "Add the sura labels, verse labels and published frequencies in Table 11, plus first- and last-sura labels. Frequencies are documented inputs. Table 11 (printed AEV p. 386) gives 2,328; the preceding prose (p. 385) gives 2,348, a source-text conflict separately registered as T11-PROSE.",
+      "basis": "documented",
+      "source": "appendix-001.html",
+      "section": "Table 11",
+      "values": {
+        "parameterSum": 43423,
+        "firstSuraSum": 295,
+        "lastSuraSum": 514,
+        "total": 44232,
+        "quotient": 2328,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "T11-PROSE",
+      "title": "Source-text discrepancy: Table 11 quotient",
+      "expected": "Preceding prose (printed p. 385): 44,232 = 19 × 2,348",
+      "method": "Compare the quotient printed in the preceding paragraph with exact division of the table’s recalculated total. Table 11 (printed p. 386) correctly states 2,328. Both readings were confirmed in the supplied AEV PDF, PDF pages 408–409; the table total matches. Preserve both readings unchanged.",
+      "basis": "documented",
+      "source": "appendix-001.html",
+      "section": "Prose introducing Table 11",
+      "values": {
+        "quotient": 2348
+      },
+      "links": []
+    },
+    {
+      "id": "T12",
+      "title": "Initialed suras, initials and initialed verses",
+      "expected": "822 + 79 + 30 = 931",
+      "method": "Read the AEV initial prefixes; count initial labels and verses containing them. Use the documented convention of two Noons for the spelled-out NuN in 68:1. This is not an Arabic corpus count.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Table 12",
+      "values": {
+        "suraSum": 822,
+        "initials": 79,
+        "initialedVerses": 30,
+        "total": 931
+      },
+      "links": [
+        "assets/appendix-001/table-12.png"
+      ]
+    },
+    {
+      "id": "T13",
+      "title": "Products of sura numbers and initial counts",
+      "expected": "2,022 + 30 = 2,052",
+      "method": "Multiply each initialed sura label by its initial count as defined in Table 12, add all products, and add the number of initialed verses.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Table 13",
+      "values": {
+        "productSum": 2022,
+        "initialedVerses": 30,
+        "total": 2052
+      },
+      "links": [
+        "assets/appendix-001/table-13.png"
+      ]
+    },
+    {
+      "id": "T14",
+      "title": "Numbered verses, initialed verses and gematrical values",
+      "expected": "822 + 2,743 + 30 + 3,435 = 7,030",
+      "method": "Read actual AEV sura/verse labels and the declared number of initialed verses; use the corresponding gematrical values printed in Table 14. Compare each row with Table 14.",
+      "basis": "partial",
+      "source": "appendix-001.html",
+      "section": "Table 14",
+      "values": {
+        "suraSum": 822,
+        "numbered": 2743,
+        "initialedVerses": 30,
+        "gematricalSum": 3435,
+        "total": 7030,
+        "matchingRows": 29
+      },
+      "links": []
+    },
+    {
+      "id": "T15",
+      "title": "Products of sura numbers and numbered-verse counts",
+      "expected": "60,071 + 30 + 3,435 = 63,536",
+      "method": "Follow Table 15: multiply sura number by numbered verse count for each initialed sura; add initialed verses and the documented gematrical values from Table 14.",
+      "basis": "partial",
+      "source": "appendix-001.html",
+      "section": "Table 15",
+      "values": {
+        "productSum": 60071,
+        "initialedVerses": 30,
+        "gematricalSum": 3435,
+        "total": 63536
+      },
+      "links": []
+    },
+    {
+      "id": "T16",
+      "title": "Totals for the 29 initialed suras",
+      "expected": "822 + 2,743 + 186,568 = 190,133",
+      "method": "Select initialed suras using published AEV prefixes; sum sura labels, numbered verse counts and verse labels. Compare with the original image.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Table 16",
+      "values": {
+        "suras": 29,
+        "suraSum": 822,
+        "numbered": 2743,
+        "verseSum": 186568,
+        "total": 190133
+      },
+      "links": [
+        "assets/appendix-001/table-16.png"
+      ]
+    },
+    {
+      "id": "T17",
+      "title": "Successive sums of sura labels",
+      "expected": "Initialed: 15,675; uninitialed: 237,785",
+      "method": "For every sura, sum labels 1 through that sura. Add these successive sums separately for initialed and uninitialed suras.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "Table 17",
+      "values": {
+        "initialed": 15675,
+        "uninitialed": 237785
+      },
+      "links": [
+        "assets/appendix-001/table-17.png"
+      ]
+    },
+    {
+      "id": "I-01",
+      "title": "Numbered verses between the first and last initials",
+      "expected": "5,263 = 19 × 277",
+      "method": "Count numbered verses from 2:1 to 68:1 inclusively, using the actual AEV verse labels.",
+      "basis": "structure",
+      "source": "appendix-001.html",
+      "section": "NuN (Noon)",
+      "values": {
+        "verses": 5263
+      },
+      "links": [
+        "sura-002.html",
+        "sura-068.html"
+      ]
+    },
+    {
+      "id": "GOD-03",
+      "title": "GOD markers within and outside the initial boundaries",
+      "expected": "2,641 within; 57 outside",
+      "method": "Count uppercase whole-word GOD in numbered AEV verses from 2:1 through 68:1, and separately outside that interval. This is the English marker, not an independent Arabic Allah count.",
+      "basis": "marker",
+      "source": "appendix-001.html",
+      "section": "NuN (Noon); The Word “God”",
+      "values": {
+        "inside": 2641,
+        "outside": 57
+      },
+      "links": [
+        "appendix-024.html"
+      ]
+    },
+    {
+      "id": "T18",
+      "title": "Sura and verse labels outside the initial boundaries",
+      "expected": "1,798 + 634 = 2,432; 57 occurrences",
+      "method": "Outside 2:1–68:1, count uppercase GOD markers; add each matching sura label and each matching verse label once. Compare with Table 18.",
+      "basis": "marker",
+      "source": "appendix-001.html",
+      "section": "Table 18",
+      "values": {
+        "suraSum": 1798,
+        "verseSum": 634,
+        "total": 2432,
+        "occurrences": 57
+      },
+      "links": [
+        "assets/appendix-001/table-18.png"
+      ]
+    },
+    {
+      "id": "T19",
+      "title": "First and last GOD-marked verses in each matching sura",
+      "expected": "85 suras; 3,910 + 4,260 = 8,170",
+      "method": "Identify suras with uppercase GOD markers in numbered AEV verses. Add the sura labels and count the inclusive first-to-last verse span for each. This is an English-marker check.",
+      "basis": "marker",
+      "source": "appendix-001.html",
+      "section": "Table 19",
+      "values": {
+        "suras": 85,
+        "suraSum": 3910,
+        "inclusiveSpan": 4260,
+        "total": 8170
+      },
+      "links": []
+    },
+    {
+      "id": "B29-04",
+      "title": "Sura and verse of the extra Basmalah",
+      "expected": "27 + 30 = 57",
+      "method": "Verify the embedded translated Basmalah at 27:30, then add its sura and verse labels.",
+      "basis": "structure",
+      "source": "appendix-029.html",
+      "section": "Item 4",
+      "values": {
+        "sura": 27,
+        "verse": 30,
+        "sum": 57
+      },
+      "links": [
+        "sura-027.html"
+      ]
+    },
+    {
+      "id": "B29-05",
+      "title": "The extra Basmalah and nineteen: verse 30",
+      "expected": "27:30 and 74:30",
+      "method": "Locate the embedded translated Basmalah at 27:30 and the AEV wording of 74:30 (“Over it is nineteen”). This reproduces the documented location observation, not a new numerical claim.",
+      "basis": "structure",
+      "source": "appendix-029.html",
+      "section": "Item 5",
+      "values": {
+        "extraBasmalahAt30": true,
+        "nineteenAt30": true
+      },
+      "links": [
+        "sura-027.html",
+        "sura-074.html"
+      ]
+    },
+    {
+      "id": "B29-07",
+      "title": "Verses containing GOD before the extra Basmalah",
+      "expected": "513 = 19 × 27",
+      "method": "Count numbered AEV verses with the uppercase whole-word marker GOD from 9:1 through 27:29. Compare each sura count with Appendix 29, Table 1. The original Arabic Allah count remains unverified.",
+      "basis": "marker",
+      "source": "appendix-029.html",
+      "section": "Item 7, Table 1",
+      "values": {
+        "matchingVerses": 513,
+        "matchingRows": 19
+      },
+      "links": [
+        "appendix-024.html"
+      ]
+    },
+    {
+      "id": "B29-08",
+      "title": "Verse count and verse-label sum before the extra Basmalah",
+      "expected": "1,951 + 117,673 = 119,624",
+      "method": "Count numbered verses and sum their verse labels from 9:1 through 27:29, as explicitly listed in Table 2. Compare every sura row.",
+      "basis": "structure",
+      "source": "appendix-029.html",
+      "section": "Item 8, Table 2",
+      "values": {
+        "numbered": 1951,
+        "verseSum": 117673,
+        "total": 119624,
+        "matchingRows": 19
+      },
+      "links": []
+    },
+    {
+      "id": "B29-09",
+      "title": "Verse labels whose digits sum to 10",
+      "expected": "1,951 + 177 = 2,128",
+      "method": "In the documented interval 9:1–27:29, count labels whose decimal digits add to 10. Add the count to the total numbered verses. Compare the published Table 3 rows.",
+      "basis": "structure",
+      "source": "appendix-029.html",
+      "section": "Item 9, Table 3",
+      "values": {
+        "numbered": 1951,
+        "matchingVerses": 177,
+        "total": 2128,
+        "matchingRows": 19
+      },
+      "links": []
+    },
+    {
+      "id": "B29-10",
+      "title": "Odd sura labels and odd verse counts",
+      "expected": "7 suras; digit sums 45 + 69 = 114",
+      "method": "Within 9:1–27:29, select only the odd-numbered suras with odd verse counts. Add the decimal digit sums of the sura labels and verse counts; compare with Table 4.",
+      "basis": "structure",
+      "source": "appendix-029.html",
+      "section": "Item 10, Table 4",
+      "values": {
+        "suras": 7,
+        "suraDigitSum": 45,
+        "verseDigitSum": 69,
+        "total": 114,
+        "matchingRows": 7
+      },
+      "links": []
+    },
+    {
+      "id": "B29-11",
+      "title": "Concatenate the documented seven odd-sura pairs",
+      "expected": "30 digits; remainder 0",
+      "method": "Concatenate the sura number and interval verse count of each of the seven Table 4 suras in order. Divide by 19.",
+      "basis": "structure",
+      "source": "appendix-029.html",
+      "section": "Item 11, Figure 1",
+      "values": {
+        "digits": 30,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "B29-12",
+      "title": "Sura labels and last digits of verse labels",
+      "expected": "1,988 digits; remainder 0",
+      "method": "From 9:1 through 27:29, write each sura label followed by the last digit of each numbered verse label in that sura. Concatenate in Quran order and divide by 19.",
+      "basis": "structure",
+      "source": "appendix-029.html",
+      "section": "Item 12, Figure 2",
+      "values": {
+        "digits": 1988,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "A02-07",
+      "title": "Gematrical inputs plus the range before 2:186",
+      "expected": "1,425 = 19 × 75",
+      "method": "Table 2 explicitly lists 185 verses of Sura 2: read 1:1–2:185 inclusively and sum sura labels; add the documented inputs 505 and 725. The Arabic name values and occurrence boundary are supplied by the AEV, not independently counted.",
+      "basis": "partial",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 7",
+      "values": {
+        "total": 1425
+      },
+      "links": [
+        "assets/appendix-002/table-02.png"
+      ]
+    },
+    {
+      "id": "A02-08",
+      "title": "Sum of verse labels before 2:186",
+      "expected": "17,233 = 19 × 907",
+      "method": "Sum actual numbered verse labels from 1:1 through 2:185, as Table 2 explicitly specifies.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 8",
+      "values": {
+        "verseSum": 17233
+      },
+      "links": [
+        "assets/appendix-002/table-02.png"
+      ]
+    },
+    {
+      "id": "A02-18",
+      "title": "Sura labels and verse count through 3:81",
+      "expected": "380 = 19 × 20",
+      "method": "Add sura labels and inclusive numbered verse count from 1:1 to 3:81.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 18",
+      "values": {
+        "total": 380
+      },
+      "links": []
+    },
+    {
+      "id": "A02-23",
+      "title": "Sura 36 and the documented name values",
+      "expected": "1,349 = 19 × 71",
+      "method": "Read the count of numbered verses in Sura 36, add sura label 36 and the documented gematrical inputs 505 and 725.",
+      "basis": "partial",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 23",
+      "values": {
+        "total": 1349
+      },
+      "links": [
+        "sura-036.html"
+      ]
+    },
+    {
+      "id": "A02-26",
+      "title": "Numbered verses before 36:3",
+      "expected": "3,705 = 19 × 195",
+      "method": "Count numbered verses from 1:1 through 36:2: Table 7 explicitly lists two verses of Sura 36, excluding 36:3.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 26",
+      "values": {
+        "numbered": 3705
+      },
+      "links": [
+        "assets/appendix-002/table-07.png"
+      ]
+    },
+    {
+      "id": "A02-27",
+      "title": "Sum of verse labels before 36:3",
+      "expected": "257,925 = 19 × 13,575",
+      "method": "Sum numbered verse labels from 1:1 through 36:2, as Table 7 explicitly specifies.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 27",
+      "values": {
+        "verseSum": 257925
+      },
+      "links": [
+        "assets/appendix-002/table-07.png"
+      ]
+    },
+    {
+      "id": "A02-29",
+      "title": "Verse labels, sura count and sura labels in 2:186–36:3",
+      "expected": "241,395 = 19 × 12,705",
+      "method": "Sum actual verse labels, number of distinct suras and their labels in the inclusive documented interval.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 29",
+      "values": {
+        "total": 241395
+      },
+      "links": [
+        "assets/appendix-002/table-08.png"
+      ]
+    },
+    {
+      "id": "A02-30",
+      "title": "Sura count and label sum in 2:186–36:3",
+      "expected": "35 suras; 665 = 19 × 35",
+      "method": "Count distinct suras in the documented interval and add their labels.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 30",
+      "values": {
+        "suras": 35,
+        "suraSum": 665
+      },
+      "links": [
+        "assets/appendix-002/table-08.png"
+      ]
+    },
+    {
+      "id": "A02-33",
+      "title": "Sura labels and verse count through 5:19",
+      "expected": "703 = 19 × 37",
+      "method": "Add sura labels and inclusive numbered verse count from 1:1 to 5:19.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 33",
+      "values": {
+        "total": 703
+      },
+      "links": []
+    },
+    {
+      "id": "A02-36",
+      "title": "Sura labels and verse count through 44:13",
+      "expected": "5,415 = 19 × 19 × 15",
+      "method": "Add sura labels and inclusive numbered verse count from 1:1 through 44:13.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 36",
+      "values": {
+        "total": 5415
+      },
+      "links": []
+    },
+    {
+      "id": "A02-39",
+      "title": "Numbered verses through 72:27",
+      "expected": "5,472 = 19 × 72 × 4",
+      "method": "Count numbered verses from 1:1 through 72:27. This entry does not independently identify Arabic root occurrences.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 39",
+      "values": {
+        "numbered": 5472
+      },
+      "links": [
+        "sura-072.html"
+      ]
+    },
+    {
+      "id": "A24-03",
+      "title": "GOD markers through Sura 9",
+      "expected": "1,273 = 19 × 67",
+      "method": "Count whole-word uppercase GOD in numbered AEV verses from 1:1 to the end of Sura 9; not an Arabic Allah recount. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "marker",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 3",
+      "values": {
+        "occurrences": 1273
+      },
+      "links": [
+        "sura-009.html"
+      ]
+    },
+    {
+      "id": "A24-15",
+      "title": "Uninitialed suras through Sura 9",
+      "expected": "703 = 19 × 37",
+      "method": "Add the sura labels and actual numbered verse counts in uninitialed suras 1–9. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 15",
+      "values": {
+        "total": 703
+      },
+      "links": []
+    },
+    {
+      "id": "A24-18",
+      "title": "Sura labels, verse counts and verse labels from 9:1 to 74:30",
+      "expected": "207,670 = 19 × 10,930",
+      "method": "Add the three quantities in the specified inclusive range using numbered AEV rows. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 18",
+      "values": {
+        "total": 207670
+      },
+      "links": []
+    },
+    {
+      "id": "A24-25",
+      "title": "Digit sums of sura labels and verse counts",
+      "expected": "975 + 906 = 1,881",
+      "method": "For every sura, add decimal digits of its label and of its actual verse count; total these sums separately. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 25",
+      "values": {
+        "suraDigitSum": 975,
+        "verseDigitSum": 906,
+        "total": 1881
+      },
+      "links": []
+    },
+    {
+      "id": "A24-26",
+      "title": "Products of sura-label and verse-count digit sums",
+      "expected": "7,771 = 19 × 409",
+      "method": "Multiply the two individual digit sums for each sura, then add the products. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 26",
+      "values": {
+        "total": 7771
+      },
+      "links": []
+    },
+    {
+      "id": "A24-27",
+      "title": "Digit sums for odd-numbered suras",
+      "expected": "513 + 437 = 950",
+      "method": "Select odd-numbered suras and total the decimal-digit sums of their labels and verse counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 27",
+      "values": {
+        "suraDigitSum": 513,
+        "verseDigitSum": 437,
+        "total": 950
+      },
+      "links": []
+    },
+    {
+      "id": "A24-28",
+      "title": "Suras with at most 127 numbered verses",
+      "expected": "105 suras; 10,963 = 19 × 577",
+      "method": "Select suras with numbered verse counts of 127 or less; add sura labels and numbered verse counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 28",
+      "values": {
+        "suras": 105,
+        "total": 10963
+      },
+      "links": []
+    },
+    {
+      "id": "A24-29",
+      "title": "Odd sura labels with odd numbered-verse counts",
+      "expected": "27 suras; 2,774 = 19 × 146",
+      "method": "Select odd-numbered suras with odd numbered-verse counts; add labels and counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 29",
+      "values": {
+        "suras": 27,
+        "total": 2774
+      },
+      "links": []
+    },
+    {
+      "id": "A24-33",
+      "title": "Verse counts containing digits 1 and 2",
+      "expected": "1,159 = 19 × 61",
+      "method": "Select suras whose decimal verse count contains both 1 and 2; add labels and counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 33",
+      "values": {
+        "total": 1159
+      },
+      "links": []
+    },
+    {
+      "id": "A24-34",
+      "title": "Single-digit suras with verse counts containing 1 and 2",
+      "expected": "2 suras; 247 = 19 × 13",
+      "method": "Restrict the documented preceding selection to single-digit sura labels; sum their numbered verse counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 34",
+      "values": {
+        "suras": 2,
+        "numbered": 247
+      },
+      "links": []
+    },
+    {
+      "id": "A24-35",
+      "title": "Verse counts beginning with digit 1",
+      "expected": "30 suras; 126,122 = 19 × 6,638",
+      "method": "Select suras whose verse count begins with 1; sum actual numbered verse labels in those suras. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 35",
+      "values": {
+        "suras": 30,
+        "verseSum": 126122
+      },
+      "links": []
+    },
+    {
+      "id": "A24-36",
+      "title": "Sura and verse-count digit sums totaling 19",
+      "expected": "10 suras; 1,216 = 19 × 64",
+      "method": "Select suras whose label digit sum plus verse-count digit sum equals 19; add their actual labels and verse counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 36",
+      "values": {
+        "suras": 10,
+        "total": 1216
+      },
+      "links": []
+    },
+    {
+      "id": "A24-37",
+      "title": "Sura-label digit sum 9 and verse-count digit sum 10",
+      "expected": "247 = 19 × 13",
+      "method": "Select suras satisfying the two explicitly stated decimal-digit sums and add their numbered verse counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 37",
+      "values": {
+        "numbered": 247
+      },
+      "links": []
+    },
+    {
+      "id": "A24-40",
+      "title": "Odd suras with verse counts ending in 9",
+      "expected": "646 = 19 × 34",
+      "method": "Select odd-numbered suras whose numbered verse count ends in 9; add labels and counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 40",
+      "values": {
+        "total": 646
+      },
+      "links": []
+    },
+    {
+      "id": "A24-41",
+      "title": "Suras with verse counts ending in 7",
+      "expected": "7 suras; 798 = 19 × 42",
+      "method": "Select suras whose numbered verse count ends in 7; add labels and counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 41",
+      "values": {
+        "suras": 7,
+        "total": 798
+      },
+      "links": []
+    },
+    {
+      "id": "A02-04",
+      "title": "Selected documented Rashad and Khalifa references",
+      "expected": "171 = 19 × 9",
+      "method": "Add the explicitly listed sura and verse labels, counting Sura 40 once for 40:29 and 40:38.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 4",
+      "values": {
+        "total": 171
+      },
+      "links": [
+        "assets/appendix-002/table-01.png"
+      ]
+    },
+    {
+      "id": "A02-05",
+      "title": "Rashada and Khalifa reference-label sums",
+      "expected": "1,463 = 19 × 77",
+      "method": "Transcribe Appendix 2 Table 1 occurrence-reference groups; sum each sura label once (including the shared Sura 2 only once) and all listed verse labels. This does not independently identify Arabic occurrences.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 5",
+      "values": {
+        "total": 1463
+      },
+      "links": [
+        "assets/appendix-002/table-01.png"
+      ]
+    },
+    {
+      "id": "A02-06",
+      "title": "Separate Rashada and Khalifa reference-label sums",
+      "expected": "1,369 and 94",
+      "method": "Follow Table 1, where 2 is already counted in the Rashada column and omitted as a repeat from the Khalifa sura-label sum. Use published references, not an Arabic corpus recount.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 6",
+      "values": {
+        "rashad": 1369,
+        "khalifa": 94
+      },
+      "links": [
+        "assets/appendix-002/table-01.png"
+      ]
+    },
+    {
+      "id": "A02-09",
+      "title": "Initialed sura labels and published name values",
+      "expected": "822 + 1,230 = 2,052",
+      "method": "Identify initialed suras from AEV prefixes and add their labels to the two published gematrical inputs 505 and 725.",
+      "basis": "partial",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 9",
+      "values": {
+        "total": 2052
+      },
+      "links": []
+    },
+    {
+      "id": "A02-10",
+      "title": "Verse counts in the published Rashada sura list",
+      "expected": "224 + 1,144 = 1,368",
+      "method": "Read the nine suras from Table 3; count their numbered AEV verses and add the sura labels. The selection is documented input.",
+      "basis": "partial",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 10",
+      "values": {
+        "suraSum": 224,
+        "numbered": 1144,
+        "total": 1368
+      },
+      "links": [
+        "assets/appendix-002/table-03.png"
+      ]
+    },
+    {
+      "id": "A02-11",
+      "title": "Documented 11,087-digit construction",
+      "expected": "11,087 digits; remainder 0",
+      "method": "As Item 11 explicitly specifies, start with Sura 2 and its 100 verses (187–286); for each sura concatenate its label, the included verse count, and the included numbered verse labels, ending at 72:21 inclusive.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 11",
+      "values": {
+        "digits": 11087,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "A02-12",
+      "title": "Sura labels and counts from 2:187 to 38:26",
+      "expected": "740 + 3,801 = 4,541",
+      "method": "Table 4 explicitly excludes 2:186 and includes 38:26. Add the sura labels and count the numbered verses within the specified interval.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 12",
+      "values": {
+        "suraSum": 740,
+        "numbered": 3801,
+        "total": 4541
+      },
+      "links": [
+        "assets/appendix-002/table-04.png"
+      ]
+    },
+    {
+      "id": "A02-13",
+      "title": "Documented name values and occurrence-reference construction",
+      "expected": "Remainder 0",
+      "method": "Concatenate 505 and 725, then the grouped Table 1 Rashada sura and verse labels before 38:26, ending with 38 and 26. Arabic word occurrences are documented inputs. The reconstructed number using the grouped Table 1 references gives remainder 4, not 0; the printed construction is abbreviated. Table 1 and the abbreviated construction were confirmed against the supplied AEV PDF, printed pp. 407 and 409 (PDF pp. 430 and 432). Retain this unresolved difference without changing the listed inputs.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 13",
+      "values": {
+        "remainder": 0
+      },
+      "links": [
+        "assets/appendix-002/table-01.png",
+        "assets/appendix-002/box-432-digit-run-2.png"
+      ]
+    },
+    {
+      "id": "A02-14",
+      "title": "Three published name values",
+      "expected": "855 = 19 × 45",
+      "method": "Sum the published letter values for Abraham, Muhammad and Rashad (Table 5). This is documented-input arithmetic.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 14",
+      "values": {
+        "total": 855
+      },
+      "links": [
+        "assets/appendix-002/table-05.png"
+      ]
+    },
+    {
+      "id": "A02-15",
+      "title": "Five published name values",
+      "expected": "1,235 = 19 × 65",
+      "method": "Transcribe and add the individual published letter values for the five names in Table 5.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 15",
+      "values": {
+        "total": 1235
+      },
+      "links": [
+        "assets/appendix-002/table-05.png"
+      ]
+    },
+    {
+      "id": "A02-16",
+      "title": "Published name values and verse 81",
+      "expected": "1,311 = 19 × 69",
+      "method": "Add documented values 505 and 725 and the verse label 81. Item 17 repeats this calculation; see footnote 3:81.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 16",
+      "values": {
+        "total": 1311
+      },
+      "links": [
+        "sura-003.html"
+      ]
+    },
+    {
+      "id": "A02-21",
+      "title": "Position of Sura 36 among initialed suras",
+      "expected": "19th",
+      "method": "Order the AEV initialed suras by their actual labels and find the position of Sura 36.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 21",
+      "values": {
+        "position": 19
+      },
+      "links": [
+        "sura-036.html"
+      ]
+    },
+    {
+      "id": "A02-22",
+      "title": "Published phrase and name values with 36:3",
+      "expected": "1,881 = 19 × 99",
+      "method": "Add the published phrase value 612, documented name values 505 and 725 and labels 36 and 3.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 22",
+      "values": {
+        "total": 1881
+      },
+      "links": []
+    },
+    {
+      "id": "A02-24",
+      "title": "Numbered verses from 3:81 to the start of Sura 36",
+      "expected": "3,330 + 1,230 = 4,560",
+      "method": "Include 3:81 and all succeeding verses through the end of Sura 35 (before the beginning of Sura 36); add documented name value 1,230.",
+      "basis": "partial",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 24",
+      "values": {
+        "numbered": 3330,
+        "total": 4560
+      },
+      "links": []
+    },
+    {
+      "id": "A02-25",
+      "title": "Numbered verses from 3:81 through 36:3",
+      "expected": "3,333 + 505 = 3,838",
+      "method": "Count the numbered verses in the inclusive interval and add documented name value 505.",
+      "basis": "partial",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 25",
+      "values": {
+        "numbered": 3333,
+        "total": 3838
+      },
+      "links": []
+    },
+    {
+      "id": "A02-28",
+      "title": "Sura labels 1–36 and published gematrical values",
+      "expected": "666 + 505 + 725 + 612 = 2,508",
+      "method": "Add sura labels 1–36 and the three documented values.",
+      "basis": "partial",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 28",
+      "values": {
+        "suraSum": 666,
+        "total": 2508
+      },
+      "links": []
+    },
+    {
+      "id": "A02-32",
+      "title": "Published name values with 5:19",
+      "expected": "1,254 = 19 × 66",
+      "method": "Add the documented name value 1,230 and labels 5 and 19. Also documented in footnote 5:19.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 32",
+      "values": {
+        "total": 1254
+      },
+      "links": [
+        "sura-005.html"
+      ]
+    },
+    {
+      "id": "A02-34",
+      "title": "Published name values with 98:2",
+      "expected": "1,330 = 19 × 70",
+      "method": "Add documented values 505 and 725 and labels 98 and 2. Also documented in footnote 98:1–2.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 34",
+      "values": {
+        "total": 1330
+      },
+      "links": [
+        "sura-098.html"
+      ]
+    },
+    {
+      "id": "A02-37",
+      "title": "Labels of 44:13",
+      "expected": "57 = 19 × 3",
+      "method": "Add the sura and verse labels 44 and 13. Also documented in footnote 44:13.",
+      "basis": "structure",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 37",
+      "values": {
+        "total": 57
+      },
+      "links": [
+        "sura-044.html"
+      ]
+    },
+    {
+      "id": "A02-39B",
+      "title": "Published Rashada references in Sura 72 and name value",
+      "expected": "1,349 = 19 × 71",
+      "method": "Add documented name value 1,230, Sura 72 and the four published occurrence verse labels 2, 10, 14 and 21. This is not an independent Arabic root count.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "Item 39, second calculation",
+      "values": {
+        "total": 1349
+      },
+      "links": [
+        "assets/appendix-002/table-01.png"
+      ]
+    },
+    {
+      "id": "A02-40",
+      "title": "Published gematrical values of the phrase in 72:27",
+      "expected": "1,919 = 19 × 101",
+      "method": "Add the sixteen individual values printed in Table 11, without reconstructing Arabic spelling or independently counting the Arabic text.",
+      "basis": "documented",
+      "source": "appendix-002.html",
+      "section": "The Proof · Item 40",
+      "values": {
+        "total": 1919
+      },
+      "links": [
+        "assets/appendix-002/table-11.png",
+        "sura-072.html"
+      ]
+    },
+    {
+      "id": "A02-03",
+      "title": "Occurrences of the Rashada root",
+      "expected": "19 occurrences",
+      "method": "Requires an appropriate Arabic reference and the documented orthographic or word-root convention. Do not infer Arabic counts from English equivalents.",
+      "basis": "arabic",
+      "source": "appendix-002.html",
+      "section": "Item 3",
+      "values": null,
+      "links": []
+    },
+    {
+      "id": "A02-19",
+      "title": "Gematrical value of 3:81",
+      "expected": "13,148",
+      "method": "Requires an appropriate Arabic reference and the documented orthographic or word-root convention. Do not infer Arabic counts from English equivalents.",
+      "basis": "arabic",
+      "source": "appendix-002.html",
+      "section": "Item 19",
+      "values": null,
+      "links": []
+    },
+    {
+      "id": "A02-20",
+      "title": "Gematrical value of the phrase in 3:81",
+      "expected": "836",
+      "method": "Requires an appropriate Arabic reference and the documented orthographic or word-root convention. Do not infer Arabic counts from English equivalents.",
+      "basis": "arabic",
+      "source": "appendix-002.html",
+      "section": "Item 20",
+      "values": null,
+      "links": []
+    },
+    {
+      "id": "A02-35",
+      "title": "Occurrences of Bayyinah",
+      "expected": "19 occurrences",
+      "method": "Requires an appropriate Arabic reference and the documented orthographic or word-root convention. Do not infer Arabic counts from English equivalents.",
+      "basis": "arabic",
+      "source": "appendix-002.html",
+      "section": "Item 35",
+      "values": null,
+      "links": []
+    },
+    {
+      "id": "A24-05",
+      "title": "GOD-marked verses in uninitialed suras",
+      "expected": "57 suras; 1,045 matching verses",
+      "method": "Select the uninitialed suras containing uppercase whole-word GOD and count the numbered verses containing that marker, not Arabic occurrences. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "marker",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 5",
+      "values": {
+        "suras": 57,
+        "matchingVerses": 1045
+      },
+      "links": []
+    },
+    {
+      "id": "A24-16",
+      "title": "Uninitialed sura totals from Sura 9 to the end",
+      "expected": "116,090 = 19 × 6,110",
+      "method": "Read Table 6; sum the labels, numbered verse counts and verse-label sums of the selected suras. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 16",
+      "values": {
+        "total": 116090
+      },
+      "links": []
+    },
+    {
+      "id": "A24-19",
+      "title": "Verse labels with decimal digits summing to 10 before 27:30",
+      "expected": "2,470 = 19 × 130",
+      "method": "As shown in Table 8, add the sura labels, actual verse counts, and counts of verse labels whose digits sum to 10 in 9:1–27:29. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 19",
+      "values": {
+        "total": 2470
+      },
+      "links": []
+    },
+    {
+      "id": "A24-20",
+      "title": "Sura numbers and verse totals ending in digit 9",
+      "expected": "748 + 627 + 22,280 = 23,655",
+      "method": "Select the suras whose numbered-verse count ends in 9, as the Table 23 rows specify, and sum the labels, counts and verse labels. Also discussed in Item 39. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 20",
+      "values": {
+        "suraSum": 748,
+        "numbered": 627,
+        "verseSum": 22280,
+        "total": 23655
+      },
+      "links": []
+    },
+    {
+      "id": "A24-21",
+      "title": "Digit 1 in every numbered verse label",
+      "expected": "2,546 = 19 × 134",
+      "method": "Count every occurrence of the decimal digit 1 in actual numbered verse labels (Table 11). Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 21",
+      "values": {
+        "ones": 2546
+      },
+      "links": [
+        "assets/appendix-024/table-011.png"
+      ]
+    },
+    {
+      "id": "A24-22",
+      "title": "Digit 1 in uninitialed sura verse labels",
+      "expected": "1,406 = 19 × 74",
+      "method": "Count every occurrence of digit 1 in numbered verse labels of the uninitialed suras (Table 10). Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 22",
+      "values": {
+        "ones": 1406
+      },
+      "links": []
+    },
+    {
+      "id": "A24-23",
+      "title": "Digits 1, 2, 8 and 9 in numbered verse labels",
+      "expected": "2,546 + 3,382 = 5,928",
+      "method": "Count occurrences of the four stated digits in all numbered verse labels; compare each total with the original Table 11 image. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 23",
+      "values": {
+        "twos": 1641,
+        "eights": 908,
+        "nines": 833,
+        "otherDigits": 3382,
+        "total": 5928
+      },
+      "links": [
+        "assets/appendix-024/table-011.png"
+      ]
+    },
+    {
+      "id": "A24-24",
+      "title": "Digits in the verse labels of uninitialed suras",
+      "expected": "27,075",
+      "method": "The wording states total count of digits 1 through 9; confirm the exact operation against the original source before implementation. No alternative rule will be chosen merely because it yields the expected total.",
+      "basis": "review",
+      "source": "appendix-024.html",
+      "section": "Item 24",
+      "values": null,
+      "links": []
+    },
+    {
+      "id": "A24-30",
+      "title": "Digit sums in suras with prime numbered-verse counts",
+      "expected": "137 + 129 = 266",
+      "method": "Apply the literal written criterion (all suras with prime numbered-verse counts). The source list is narrower, so this check differs. The published list and wording were confirmed in the supplied AEV PDF (printed p. 452, PDF p. 475). The published list is separately checked in A24-30-LIST. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 30",
+      "values": {
+        "suraDigitSum": 137,
+        "verseDigitSum": 129,
+        "total": 266
+      },
+      "links": []
+    },
+    {
+      "id": "A24-30-LIST",
+      "title": "Prime-count suras: published list arithmetic",
+      "expected": "137 + 129 = 266",
+      "method": "Use the exact 18 sura labels listed in Item 30, read their numbered verse counts, and sum the decimal digits. The broader literal criterion is checked separately; this match does not establish that the list includes all prime-count suras.",
+      "basis": "partial",
+      "source": "appendix-024.html",
+      "section": "Item 30, explicitly listed suras",
+      "values": {
+        "suraDigitSum": 137,
+        "verseDigitSum": 129,
+        "total": 266
+      },
+      "links": []
+    },
+    {
+      "id": "A24-31",
+      "title": "Three-digit verse counts divisible by three",
+      "expected": "71 + 765 = 836",
+      "method": "Select three-digit numbered verse counts divisible by three; add the associated sura labels and counts (Table 16). Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 31",
+      "values": {
+        "suras": 6,
+        "total": 836
+      },
+      "links": []
+    },
+    {
+      "id": "A24-32",
+      "title": "Suras with at least 129 numbered verses",
+      "expected": "8 suras; 1,577 = 19 × 83",
+      "method": "Select suras with the documented minimum of 129 actual verses and add their verse counts (Table 17). Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 32",
+      "values": {
+        "suras": 8,
+        "numbered": 1577
+      },
+      "links": []
+    },
+    {
+      "id": "A24-42",
+      "title": "Digit 7 in the final two verse labels of every sura",
+      "expected": "38 = 19 × 2",
+      "method": "Count every digit 7 in the final two actual verse labels of all suras (Table 26). Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 42",
+      "values": {
+        "sevens": 38
+      },
+      "links": []
+    },
+    {
+      "id": "A24-46",
+      "title": "Digit sums of the last two verse labels",
+      "expected": "1,824 = 19 × 96",
+      "method": "Add individual decimal digits of the last two numbered verse labels of every sura, as Table 30 specifies. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 46",
+      "values": {
+        "total": 1824
+      },
+      "links": []
+    },
+    {
+      "id": "A24-47",
+      "title": "Last digits of three-digit verse counts",
+      "expected": "18 suras; 76 = 19 × 4",
+      "method": "Select all three-digit verse counts and sum their final decimal digits. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 47",
+      "values": {
+        "suras": 18,
+        "total": 76
+      },
+      "links": []
+    },
+    {
+      "id": "A24-48",
+      "title": "Last digits of odd three-digit verse counts",
+      "expected": "8 suras; 38 = 19 × 2",
+      "method": "Select odd three-digit verse counts and sum the final digits (Table 31). Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 48",
+      "values": {
+        "suras": 8,
+        "total": 38
+      },
+      "links": []
+    },
+    {
+      "id": "A24-49",
+      "title": "Odd suras with odd three-digit verse counts",
+      "expected": "3 suras; 361 = 19 × 19",
+      "method": "Select odd-numbered suras with odd three-digit verse counts; add the counts as shown in Table 32. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 49",
+      "values": {
+        "suras": 3,
+        "numbered": 361
+      },
+      "links": []
+    },
+    {
+      "id": "A24-50",
+      "title": "Digit sums of the three verse counts in Table 32",
+      "expected": "19",
+      "method": "From the same documented selection, sum the individual digits of the verse counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 50",
+      "values": {
+        "total": 19
+      },
+      "links": []
+    },
+    {
+      "id": "A24-51",
+      "title": "Sura-label digit sums for the Table 32 selection",
+      "expected": "19",
+      "method": "From the same documented selection, sum the individual digits of the sura labels. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 51",
+      "values": {
+        "total": 19
+      },
+      "links": []
+    },
+    {
+      "id": "A24-52",
+      "title": "Odd suras with odd three-digit verse counts divisible by three",
+      "expected": "19",
+      "method": "Select the stated four conditions and sum digits of both labels and verse counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 52",
+      "values": {
+        "total": 19
+      },
+      "links": []
+    },
+    {
+      "id": "A24-53",
+      "title": "Documented odd-sura and prime-count selection",
+      "expected": "38 = 19 × 2",
+      "method": "Select odd sura labels divisible by 9 (hence also 3), with prime verse counts ending in 7; add all digits of the labels and counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 53",
+      "values": {
+        "total": 38
+      },
+      "links": []
+    },
+    {
+      "id": "A24-56",
+      "title": "Odd suras divisible by 3 with verse counts divisible by 3 ending in 9",
+      "expected": "114 = 19 × 6",
+      "method": "Select odd sura labels divisible by 3 whose verse counts are divisible by 3 and end in 9; add sura labels and verse counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 56",
+      "values": {
+        "suras": 1,
+        "total": 114
+      },
+      "links": []
+    },
+    {
+      "id": "A24-61",
+      "title": "Published phrase-reference verse labels before the extra Basmalah",
+      "expected": "323 = 19 × 17",
+      "method": "Add the seven verse labels listed in Table 40. This reproduces the published reference arithmetic, not an independent Arabic phrase search. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "documented",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 61",
+      "values": {
+        "total": 323
+      },
+      "links": []
+    },
+    {
+      "id": "A24-63",
+      "title": "Sura 9 numbered-verse construction",
+      "expected": "Remainder 0",
+      "method": "Concatenate sura label 9, actual numbered-verse count and all numbered verse labels in Sura 9; divide by 19. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 63",
+      "values": {
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "A24-64",
+      "title": "Odd-numbered verse final-digit construction",
+      "expected": "3,371 digits; remainder 0",
+      "method": "For each sura, concatenate its numbered verse count and the last digit of each odd-numbered verse label; concatenate all suras in order. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 64",
+      "values": {
+        "digits": 3371,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "A24-65",
+      "title": "Uninitialed sura verse-label construction",
+      "expected": "6,635 digits; remainder 0",
+      "method": "Concatenate all numbered verse labels of the 85 uninitialed suras in Quran order, without sura labels or verse counts. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 65",
+      "values": {
+        "digits": 6635,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "A24-66",
+      "title": "Documented name values and Sura 9 count construction",
+      "expected": "5,057,259,127; remainder 0",
+      "method": "Concatenate documented values 505 and 725, sura label 9 and its actual numbered verse count. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "partial",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 66",
+      "values": {
+        "number": "5057259127",
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "A24-67",
+      "title": "Numbered verses after 3:81 through 9:127",
+      "expected": "988 = 19 × 52",
+      "method": "Table 41 lists 119 verses of Sura 3 (82–200), excluding 3:81. Count the remaining numbered verses through 9:127 inclusive. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 67",
+      "values": {
+        "numbered": 988
+      },
+      "links": []
+    },
+    {
+      "id": "A24-68",
+      "title": "Sum of verse labels including 3:81 through 9:127",
+      "expected": "85,690 = 19 × 4,510",
+      "method": "Table 41 explicitly gives 16,860 for Sura 3, the sum of labels 81–200; sum the labels from 3:81 through 9:127. The count in Item 67 excludes 3:81 (119 verses of Sura 3), whereas this table sum includes it. Both values were confirmed in the supplied AEV PDF, printed p. 463 (PDF p. 486). Both boundaries are disclosed. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "structure",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 68",
+      "values": {
+        "verseSum": 85690
+      },
+      "links": []
+    },
+    {
+      "id": "A24-69",
+      "title": "Cumulative GOD markers at 3:78",
+      "expected": "361 = 19 × 19",
+      "method": "Count uppercase whole-word GOD on numbered AEV verse rows up to and including 3:78; also confirm a marker occurs in 3:78. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "marker",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 69",
+      "values": {
+        "occurrences": 361,
+        "markerAt378": true
+      },
+      "links": []
+    },
+    {
+      "id": "A24-70",
+      "title": "GOD markers after 3:78 through 9:127 (Table 42)",
+      "expected": "912 = 19 × 48",
+      "method": "Table 42 gives 132 markers for Sura 3. Reproduce that row by counting after 3:78, through 9:127. Including 3:78 yields 915 because the AEV has three uppercase GOD markers in that verse; report both readings. The table row and prose were confirmed in the supplied AEV PDF, printed p. 463 (PDF p. 486). Not an Arabic Allah recount. Result applies to the published AEV edition; it is not an independent historical or manuscript authentication.",
+      "basis": "marker",
+      "source": "appendix-024.html",
+      "section": "The Physical Evidence · Item 70",
+      "values": {
+        "occurrences": 912
+      },
+      "links": []
+    },
+    {
+      "id": "A38-01-P",
+      "title": "Astronomical alignment cycle (source review)",
+      "expected": "AEV reports a 19-year cycle",
+      "method": "The cited calendar reference and the exact astronomical definition of alignment require separate review. No independent physical verification is claimed.",
+      "basis": "review",
+      "source": "appendix-038.html",
+      "section": "Documented examples",
+      "values": null,
+      "links": []
+    },
+    {
+      "id": "A38-02",
+      "title": "Comet period example — arithmetic only",
+      "expected": "76 = 19 × 4",
+      "method": "Divide the number 76 stated in Appendix 38 by 19. This checks arithmetic only; it does not establish that a comet has a constant orbital period.",
+      "basis": "documented",
+      "source": "appendix-038.html",
+      "section": "Documented examples",
+      "values": {
+        "quotient": 4,
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "A38-02-P",
+      "title": "Comet period example (source review)",
+      "expected": "AEV uses 76 years",
+      "method": "Review the underlying astronomical reference and variability of orbital periods separately. The arithmetic match is not independent evidence of the physical premise.",
+      "basis": "review",
+      "source": "appendix-038.html",
+      "section": "Documented examples",
+      "values": null,
+      "links": []
+    },
+    {
+      "id": "A38-03",
+      "title": "Bone-count example — arithmetic only",
+      "expected": "209 = 19 × 11",
+      "method": "Divide the number 209 stated in Appendix 38 by 19. This is not validation of anatomical counts or an assertion about the number of bones in any person.",
+      "basis": "documented",
+      "source": "appendix-038.html",
+      "section": "Documented examples",
+      "values": {
+        "quotient": 11,
+        "remainder": 0
+      },
+      "links": [
+        "sura-022.html"
+      ]
+    },
+    {
+      "id": "A38-03-P",
+      "title": "Bone-count example (source review)",
+      "expected": "AEV uses 209",
+      "method": "Review the cited or underlying anatomical counting convention and age/source definitions separately; no independent anatomical verification is claimed.",
+      "basis": "review",
+      "source": "appendix-038.html",
+      "section": "Documented examples",
+      "values": null,
+      "links": [
+        "sura-022.html"
+      ]
+    },
+    {
+      "id": "A38-04",
+      "title": "Pregnancy-duration example — arithmetic only",
+      "expected": "266 = 19 × 14; 38 = 19 × 2",
+      "method": "Divide the two numbers printed in the AEV quotation from the cited textbook by 19. This calculation does not independently establish pregnancy duration or validate a medical claim.",
+      "basis": "documented",
+      "source": "appendix-038.html",
+      "section": "Documented examples",
+      "values": {
+        "dayQuotient": 14,
+        "dayRemainder": 0,
+        "weekQuotient": 2,
+        "weekRemainder": 0
+      },
+      "links": [
+        "sura-022.html"
+      ]
+    },
+    {
+      "id": "A38-04-P",
+      "title": "Pregnancy-duration example (source review)",
+      "expected": "AEV cites 266 days and 38 weeks",
+      "method": "The precise edition and cited passage require separate review. Clinical estimates are not verified by checking divisibility. See also footnote 22:5.",
+      "basis": "review",
+      "source": "appendix-038.html",
+      "section": "Documented examples",
+      "values": null,
+      "links": [
+        "sura-022.html"
+      ]
+    },
+    {
+      "id": "F005-38",
+      "title": "Documented label relationships in 5:38, 12:31 and 12:50",
+      "expected": "43 = 43; difference 19",
+      "method": "Add the stated sura and verse labels and subtract 31 from 50. This checks the numerical relationship, not an independent Arabic word comparison.",
+      "basis": "structure",
+      "source": "sura-005.html",
+      "section": "Footnote 5:38",
+      "values": {
+        "first": 43,
+        "second": 43,
+        "interval": 19
+      },
+      "links": []
+    },
+    {
+      "id": "F009-24",
+      "title": "Published name values and verse label 24",
+      "expected": "1,254 = 19 × 66",
+      "method": "Add the two published gematrical values and verse label 24.",
+      "basis": "documented",
+      "source": "sura-009.html",
+      "section": "Footnote 9:24",
+      "values": {
+        "total": 1254
+      },
+      "links": []
+    },
+    {
+      "id": "F009-33A",
+      "title": "Documented name values and verse-reference construction",
+      "expected": "505725933619; remainder 0",
+      "method": "Concatenate 505 and 725 then the labels 9, 33, 61 and 9. The Arabic identity of the two passages is not independently established.",
+      "basis": "documented",
+      "source": "sura-009.html",
+      "section": "Footnote 9:33",
+      "values": {
+        "number": "505725933619",
+        "remainder": 0
+      },
+      "links": []
+    },
+    {
+      "id": "F009-33B",
+      "title": "Verse count and verse-reference totals",
+      "expected": "3,902 + 9 + 33 + 61 + 9 + 1,230 = 5,244",
+      "method": "Use the literal inclusive range 9:33–61:9 and add the stated labels and name value. The footnote states 3,902 verses, while the inclusive count is 3,903. The saved AEV PDF (printed p. 113, PDF p. 136) confirms the wording and number. The precise exclusion convention is not stated; retain the difference rather than select an endpoint to force the match.",
+      "basis": "partial",
+      "source": "sura-009.html",
+      "section": "Footnote 9:33",
+      "values": {
+        "numbered": 3902,
+        "total": 5244
+      },
+      "links": []
+    },
+    {
+      "id": "F009-33C",
+      "title": "Published letter count and gematrical inputs plus verse count",
+      "expected": "13,110 = 19 × 690",
+      "method": "Add the four values printed in the footnote: 7,858, 120, 3,902 and 1,230. This is input arithmetic only; the inclusive range count differs as reported in F009-33B. Not an independent Arabic recount.",
+      "basis": "documented",
+      "source": "sura-009.html",
+      "section": "Footnote 9:33",
+      "values": {
+        "total": 13110
+      },
+      "links": []
+    },
+    {
+      "id": "F017-46",
+      "title": "Published references for the word alone",
+      "expected": "361 = 19 × 19",
+      "method": "Add the sura labels once per sura and the verse labels listed in the footnote. The semantic and Arabic word-reference selection is supplied by the AEV.",
+      "basis": "documented",
+      "source": "sura-017.html",
+      "section": "Footnote 17:46",
+      "values": {
+        "total": 361
+      },
+      "links": []
+    },
+    {
+      "id": "F027-82",
+      "title": "Decimal digits of 27:82",
+      "expected": "19",
+      "method": "Add the four digits of the published sura and verse labels.",
+      "basis": "structure",
+      "source": "sura-027.html",
+      "section": "Footnote 27:82",
+      "values": {
+        "total": 19
+      },
+      "links": []
+    },
+    {
+      "id": "F072-01",
+      "title": "Sura 72 verse count and published name values",
+      "expected": "532; 1,330; digit sum 19",
+      "method": "Read the actual numbered verse count and apply the three explicitly documented calculations using name values 504 and 1,230.",
+      "basis": "partial",
+      "source": "sura-072.html",
+      "section": "Footnote 72:1–28",
+      "values": {
+        "first": 532,
+        "second": 1330,
+        "digitTotal": 19
+      },
+      "links": []
+    },
+    {
+      "id": "F081-19",
+      "title": "Published name values and 81:19",
+      "expected": "1,330 = 19 × 70",
+      "method": "Add the given gematrical values and sura and verse labels.",
+      "basis": "documented",
+      "source": "sura-081.html",
+      "section": "Footnote 81:19",
+      "values": {
+        "total": 1330
+      },
+      "links": []
+    }
+  ],
+  "sources": [
+    {
+      "path": "appendix-001.html",
+      "title": "Appendix 1: One of the Great Miracles",
+      "sha256": "11f58a2baf399201cf815205dde88c036e6892168201a0d2f5b2768ee67e4cce"
+    },
+    {
+      "path": "appendix-002.html",
+      "title": "Appendix 2: God's Messenger of the Covenant",
+      "sha256": "d2b8597749c282773c0e811d91b4eafece697097421db15136542822ffbb449a"
+    },
+    {
+      "path": "appendix-003.html",
+      "title": "Appendix 3: We Made the Quran Easy [54:17]",
+      "sha256": "bc430e1c23a4024b72eae169732df8a16df65e37c80b900580bd0aaedfc3bc78"
+    },
+    {
+      "path": "appendix-004.html",
+      "title": "Appendix 4: Why Was the Quran Revealed in Arabic?",
+      "sha256": "09303018f7e5bd99d0abd96bf6b2a691a16e53ca6464e71b5cda2333fbf0d5b9"
+    },
+    {
+      "path": "appendix-005.html",
+      "title": "Appendix 5: Heaven and Hell",
+      "sha256": "a9b617b7443f1dfdc9284e50390dbd5c28123a3cf6865162b85dcb0390ec1f71"
+    },
+    {
+      "path": "appendix-006.html",
+      "title": "Appendix 6: Greatness of God",
+      "sha256": "21d415caefeb9e84d6447de0296f58060c09cd1b22f0ec85674df4d15eaecc8e"
+    },
+    {
+      "path": "appendix-007.html",
+      "title": "Appendix 7: Why Were We Created ?",
+      "sha256": "e4ef255d346a1653c9f28eca15cdb9fb3f644c17bb8068cbf4bb39b0f8861326"
+    },
+    {
+      "path": "appendix-008.html",
+      "title": "Appendix 8: The Myth of Intercession",
+      "sha256": "11ccf1ea3e7819decd6593f51f3fe11ce91184171a523abe7f430ca4dad633e0"
+    },
+    {
+      "path": "appendix-009.html",
+      "title": "Appendix 9: Abraham: Original Messenger of Islam",
+      "sha256": "70c0a650c6ad9dcafc8ccf7931aeae9d9187c2eeb83df6846e8ccaa9c4078e3d"
+    },
+    {
+      "path": "appendix-010.html",
+      "title": "Appendix 10: God’s Usage of the Plural Tense",
+      "sha256": "8f0a893b93aff87d80bd0591b78b36e0e5a7edde35975e2c7f1b9d5cb38ffd76"
+    },
+    {
+      "path": "appendix-011.html",
+      "title": "Appendix 11: The Day of Resurrection",
+      "sha256": "841417ee7ba0ac9bc179dca88f22675ebad574c7cb776b99b7d2145e1a7a9f66"
+    },
+    {
+      "path": "appendix-012.html",
+      "title": "Appendix 12: Role of the Prophet Muhammad",
+      "sha256": "5476c7cb14959e5e4e18f8c1ccde83840cbdd4c12de764e735fb8b31388400ea"
+    },
+    {
+      "path": "appendix-013.html",
+      "title": "Appendix 13: The First Pillar of Islam (Submission): “Laa Elaaha Ellaa Allah” (No god except God)",
+      "sha256": "0e6074961adbdd1143020db9009a4847d37de97abacb8e7868e15d8391984017"
+    },
+    {
+      "path": "appendix-014.html",
+      "title": "Appendix 14: Predestination",
+      "sha256": "dad28453a40e31e2d39dedc59e44f66ef55bc35b23648f5166283527c74650cf"
+    },
+    {
+      "path": "appendix-015.html",
+      "title": "Appendix 15: Religious Duties: A Gift From God",
+      "sha256": "b5f3a68eb24f32e7da0fcafcf39f370ce7f3647ffa124ac85b9c8078f1dc2662"
+    },
+    {
+      "path": "appendix-016.html",
+      "title": "Appendix 16: Dietary Prohibitions",
+      "sha256": "a2703055870f3e00f7e5054edaa5e3ae6196a640d9d2d7782e282bde436d267f"
+    },
+    {
+      "path": "appendix-017.html",
+      "title": "Appendix 17: Death",
+      "sha256": "94043bb0477bfbed21e362cbcd6ccddaf6962742f416bda898c55298ea51209d"
+    },
+    {
+      "path": "appendix-018.html",
+      "title": "Appendix 18: Quran: All You Need For Salvation",
+      "sha256": "60b26117ee3931b0464af3b1759623f9d11867ab9817e6c150e4b805edfe1845"
+    },
+    {
+      "path": "appendix-019.html",
+      "title": "Appendix 19: Hadith & Sunna: Satanic Innovations",
+      "sha256": "38a71432972f2bd2315f2a8a351972dd2c60572b148416abb018e1b544de449e"
+    },
+    {
+      "path": "appendix-020.html",
+      "title": "Appendix 20: Quran: Unlike Any Other Book",
+      "sha256": "35a6a29dc92ee38543dd37b0bca4fc6ad0a023c5cfb66177108d1fafc07f2eb1"
+    },
+    {
+      "path": "appendix-021.html",
+      "title": "Appendix 21: Satan: Fallen Angel",
+      "sha256": "4743f797241e3f568e9081b6fd34e9b207be831570656e478a9ec97384f19a2b"
+    },
+    {
+      "path": "appendix-022.html",
+      "title": "Appendix 22: Jesus",
+      "sha256": "d07eedc9af8eec3718638e79c5e971c849629551609e5bb3a306b6f02a581474"
+    },
+    {
+      "path": "appendix-023.html",
+      "title": "Appendix 23: Chronological Sequence of Revelation",
+      "sha256": "ed4fb40847768109509857606fe4e2166e0ea6c7752818720e5ce59c8e32b521"
+    },
+    {
+      "path": "appendix-024.html",
+      "title": "Appendix 24: Tampering With the Word of God",
+      "sha256": "531c0fa3c8d03b69f9884a10bffef9ff53c00205eec0ce80f45298bc5d977c44"
+    },
+    {
+      "path": "appendix-025.html",
+      "title": "Appendix 25: End Of The World",
+      "sha256": "cf6e94f4edb33c8479eb28b1a35dbd9a6110450e8bdda2fc2d44cd4e230e5a2f"
+    },
+    {
+      "path": "appendix-026.html",
+      "title": "Appendix 26: The Three Messengers of Islam",
+      "sha256": "9c494c07dc3c4b1ab226a8c609bc67744a17cedb53a587dbdf4cb02434ed32db"
+    },
+    {
+      "path": "appendix-027.html",
+      "title": "Appendix 27: Who Is Your God?",
+      "sha256": "201c74937593ec43746afdbd47b930342fb38909079acbe85d9d8a86df52c8a8"
+    },
+    {
+      "path": "appendix-028.html",
+      "title": "Appendix 28: Muhammad Wrote God’s Revelations With His Own Hand",
+      "sha256": "53688b0dc2545f0c515debaf594d784ca7d461088fab9cb5ccc787a30d0f58ad"
+    },
+    {
+      "path": "appendix-029.html",
+      "title": "Appendix 29: The Missing Basmalah",
+      "sha256": "3c8f8a87205e0b512d96ab4d926e2fdf329d0fe39b23af4eb1ea0149dc8399e1"
+    },
+    {
+      "path": "appendix-030.html",
+      "title": "Appendix 30: Polygamy",
+      "sha256": "bd01235374462fa10572adafe06675638d25f83256a8854a1be141fed4bc8687"
+    },
+    {
+      "path": "appendix-031.html",
+      "title": "Appendix 31: Evolution: Divinely Controlled",
+      "sha256": "1b5e63b777d1ad111cfface4b8f35d9d8d452ba9dd77a7cfc286ac2c4318b0c3"
+    },
+    {
+      "path": "appendix-032.html",
+      "title": "Appendix 32: The Crucial Age of 40",
+      "sha256": "cf6249b7181de4df713f642ba4983b4b2bfec51f7daead971ebb0443da16ffaa"
+    },
+    {
+      "path": "appendix-033.html",
+      "title": "Appendix 33: Why Did God Send A Messenger Now?",
+      "sha256": "380101a9520e52be494db1a1263a4e08454e822c56681a1aaf64d8fc974dda68"
+    },
+    {
+      "path": "appendix-034.html",
+      "title": "Appendix 34: Virginity",
+      "sha256": "3869faf8a3f09de8588b91b1782443ec8f64f6f2e5244a683ddd813834a5efce"
+    },
+    {
+      "path": "appendix-035.html",
+      "title": "Appendix 35: Drugs & Alcohol",
+      "sha256": "1983cfbc7fd95f8be1fa39df98ebe3ce717d60a0f40feadd25c60957cff5d676"
+    },
+    {
+      "path": "appendix-036.html",
+      "title": "Appendix 36: What Price A Great Nation",
+      "sha256": "0fdf12a8edb2fb0c68749379d36516e98c942cf3f27b59118000c28abc6cdd9a"
+    },
+    {
+      "path": "appendix-037.html",
+      "title": "Appendix 37: Criminal Justice",
+      "sha256": "ff8a47e30d665fb504d5142eed04299696e4b15616e20cf444bebdae99b44a48"
+    },
+    {
+      "path": "appendix-038.html",
+      "title": "Appendix 38: 19: The Creator’s Signature",
+      "sha256": "1462d4dbdb5f1cb899b1a6e21f99ab16011db3c8492169d902782655d7063d52"
+    },
+    {
+      "path": "sura-001.html",
+      "title": "Sura 1: The Key",
+      "sha256": "0dfe9afe13c7cc99f414edd6f91a777ea349a2737c8d06c362412c842944fb39"
+    },
+    {
+      "path": "sura-002.html",
+      "title": "Sura 2: The Heifer",
+      "sha256": "5ea36136be2fe42772a5ca35e00ea20717d32cba08148d35a12eb08f9b1f64c1"
+    },
+    {
+      "path": "sura-003.html",
+      "title": "Sura 3: The Amramites",
+      "sha256": "efdca0ba45184d58f9b227e403d60c5d9d94686fc18a62da754316a265fa21b2"
+    },
+    {
+      "path": "sura-004.html",
+      "title": "Sura 4: Women",
+      "sha256": "d786f92398adee185ddc6e3350ffd424e734dca9f028fa97e3f2942fdcbfaba8"
+    },
+    {
+      "path": "sura-005.html",
+      "title": "Sura 5: The Feast",
+      "sha256": "9be5d6dfa81f1f1a9f5d4abe5a0121c4c6b2bde6380d03c20ebfa690c7125402"
+    },
+    {
+      "path": "sura-006.html",
+      "title": "Sura 6: Livestock",
+      "sha256": "5b1295527d237b3fa4a427790e4a0919e98261e25374a4d0de2592dad783cbf4"
+    },
+    {
+      "path": "sura-007.html",
+      "title": "Sura 7: The Purgatory",
+      "sha256": "f469a1494265139a9813ce603cb929240ea72b3be1044578dad47faad0f096ab"
+    },
+    {
+      "path": "sura-008.html",
+      "title": "Sura 8: The Spoils of War",
+      "sha256": "690fb136cd902eebf776dfeb039bdf30bb11cbffa67c25c8ab9228a8512d70ec"
+    },
+    {
+      "path": "sura-009.html",
+      "title": "Sura 9: Ultimatum",
+      "sha256": "33b58600b4e329e4e0ca98d10f1d0fbe8cea367802fc907a8efda3b037a91f1a"
+    },
+    {
+      "path": "sura-010.html",
+      "title": "Sura 10: Jonah",
+      "sha256": "b0498d91473ff638a55e648b2bf4055aa45f8921841e846635591dd6466f6f7b"
+    },
+    {
+      "path": "sura-011.html",
+      "title": "Sura 11: Hûd",
+      "sha256": "f3157bb0c9d87b1f5d9cb7d9e19392f585c71919379e2a0d676789cf227f00a9"
+    },
+    {
+      "path": "sura-012.html",
+      "title": "Sura 12: Joseph",
+      "sha256": "b98182e8676588d4698798b9fe8c58cfa42c13d633e05b18c0a882e1e6c90329"
+    },
+    {
+      "path": "sura-013.html",
+      "title": "Sura 13: Thunder",
+      "sha256": "e39eed3f95c7f6d6646615784fd680067ee178bc837dd3144ee5a77e9a493565"
+    },
+    {
+      "path": "sura-014.html",
+      "title": "Sura 14: Abraham",
+      "sha256": "da481b9f94c52dd22731ac64cf799acad3a3579646adadb8418feeb5689f90f3"
+    },
+    {
+      "path": "sura-015.html",
+      "title": "Sura 15: Al-Hijr Valley",
+      "sha256": "28f38e38b167e69b62d767d229e4a945fb038d4aa6bd8827b80762bbabf46777"
+    },
+    {
+      "path": "sura-016.html",
+      "title": "Sura 16: The Bee",
+      "sha256": "ef1444085e3f6b207c0c38aea012bb32465f1618056521fc4c4f3e4b8c207ffd"
+    },
+    {
+      "path": "sura-017.html",
+      "title": "Sura 17: The Children of Israel",
+      "sha256": "8efe9dae63b4c9219dac4ac387feab3932e8e4b33e3a1cdec70ddf3eaff3f34c"
+    },
+    {
+      "path": "sura-018.html",
+      "title": "Sura 18: The Cave",
+      "sha256": "304848dd07b7e279e7f242fd39845c69b88b4e6c0ae351de2acee0cb54330ac5"
+    },
+    {
+      "path": "sura-019.html",
+      "title": "Sura 19: Mary",
+      "sha256": "785d420d1311c0a03cfc2ce0d1664614e7fde83e1a50be442d709ee9de129f8f"
+    },
+    {
+      "path": "sura-020.html",
+      "title": "Sura 20: T. H.",
+      "sha256": "5b60f234a8e99c22e273e301ca67a00a547fe60b454db92da04ae14233c32a5f"
+    },
+    {
+      "path": "sura-021.html",
+      "title": "Sura 21: The Prophets",
+      "sha256": "1e21deaa46c8ac9b3d2bb7aeefb35fcb3cd3c80ac31329c984d7bdc3f142aa8a"
+    },
+    {
+      "path": "sura-022.html",
+      "title": "Sura 22: Pilgrimage",
+      "sha256": "739644f1a8a920e9cd6d8e00edbc11d26f0b669932fd6677152a39be835bcd90"
+    },
+    {
+      "path": "sura-023.html",
+      "title": "Sura 23: The Believers",
+      "sha256": "ef2a1e866c9c8fd858a9b17b7c4a802ad4eb27cfea30b4733edb9199f767e4e0"
+    },
+    {
+      "path": "sura-024.html",
+      "title": "Sura 24: Light",
+      "sha256": "ef7023a321cdade02f0a0163ab46aeb480280017005250a3f0edff4252184221"
+    },
+    {
+      "path": "sura-025.html",
+      "title": "Sura 25: The Statute Book",
+      "sha256": "e2b76f84b8eb9fb199f1e41defa9dc2d8504bd93ef1ed84e92af9e884e571a4f"
+    },
+    {
+      "path": "sura-026.html",
+      "title": "Sura 26: The Poets",
+      "sha256": "98df7c222cc62c54841d4eddb7dea8a8662be0e63fbf0d654e28874529cf0e94"
+    },
+    {
+      "path": "sura-027.html",
+      "title": "Sura 27: The Ant",
+      "sha256": "9e1b86b0e43a235fd0abfbc85615cd4eeef8cfb2ad9c0898dc7454eed6d43f12"
+    },
+    {
+      "path": "sura-028.html",
+      "title": "Sura 28: History",
+      "sha256": "135abaf3a7913806c6805324a8a087d9db748aa31dadd252b6847c5f1a0586be"
+    },
+    {
+      "path": "sura-029.html",
+      "title": "Sura 29: The Spider",
+      "sha256": "d2a7261323fdad2685cf0da9bf210d9a53569535404c90b119d99efb3483361c"
+    },
+    {
+      "path": "sura-030.html",
+      "title": "Sura 30: Romans",
+      "sha256": "318ad1132e6299a15233b7427aa3b387a295ee44c5f9c7d7e3fa6e62865ac8d9"
+    },
+    {
+      "path": "sura-031.html",
+      "title": "Sura 31: Luqmãn",
+      "sha256": "63219a819fb220dac5087772e64865abc23b09025751b1a74302535a2d7f13de"
+    },
+    {
+      "path": "sura-032.html",
+      "title": "Sura 32: Prostration",
+      "sha256": "7608d18d5df98082b5c6e874d4bf1ed96a71fae17d737115084f03834fb849db"
+    },
+    {
+      "path": "sura-033.html",
+      "title": "Sura 33: The Parties",
+      "sha256": "1683eca9c90a29e239d9fe82b43c1269a67c6ad2618e0b5f06c178ad749eb2f4"
+    },
+    {
+      "path": "sura-034.html",
+      "title": "Sura 34: Sheba",
+      "sha256": "3df026b9cc42260878753e0679e27b6a29fb80b619ee06f82e03cdbb063af005"
+    },
+    {
+      "path": "sura-035.html",
+      "title": "Sura 35: Initiator",
+      "sha256": "83080793eb0532d6bd89303ce8a847ba5ac6c594f760afeff36a22644304a3ca"
+    },
+    {
+      "path": "sura-036.html",
+      "title": "Sura 36: Y. S.",
+      "sha256": "4ea01add19d22fd5723a1c49ce3de25875cab82bef2b44d90cb54f51cce84383"
+    },
+    {
+      "path": "sura-037.html",
+      "title": "Sura 37: The Arrangers",
+      "sha256": "ad1e47b013666b8f1e4e45f15fe1b2e6eee5c9c094ad9763883a34d711d1f9cc"
+    },
+    {
+      "path": "sura-038.html",
+      "title": "Sura 38: S (Saad)",
+      "sha256": "825fa06ebb060f52de90a98425d981addd211d64dac2265c3a7b4c6474216a96"
+    },
+    {
+      "path": "sura-039.html",
+      "title": "Sura 39: The Throngs",
+      "sha256": "f5703ff87bab975603cbb290df0c9645eec760a2a4ab08e1b2d92a1bea9212a7"
+    },
+    {
+      "path": "sura-040.html",
+      "title": "Sura 40: Forgiver",
+      "sha256": "3b5417d42d08a2d459cc761b85c66356052290a5beb1e113f310fd5501083189"
+    },
+    {
+      "path": "sura-041.html",
+      "title": "Sura 41: Detailed",
+      "sha256": "8e7d5295223c1fa8063a81e1a287d01c8f4c9569b03dc0ff24c0231aebc25e1e"
+    },
+    {
+      "path": "sura-042.html",
+      "title": "Sura 42: Consultation",
+      "sha256": "06d1050a87127b546b2161a1b12253d6299786765a123b75fc5612f2b4cb16e7"
+    },
+    {
+      "path": "sura-043.html",
+      "title": "Sura 43: Ornaments",
+      "sha256": "f78401bb84fe3eb27d707eb86c867982e2de7dca08ff288699c594eb2acb99e5"
+    },
+    {
+      "path": "sura-044.html",
+      "title": "Sura 44: Smoke",
+      "sha256": "525b5f9c5e7b5876134c907f0b2071c9efa9c291b4c2cca8e4a79f42c546c2f5"
+    },
+    {
+      "path": "sura-045.html",
+      "title": "Sura 45: Kneeling",
+      "sha256": "9e5d00a9790ff983b9c261a36de8b35c8d8c23a6b8a04c4bbf2348cbd7ef9783"
+    },
+    {
+      "path": "sura-046.html",
+      "title": "Sura 46: The Dunes",
+      "sha256": "952205fb5d45199d2009f1b023b5227b8872bc894b439abaf43185bc4390539c"
+    },
+    {
+      "path": "sura-047.html",
+      "title": "Sura 47: Muhammad",
+      "sha256": "7dc482c5263fe11113a8e550e62ec59ef1498449168264297c535d3f5ea05df5"
+    },
+    {
+      "path": "sura-048.html",
+      "title": "Sura 48: Victory",
+      "sha256": "e2ebdc850d9bcb2392de42e5c04610493493dabfeb8d1099a9907fd1c4191998"
+    },
+    {
+      "path": "sura-049.html",
+      "title": "Sura 49: The Walls",
+      "sha256": "2968bc29ed5f48aa32d273b4f3584e975a88f2ca5b5723656b9d99eba5baf588"
+    },
+    {
+      "path": "sura-050.html",
+      "title": "Sura 50: Q",
+      "sha256": "2cfeda8dcb24984d77776d8ee8c396c83401ada2abd23662a0bcd49cecaa5760"
+    },
+    {
+      "path": "sura-051.html",
+      "title": "Sura 51: Drivers of the Winds",
+      "sha256": "307150b4e772e0659dbb3702e92eba80f09fd7be79454fa81c45333edd0aa728"
+    },
+    {
+      "path": "sura-052.html",
+      "title": "Sura 52: Mt. Sinai",
+      "sha256": "c769b1d409f17237b66e4d2e351004114dcdd1e0d8f3cf8d137cc1cb3e9697cf"
+    },
+    {
+      "path": "sura-053.html",
+      "title": "Sura 53: The Stars",
+      "sha256": "4d38b9bdace8cfce418551f5e3978d8802e4c92900144cb20347ac6a383ffbcf"
+    },
+    {
+      "path": "sura-054.html",
+      "title": "Sura 54: The Moon",
+      "sha256": "a7f539dc138a1e14abd399689225eb726addaf651531538103b7f6783c635a2a"
+    },
+    {
+      "path": "sura-055.html",
+      "title": "Sura 55: Most Gracious",
+      "sha256": "22f11977ae05c39f1744f5351c37670fb9dc7ffefb7a7cf7fed1a1f0b2d44e38"
+    },
+    {
+      "path": "sura-056.html",
+      "title": "Sura 56: The Inevitable",
+      "sha256": "30f8b4b17560e537ecce51610b431b8e4986fd203936ba291259cbf6051086b5"
+    },
+    {
+      "path": "sura-057.html",
+      "title": "Sura 57: Iron",
+      "sha256": "8ffadc1e9b7ca91d2e0dca94e6c9c25b7f5ab5e6d2028bc50d457ec5c8f09c66"
+    },
+    {
+      "path": "sura-058.html",
+      "title": "Sura 58: The Debate",
+      "sha256": "135d464e98a7fe75d8d4cc57af9fe4eb03b1e3eb340375ff5f919aacb1f1a6b2"
+    },
+    {
+      "path": "sura-059.html",
+      "title": "Sura 59: Exodus",
+      "sha256": "76a1f127619bedf70aa2b369e5c8983ebe5382b9ff4b959003526accb611f6da"
+    },
+    {
+      "path": "sura-060.html",
+      "title": "Sura 60: The Test",
+      "sha256": "b50f68a3ff8dbb9817d42a989a81a63432faf21a3cf31965d81be5bc7405682d"
+    },
+    {
+      "path": "sura-061.html",
+      "title": "Sura 61: The Column",
+      "sha256": "e7e9c303e27e301b7f5b73641853fb7777196f46c3481e2b91de4b86a9066eac"
+    },
+    {
+      "path": "sura-062.html",
+      "title": "Sura 62: Friday",
+      "sha256": "1873dd74e68c5430f529df529ba517e77f776e5b8e7234ff29b3c3bd628c50fc"
+    },
+    {
+      "path": "sura-063.html",
+      "title": "Sura 63: The Hypocrites",
+      "sha256": "b76937c30aa925ad7a74e0483d8139c2ae7827057d9401ef6edd22658fa506e4"
+    },
+    {
+      "path": "sura-064.html",
+      "title": "Sura 64: Mutual Blaming",
+      "sha256": "3ff35fb755bf625a16108b3d7e8687abdb3d3936e5b25ec5926743737dd030f9"
+    },
+    {
+      "path": "sura-065.html",
+      "title": "Sura 65: Divorce",
+      "sha256": "ea9cf06d14775ed32efe9e657ec629d50bf49d8b500d1131e145c3b85eb3ee0f"
+    },
+    {
+      "path": "sura-066.html",
+      "title": "Sura 66: Prohibition",
+      "sha256": "10ee45a595ad85ab14e26aff6d23c1d3a9c482454c20107c452bf216e12600b7"
+    },
+    {
+      "path": "sura-067.html",
+      "title": "Sura 67: Kingship",
+      "sha256": "9547f756cbf73afdde1b992bdff49af0f840ac0b5fe3c70a3ddeb7f713c8f0fa"
+    },
+    {
+      "path": "sura-068.html",
+      "title": "Sura 68: The Pen",
+      "sha256": "278ed34d26680a0ec5a757adf752a24391dad47be86616c19ed2acfc62b07a1b"
+    },
+    {
+      "path": "sura-069.html",
+      "title": "Sura 69: Incontestable",
+      "sha256": "505e503bf4db2498ebe0df8854a022f1704a1f88a8a62348ba26b525d6a0df26"
+    },
+    {
+      "path": "sura-070.html",
+      "title": "Sura 70: The Heights",
+      "sha256": "e16aa6a3af4ce2c6b95ed5987a56d0a589cca0d91f3ee24b99371478d2a3bc05"
+    },
+    {
+      "path": "sura-071.html",
+      "title": "Sura 71: Noah",
+      "sha256": "0fb38c995d68102d540726f90f54241600866dfe2d0e9545d9fa0bfcfe06e083"
+    },
+    {
+      "path": "sura-072.html",
+      "title": "Sura 72: Jinns",
+      "sha256": "bc1ca2a2da807701128cb2bb8da7a5cf940eff7eb607c02491dfb68e634673f5"
+    },
+    {
+      "path": "sura-073.html",
+      "title": "Sura 73: Cloaked",
+      "sha256": "0314e3cb1dda8ee429ab5e40985b4616aa28e888c9a9b9a482b645032979c9af"
+    },
+    {
+      "path": "sura-074.html",
+      "title": "Sura 74: The Hidden Secret",
+      "sha256": "bf6c9c79d67c3745aeb67bd46600083f918f44a9edcfb49eb8fd8090d5847410"
+    },
+    {
+      "path": "sura-075.html",
+      "title": "Sura 75: Resurrection",
+      "sha256": "4bd7a38723ebec6a0025255cbf7dbc75bd0f3c3aeed6635a4cbd5418f564c57b"
+    },
+    {
+      "path": "sura-076.html",
+      "title": "Sura 76: The Human",
+      "sha256": "84cc21877f406510e988df67eeb15f94e572c93e4659f695c8c6b2b9ea3cf1bc"
+    },
+    {
+      "path": "sura-077.html",
+      "title": "Sura 77: Dispatched",
+      "sha256": "ade2bf1449be73c80f8b76318d7d1246924c5c621678c25b7af192c77b7025fb"
+    },
+    {
+      "path": "sura-078.html",
+      "title": "Sura 78: The Event",
+      "sha256": "d460861e180a5148d359dc653291ec672fa9a320b6c8cda4dc514baf2cf5bafd"
+    },
+    {
+      "path": "sura-079.html",
+      "title": "Sura 79: The Snatchers",
+      "sha256": "a4c92211144ef3e22c7edde0f2653a906697bbb5fa133b2c51140e5110f8b762"
+    },
+    {
+      "path": "sura-080.html",
+      "title": "Sura 80: He Frowned",
+      "sha256": "eb8bbcae140135b3d440a6d4271b33abe5861646f726cc6a39f1c667a97c10a2"
+    },
+    {
+      "path": "sura-081.html",
+      "title": "Sura 81: The Rolling",
+      "sha256": "50249728cd864c6b1413bb6ceb767c914443a171bcde3822f7ecfce2094957d4"
+    },
+    {
+      "path": "sura-082.html",
+      "title": "Sura 82: The Shattering",
+      "sha256": "f488361c21d3680948029e9658fbc8a58663d23efb88ebf1d49b3e181bb12cba"
+    },
+    {
+      "path": "sura-083.html",
+      "title": "Sura 83: The Cheaters",
+      "sha256": "fb66281b0981ea7bcdb572216a1d6ad93a17019d250df8adaf62737fe39a9da0"
+    },
+    {
+      "path": "sura-084.html",
+      "title": "Sura 84: The Rupture",
+      "sha256": "0b8b4d3a05b850ac67aa510d4797d11258996ffb8808858c9f29b14c5b716ff6"
+    },
+    {
+      "path": "sura-085.html",
+      "title": "Sura 85: The Galaxies",
+      "sha256": "35fc90553463c1ec06d38e136d6d30cbc7bb68dc7bff322678f2a29e21897494"
+    },
+    {
+      "path": "sura-086.html",
+      "title": "Sura 86: The Bright Star",
+      "sha256": "30a683f727cea4963c6249851350572064877446602069612b38faa19ba650ab"
+    },
+    {
+      "path": "sura-087.html",
+      "title": "Sura 87: The Most High",
+      "sha256": "b72bb4f8e3b4f3ed3c9cc156a83c395fabe21e4f018a4e153388a8ad0fe3d625"
+    },
+    {
+      "path": "sura-088.html",
+      "title": "Sura 88: Overwhelming",
+      "sha256": "0b257b9966f8d3a15e5ca34dd6283f890004b9ddbeea501de817965aeab083b5"
+    },
+    {
+      "path": "sura-089.html",
+      "title": "Sura 89: Dawn",
+      "sha256": "4f49c0a5a1d7ba231de37c4b7727313289a7439302b98b5327a9b256164f7be3"
+    },
+    {
+      "path": "sura-090.html",
+      "title": "Sura 90: The Town",
+      "sha256": "65d2f1207f8752aea84d763cf9e2cfd16ecc382c6f2e4f275880829037af2dc8"
+    },
+    {
+      "path": "sura-091.html",
+      "title": "Sura 91: The Sun",
+      "sha256": "c417a3f2cd46524c1f1019358c7e243c857f8b2502f32eca974cd9bbebbfaa16"
+    },
+    {
+      "path": "sura-092.html",
+      "title": "Sura 92: The Night",
+      "sha256": "b3b7ade11ec97c87dc15f90094f09d0b46235be5222d74f79e34dcb48754e7b0"
+    },
+    {
+      "path": "sura-093.html",
+      "title": "Sura 93: The Forenoon",
+      "sha256": "1a541397f240576fcf4075d83bf2e2d1569bbf31fee11fe5c3de595973cb8a24"
+    },
+    {
+      "path": "sura-094.html",
+      "title": "Sura 94: Cooling the Temper",
+      "sha256": "bcfaa3308278a2b777faefc229b8cd18636c9bbe8e6194853062191063451513"
+    },
+    {
+      "path": "sura-095.html",
+      "title": "Sura 95: The Fig",
+      "sha256": "8f6474549ecdc6ca7c846b41b79ad1c3501b44b5792363222a1f4882dd1f37f5"
+    },
+    {
+      "path": "sura-096.html",
+      "title": "Sura 96: The Embryo",
+      "sha256": "6d0b460405d0a1239f6decd79e5a9239f54bff3a63c968ea9cb909596d9631cb"
+    },
+    {
+      "path": "sura-097.html",
+      "title": "Sura 97: Destiny",
+      "sha256": "373b21a3a9418835a85eb168dc68cf50539c61c7d9f680d78edcd37e370d85fa"
+    },
+    {
+      "path": "sura-098.html",
+      "title": "Sura 98: Proof",
+      "sha256": "ee34d09f79ba1a4ecf971a069eee377da462317917bb788dd75f5f1f2428a092"
+    },
+    {
+      "path": "sura-099.html",
+      "title": "Sura 99: The Quake",
+      "sha256": "2ae4fd599107e9bee83dc28185d7213e673a96c03ba27b9ca98b460b6a276c9c"
+    },
+    {
+      "path": "sura-100.html",
+      "title": "Sura 100: The Gallopers",
+      "sha256": "780cd7392e24226c504b7c2a43602dc137be1db7227b0c201b3c179bbc3b7d38"
+    },
+    {
+      "path": "sura-101.html",
+      "title": "Sura 101: The Shocker",
+      "sha256": "72226d0060acf0ccaf4beef992c6f580350bbfcbb1b9b674b389b68438614eb6"
+    },
+    {
+      "path": "sura-102.html",
+      "title": "Sura 102: Hoarding",
+      "sha256": "e1f4052643b0636aa3ccec7f4697ecd38f44dd490e5005aaf1282c7dc7535623"
+    },
+    {
+      "path": "sura-103.html",
+      "title": "Sura 103: The Afternoon",
+      "sha256": "cf7c2b048e5223272aa345a9d313efa1f524107b2ce4cb0a0b8bd18fbcf77ac5"
+    },
+    {
+      "path": "sura-104.html",
+      "title": "Sura 104: The Backbiter",
+      "sha256": "343d7ac47189a05d675b5822541de4388cc152b2b11a63e803f30e95b9b066e6"
+    },
+    {
+      "path": "sura-105.html",
+      "title": "Sura 105: The Elephant",
+      "sha256": "585a1d09c7f7774aed264cbd09687554ca91f45b340b41cf056523f2c0cd28dc"
+    },
+    {
+      "path": "sura-106.html",
+      "title": "Sura 106: Quraish",
+      "sha256": "5304321113dec45a0f3fccdfc10a3b87a4cfceb32d4eec87f7665d03a1c677a4"
+    },
+    {
+      "path": "sura-107.html",
+      "title": "Sura 107: Charity",
+      "sha256": "252c039d6c30a7cef8366c6d72cd0b4fbdc44a33ab9709e9aff9c57f964ffc57"
+    },
+    {
+      "path": "sura-108.html",
+      "title": "Sura 108: Bounty",
+      "sha256": "2154158504e7d42c67bc69845d76c7ec170a10498422261092c11ea33b391fe3"
+    },
+    {
+      "path": "sura-109.html",
+      "title": "Sura 109: The Disbelievers",
+      "sha256": "1c36c508012d7e25deefa3c60b00dde18d705ea1266ee6aaba9022eb218a617b"
+    },
+    {
+      "path": "sura-110.html",
+      "title": "Sura 110: Triumph",
+      "sha256": "694273ad0ba0bbdbb7f2f59a97523109aa20adf1412dbf5b90dfd060eb7259c8"
+    },
+    {
+      "path": "sura-111.html",
+      "title": "Sura 111: Thorns",
+      "sha256": "c821d8aa2a6730efb90bd2bca6ee4df9382ab95cc9e4b5a837a969dc80497bb4"
+    },
+    {
+      "path": "sura-112.html",
+      "title": "Sura 112: Absoluteness",
+      "sha256": "76efd06a29ff67df33ad71fdabbf5f93d009a42d992621e33fd43e17077b4ffb"
+    },
+    {
+      "path": "sura-113.html",
+      "title": "Sura 113: Daybreak",
+      "sha256": "49e4e8eff0f3d3754eecc682e43ea78cc248ca6cfed3df754763c68a53f82ce7"
+    },
+    {
+      "path": "sura-114.html",
+      "title": "Sura 114: People",
+      "sha256": "f5b29b48eeae29bd75ed35dad148113d655f6138494939c63d5cf61e9668f6d2"
+    }
+  ],
+  "queue": [
+    {
+      "id": "A01-T01",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 1: List of the Quranic Initials and Their Suras",
+      "locator": "Caption 1",
+      "priority": true
+    },
+    {
+      "id": "A01-T02",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 2: The Frequency of Occurrence of the Letter “S” in the Saad-initialed Suras",
+      "locator": "Caption 2",
+      "priority": true
+    },
+    {
+      "id": "A01-T03",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Photocopy from the Tashkent Quran.",
+      "locator": "Caption 3",
+      "priority": true
+    },
+    {
+      "id": "A01-T04",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 3: Occurrence of the Letters “H” and “M” in the Seven H.M.-initialed Suras",
+      "locator": "Caption 4",
+      "priority": true
+    },
+    {
+      "id": "A01-T05",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 4: Occurrence of the Letters “A,” “L,” and “M” in the A.L.M.-Initialed Suras",
+      "locator": "Caption 5",
+      "priority": true
+    },
+    {
+      "id": "A01-T06",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 5: Occurrence of the Letters “A,” “L,” and “R” in the A.L.R.-initialed Suras",
+      "locator": "Caption 6",
+      "priority": true
+    },
+    {
+      "id": "A01-T07",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 6: Occurrence of the Quranic Initials “H.,” “T.H.,” “T.S.,” and “T.S.M.” in Their Suras",
+      "locator": "Caption 7",
+      "priority": true
+    },
+    {
+      "id": "A01-T08",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 7: Gematrical Values of the Arabic Alphabet",
+      "locator": "Caption 8",
+      "priority": true
+    },
+    {
+      "id": "A01-T09",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 8: The 14 Letters Used in Forming Quranic Initials",
+      "locator": "Caption 9",
+      "priority": true
+    },
+    {
+      "id": "A01-T10",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 9: Mathematically Structured Distribution of the Quranic Initials",
+      "locator": "Caption 10",
+      "priority": true
+    },
+    {
+      "id": "A01-T11",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 10: Total Gematrical Values of All Quranic Initials In Their Suras",
+      "locator": "Caption 11",
+      "priority": true
+    },
+    {
+      "id": "A01-T12",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 11: Parameters of the 14 Individual Quranic Initials",
+      "locator": "Caption 12",
+      "priority": true
+    },
+    {
+      "id": "A01-T13",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 12: Mathematical Coding of the Number of Verses With Initials",
+      "locator": "Caption 13",
+      "priority": true
+    },
+    {
+      "id": "A01-T14",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 13: Multiplying the First Two Columns of Table 12, Instead of Adding",
+      "locator": "Caption 14",
+      "priority": true
+    },
+    {
+      "id": "A01-T15",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 14: Mathematical Properties of the Initialed Suras",
+      "locator": "Caption 15",
+      "priority": true
+    },
+    {
+      "id": "A01-T16",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 15: Multiplying the First 2 Columns of Table 14, Instead of Adding Them",
+      "locator": "Caption 16",
+      "priority": true
+    },
+    {
+      "id": "A01-T17",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 16: Mathematical Structuring of the Verses of Initialed Suras",
+      "locator": "Caption 17",
+      "priority": true
+    },
+    {
+      "id": "A01-T18",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 17: Values Obtained by Successive Addition of Sura Numbers",
+      "locator": "Caption 18",
+      "priority": true
+    },
+    {
+      "id": "A01-T19",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 18: Occurrence of the Word “God” Outside the Initialed Section",
+      "locator": "Caption 19",
+      "priority": true
+    },
+    {
+      "id": "A01-T20",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 19: All Suras in Which the Word “God” (Allah) Is Mentioned",
+      "locator": "Caption 20",
+      "priority": true
+    },
+    {
+      "id": "A01-T21",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 20: Why “19!”",
+      "locator": "Caption 21",
+      "priority": true
+    },
+    {
+      "id": "A01-T22",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 21: Suras and Verses Where “Quran” Occurs",
+      "locator": "Caption 22",
+      "priority": true
+    },
+    {
+      "id": "A01-T23",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 22: All Suras and Verses from the First Occurrence of LAA ELAAHA ELLA HOO to the Last Occurrence.",
+      "locator": "Caption 23",
+      "priority": true
+    },
+    {
+      "id": "A01-T24",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 23: List of All Occurrences of the Crucial Phrase: “LAA ELAAHA ELLA HOO” (There is no other god besides Him).",
+      "locator": "Caption 24",
+      "priority": true
+    },
+    {
+      "id": "A01-T25",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 24: All the Quranic Numbers.",
+      "locator": "Caption 25",
+      "priority": true
+    },
+    {
+      "id": "A01-T26",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 25: Mathematical Coding of the Sura and Verse Numbers.",
+      "locator": "Caption 26",
+      "priority": true
+    },
+    {
+      "id": "A01-T27",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 26: Mathematical Coding of the 85 Un-initialed Suras",
+      "locator": "Caption 27",
+      "priority": true
+    },
+    {
+      "id": "A01-T28",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 27: Sura, Total Number of Verses, Verse numbers & Sum of Verse numbers for every sura.",
+      "locator": "Caption 28",
+      "priority": true
+    },
+    {
+      "id": "A01-T29",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 28: Number of verses for every sura & sum of verse numbers, justified to the left.",
+      "locator": "Caption 29",
+      "priority": true
+    },
+    {
+      "id": "A01-T30",
+      "kind": "Appendix table",
+      "source": "appendix-001.html",
+      "title": "Table 29: Verse numbers and Sum of Verse numbers, justified to the left.",
+      "locator": "Caption 30",
+      "priority": true
+    },
+    {
+      "id": "A01-P",
+      "kind": "Priority appendix",
+      "source": "appendix-001.html",
+      "title": "Appendix 1: One of the Great Miracles",
+      "locator": "Full appendix",
+      "priority": true
+    },
+    {
+      "id": "A01-H01",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "Simple to Understand",
+      "locator": "Heading 1",
+      "priority": true
+    },
+    {
+      "id": "A01-H02",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "Impossible to Imitate",
+      "locator": "Heading 2",
+      "priority": true
+    },
+    {
+      "id": "A01-H03",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "The Simple Facts",
+      "locator": "Heading 3",
+      "priority": true
+    },
+    {
+      "id": "A01-H04",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "The Literary Mathematical Composition",
+      "locator": "Heading 4",
+      "priority": true
+    },
+    {
+      "id": "A01-H05",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "Historical Background",
+      "locator": "Heading 5",
+      "priority": true
+    },
+    {
+      "id": "A01-H06",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "The Quranic Initial “Q” (Qaaf)",
+      "locator": "Heading 6",
+      "priority": true
+    },
+    {
+      "id": "A01-H07",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "NuN (Noon)",
+      "locator": "Heading 7",
+      "priority": true
+    },
+    {
+      "id": "A01-H08",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "S (Saad)",
+      "locator": "Heading 8",
+      "priority": true
+    },
+    {
+      "id": "A01-H09",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "Historical Note",
+      "locator": "Heading 9",
+      "priority": true
+    },
+    {
+      "id": "A01-H10",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "Y.S. (Ya Seen)",
+      "locator": "Heading 10",
+      "priority": true
+    },
+    {
+      "id": "A01-H11",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "H.M. (Ha Mim)",
+      "locator": "Heading 11",
+      "priority": true
+    },
+    {
+      "id": "A01-H12",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "‘A.S.Q. (‘Ayn Seen Qaf)",
+      "locator": "Heading 12",
+      "priority": true
+    },
+    {
+      "id": "A01-H13",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "A.L.M. (Alef Laam Mim)",
+      "locator": "Heading 13",
+      "priority": true
+    },
+    {
+      "id": "A01-H14",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "A.L.R.and “R” in the A.L.R.-initialed Suras",
+      "locator": "Heading 14",
+      "priority": true
+    },
+    {
+      "id": "A01-H15",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "(Alef Laam Ra)",
+      "locator": "Heading 15",
+      "priority": true
+    },
+    {
+      "id": "A01-H16",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "A.L.M.R. (Alef Laam Mim Ra)",
+      "locator": "Heading 16",
+      "priority": true
+    },
+    {
+      "id": "A01-H17",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "A.L.M.S. (Alef Laam Mim Saad)",
+      "locator": "Heading 17",
+      "priority": true
+    },
+    {
+      "id": "A01-H18",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "K.H.Y.‘A.S. (Kaaf Ha Ya ‘Ayn Saad)",
+      "locator": "Heading 18",
+      "priority": true
+    },
+    {
+      "id": "A01-H19",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "H., T.H. (Ta Ha), T.S. (Ta Seen), & T.S.M. (Ta Seen Mim)",
+      "locator": "Heading 19",
+      "priority": true
+    },
+    {
+      "id": "A01-H20",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "What Is A “Gematrical Value”?",
+      "locator": "Heading 20",
+      "priority": true
+    },
+    {
+      "id": "A01-H21",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "Other Mathematical",
+      "locator": "Heading 21",
+      "priority": true
+    },
+    {
+      "id": "A01-H22",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "Properties of the Initialedin Forming Quranic Initials",
+      "locator": "Heading 22",
+      "priority": true
+    },
+    {
+      "id": "A01-H23",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "Suras",
+      "locator": "Heading 23",
+      "priority": true
+    },
+    {
+      "id": "A01-H24",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "Major Parameters of",
+      "locator": "Heading 24",
+      "priority": true
+    },
+    {
+      "id": "A01-H25",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "the Quranic, Initials",
+      "locator": "Heading 25",
+      "priority": true
+    },
+    {
+      "id": "A01-H26",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "(Suras, Verses,",
+      "locator": "Heading 26",
+      "priority": true
+    },
+    {
+      "id": "A01-H27",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "Frequency, First Sura,",
+      "locator": "Heading 27",
+      "priority": true
+    },
+    {
+      "id": "A01-H28",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "& Last Sura)",
+      "locator": "Heading 28",
+      "priority": true
+    },
+    {
+      "id": "A01-H29",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "Mathematical Coding of Special Words",
+      "locator": "Heading 29",
+      "priority": true
+    },
+    {
+      "id": "A01-H30",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "The Word “God” (Allah)",
+      "locator": "Heading 30",
+      "priority": true
+    },
+    {
+      "id": "A01-H31",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "WHY 19!",
+      "locator": "Heading 31",
+      "priority": true
+    },
+    {
+      "id": "A01-H32",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "The Word “Quran”",
+      "locator": "Heading 32",
+      "priority": true
+    },
+    {
+      "id": "A01-H33",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "A STRONG FOUNDATION",
+      "locator": "Heading 33",
+      "priority": true
+    },
+    {
+      "id": "A01-H34",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "The Five Pillars of Islam",
+      "locator": "Heading 34",
+      "priority": true
+    },
+    {
+      "id": "A01-H35",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "1. One God",
+      "locator": "Heading 35",
+      "priority": true
+    },
+    {
+      "id": "A01-H36",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "(Shahaadah):of the Crucial Phrase:",
+      "locator": "Heading 36",
+      "priority": true
+    },
+    {
+      "id": "A01-H37",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "2. The Contact Prayers “Salat”:",
+      "locator": "Heading 37",
+      "priority": true
+    },
+    {
+      "id": "A01-H38",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "3. Fasting (Seyaam):",
+      "locator": "Heading 38",
+      "priority": true
+    },
+    {
+      "id": "A01-H39",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "4. The Obligatory Charity (Zakat):&",
+      "locator": "Heading 39",
+      "priority": true
+    },
+    {
+      "id": "A01-H40",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "5. Hajj Pilgrimage to Mecca:",
+      "locator": "Heading 40",
+      "priority": true
+    },
+    {
+      "id": "A01-H41",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "THE QURAN’S MATHEMATICAL STRUCTURE",
+      "locator": "Heading 41",
+      "priority": true
+    },
+    {
+      "id": "A01-H42",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "The Numbers of Suras and Verses",
+      "locator": "Heading 42",
+      "priority": true
+    },
+    {
+      "id": "A01-H43",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "Superhuman Numerical Combinations",
+      "locator": "Heading 43",
+      "priority": true
+    },
+    {
+      "id": "A01-H44",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "A Witness From the Children of Israel [46:10]",
+      "locator": "Heading 44",
+      "priority": true
+    },
+    {
+      "id": "A01-H45",
+      "kind": "Appendix section",
+      "source": "appendix-001.html",
+      "title": "Acknowledgments",
+      "locator": "Heading 45",
+      "priority": true
+    },
+    {
+      "id": "A02-T01",
+      "kind": "Appendix table",
+      "source": "appendix-002.html",
+      "title": "Table 1: Suras and Verses of “Rashada” and “Khalifa”",
+      "locator": "Caption 1",
+      "priority": true
+    },
+    {
+      "id": "A02-T02",
+      "kind": "Appendix table",
+      "source": "appendix-002.html",
+      "title": "Table : The Suras and Verses from the Beginning of the Quran to the First Occurrence of the Root Word “Rashada”",
+      "locator": "Caption 2",
+      "priority": true
+    },
+    {
+      "id": "A02-T03",
+      "kind": "Appendix table",
+      "source": "appendix-002.html",
+      "title": "Table 3: The Suras Where the Root Word “Rashada” Occurs.",
+      "locator": "Caption 3",
+      "priority": true
+    },
+    {
+      "id": "A02-T04",
+      "kind": "Appendix table",
+      "source": "appendix-002.html",
+      "title": "Table 4: The Suras and Verses from the First “Rashada” to “Khalifa.”",
+      "locator": "Caption 4",
+      "priority": true
+    },
+    {
+      "id": "A02-T05",
+      "kind": "Appendix table",
+      "source": "appendix-002.html",
+      "title": "Table 5: Gematrical Value of the 5 Messengers",
+      "locator": "Caption 5",
+      "priority": true
+    },
+    {
+      "id": "A02-T06",
+      "kind": "Appendix table",
+      "source": "appendix-002.html",
+      "title": "Table 6: The Suras and Verses from 1:1 to 3:81",
+      "locator": "Caption 6",
+      "priority": true
+    },
+    {
+      "id": "A02-T07",
+      "kind": "Appendix table",
+      "source": "appendix-002.html",
+      "title": "Table 7: Suras and Verses From Sura 1 to Verse 3 of Sura 36.",
+      "locator": "Caption 7",
+      "priority": true
+    },
+    {
+      "id": "A02-T08",
+      "kind": "Appendix table",
+      "source": "appendix-002.html",
+      "title": "Table 8: The Suras and Verses from the First “Rashada” to 36:3.",
+      "locator": "Caption 8",
+      "priority": true
+    },
+    {
+      "id": "A02-T09",
+      "kind": "Appendix table",
+      "source": "appendix-002.html",
+      "title": "Table 9: The Suras and Verses from the Beginning to 5:19.",
+      "locator": "Caption 9",
+      "priority": true
+    },
+    {
+      "id": "A02-T10",
+      "kind": "Appendix table",
+      "source": "appendix-002.html",
+      "title": "Table 10: The Suras and Verses from 1:1 to 44:13.",
+      "locator": "Caption 10",
+      "priority": true
+    },
+    {
+      "id": "A02-T11",
+      "kind": "Appendix table",
+      "source": "appendix-002.html",
+      "title": "Table 11: Gematrical Value of the Chosen Messenger in 72:27.",
+      "locator": "Caption 11",
+      "priority": true
+    },
+    {
+      "id": "A02-P",
+      "kind": "Priority appendix",
+      "source": "appendix-002.html",
+      "title": "Appendix 2: God's Messenger of the Covenant",
+      "locator": "Full appendix",
+      "priority": true
+    },
+    {
+      "id": "A02-H01",
+      "kind": "Appendix section",
+      "source": "appendix-002.html",
+      "title": "A Quranic Truth",
+      "locator": "Heading 1",
+      "priority": true
+    },
+    {
+      "id": "A02-H02",
+      "kind": "Appendix section",
+      "source": "appendix-002.html",
+      "title": "The Covenant Fulfilled",
+      "locator": "Heading 2",
+      "priority": true
+    },
+    {
+      "id": "A02-H03",
+      "kind": "Appendix section",
+      "source": "appendix-002.html",
+      "title": "The Proof",
+      "locator": "Heading 3",
+      "priority": true
+    },
+    {
+      "id": "A02-H04",
+      "kind": "Appendix section",
+      "source": "appendix-002.html",
+      "title": "The Only Religion Approved by God is Islam[3:19]",
+      "locator": "Heading 4",
+      "priority": true
+    },
+    {
+      "id": "A02-H05",
+      "kind": "Appendix section",
+      "source": "appendix-002.html",
+      "title": "Why 81: Verse 81 & Sura 81",
+      "locator": "Heading 5",
+      "priority": true
+    },
+    {
+      "id": "A02-H06",
+      "kind": "Appendix section",
+      "source": "appendix-002.html",
+      "title": "“Surely, You Are One of the Messengers” (36:3)",
+      "locator": "Heading 6",
+      "priority": true
+    },
+    {
+      "id": "A02-H07",
+      "kind": "Appendix section",
+      "source": "appendix-002.html",
+      "title": "“A Messenger to the People of the Scripture”(Jews, Christians, and Muslims)",
+      "locator": "Heading 7",
+      "priority": true
+    },
+    {
+      "id": "A02-H08",
+      "kind": "Appendix section",
+      "source": "appendix-002.html",
+      "title": "A Profound Messenger Has Come [44:13]",
+      "locator": "Heading 8",
+      "priority": true
+    },
+    {
+      "id": "A02-H09",
+      "kind": "Appendix section",
+      "source": "appendix-002.html",
+      "title": "END OF THE WORLD",
+      "locator": "Heading 9",
+      "priority": true
+    },
+    {
+      "id": "A02-H10",
+      "kind": "Appendix section",
+      "source": "appendix-002.html",
+      "title": "HOW TO DISTINGUISH GOD’S MESSENGER FROM A FAKE MESSENGER",
+      "locator": "Heading 10",
+      "priority": true
+    },
+    {
+      "id": "A02-H11",
+      "kind": "Appendix section",
+      "source": "appendix-002.html",
+      "title": "PRINCIPAL DUTIES OF GOD’S MESSENGER OF THE COVENANT",
+      "locator": "Heading 11",
+      "priority": true
+    },
+    {
+      "id": "A02-H12",
+      "kind": "Appendix section",
+      "source": "appendix-002.html",
+      "title": "MERCY FROM GOD [21:107]",
+      "locator": "Heading 12",
+      "priority": true
+    },
+    {
+      "id": "A13-T01",
+      "kind": "Appendix table",
+      "source": "appendix-013.html",
+      "title": "Typical Example of the Distorted Islam",
+      "locator": "Caption 1",
+      "priority": false
+    },
+    {
+      "id": "A15-T01",
+      "kind": "Appendix table",
+      "source": "appendix-015.html",
+      "title": "Properties of Sura 1, The Key",
+      "locator": "Caption 1",
+      "priority": false
+    },
+    {
+      "id": "A24-T01",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 1: Occurrence of the word “God” outside the initialed section.",
+      "locator": "Caption 1",
+      "priority": true
+    },
+    {
+      "id": "A24-T02",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 2: The word “God” from the missing Basmalah to the extra Basmalah.",
+      "locator": "Caption 2",
+      "priority": true
+    },
+    {
+      "id": "A24-T03",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 3: Mathematical coding of the Quran’s suras & verses, based on “19”.",
+      "locator": "Caption 3",
+      "priority": true
+    },
+    {
+      "id": "A24-T04",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 4: Mathematical coding of the Quran’s 85 un-initialed suras.",
+      "locator": "Caption 4",
+      "priority": true
+    },
+    {
+      "id": "A24-T05",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 5: Un-initialed suras and their verses from the beginning to Sura 9.",
+      "locator": "Caption 5",
+      "priority": true
+    },
+    {
+      "id": "A24-T06",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 6: The un-initialed suras & their verses from missing Basmalah (Sura 9) to the end of the Quran.",
+      "locator": "Caption 6",
+      "priority": true
+    },
+    {
+      "id": "A24-T07",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 7: The suras and verses from the missing Basmalah to 74:30.",
+      "locator": "Caption 7",
+      "priority": true
+    },
+    {
+      "id": "A24-T08",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 8: The verses whose digits add up to 10 from 9:1 to 27:29.",
+      "locator": "Caption 8",
+      "priority": true
+    },
+    {
+      "id": "A24-T09",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 9: All the suras whose number of verses ends with “9.”",
+      "locator": "Caption 9",
+      "priority": true
+    },
+    {
+      "id": "A24-T10",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 10: Counting all the 1’s in the 85 un-initialed suras.",
+      "locator": "Caption 10",
+      "priority": true
+    },
+    {
+      "id": "A24-T11",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 11: Counting the digits that make up 128 and 129 in the whole Quran.",
+      "locator": "Caption 11",
+      "priority": true
+    },
+    {
+      "id": "A24-T12",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 12: Sum of digits of all suras & verse numbers in the whole Quran.",
+      "locator": "Caption 12",
+      "priority": true
+    },
+    {
+      "id": "A24-T13",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 13: Multiplication of the sum of digits of the Quran’s suras and verses.",
+      "locator": "Caption 13",
+      "priority": true
+    },
+    {
+      "id": "A24-T14",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 14: Same data as in Table 12, but only for the odd-numbered suras.",
+      "locator": "Caption 14",
+      "priority": true
+    },
+    {
+      "id": "A24-T15",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 15: Mathematical coding of all suras consisting of 127 verses or less.",
+      "locator": "Caption 15",
+      "priority": true
+    },
+    {
+      "id": "A24-T16",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 16: All suras whose number of verses is 3 digits, and is divisible by 3.",
+      "locator": "Caption 16",
+      "priority": true
+    },
+    {
+      "id": "A24-T17",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 17: All the suras that consist of 129 verses or more.",
+      "locator": "Caption 17",
+      "priority": true
+    },
+    {
+      "id": "A24-T18",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 18: Suras whose final verse have the numerals “1” and “2” in common with the verses in question (127, 128, and 129).",
+      "locator": "Caption 18",
+      "priority": true
+    },
+    {
+      "id": "A24-T19",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 19: The only suras whose number is a single digit, and the number of verses contains the numerals “1” and “2.”",
+      "locator": "Caption 19",
+      "priority": true
+    },
+    {
+      "id": "A24-T20",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 20: All the suras where the digits of sura number and number of verses add up to 19.",
+      "locator": "Caption 20",
+      "priority": true
+    },
+    {
+      "id": "A24-T21",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 21: All the suras where the digits of sura number add up to 9 (9) and the digits of number of verses add up to 10.",
+      "locator": "Caption 21",
+      "priority": true
+    },
+    {
+      "id": "A24-T22",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 22: The suras where the digits of sura number add up to 9, and the digits of the number of verses add up to 12, assuming that Sura 9 is 129 verses.",
+      "locator": "Caption 22",
+      "priority": true
+    },
+    {
+      "id": "A24-T23",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 23: All suras whose number of verses end with the digit “9.”",
+      "locator": "Caption 23",
+      "priority": true
+    },
+    {
+      "id": "A24-T24",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 24: Odd numbered suras whose number of verses ends with “9.”",
+      "locator": "Caption 24",
+      "priority": true
+    },
+    {
+      "id": "A24-T25",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 25: The suras whose number of verses ends with the digit “7.”",
+      "locator": "Caption 25",
+      "priority": true
+    },
+    {
+      "id": "A24-T26",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 26: The total number of the verses of every sura in the Quran.",
+      "locator": "Caption 26",
+      "priority": true
+    },
+    {
+      "id": "A24-T27",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 27: All suras which contain a verse number “129.”",
+      "locator": "Caption 27",
+      "priority": true
+    },
+    {
+      "id": "A24-T28",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 28: All suras containing a verse number “128.”",
+      "locator": "Caption 28",
+      "priority": true
+    },
+    {
+      "id": "A24-T29",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 29: Abbreviated table of the last two verses in the un-initialed suras.",
+      "locator": "Caption 29",
+      "priority": true
+    },
+    {
+      "id": "A24-T30",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 30: Sum of digits of the last two verses of every sura in the Quran.",
+      "locator": "Caption 30",
+      "priority": true
+    },
+    {
+      "id": "A24-T31",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 31: All suras whose number of verses is odd, and consists of 3 digits.",
+      "locator": "Caption 31",
+      "priority": true
+    },
+    {
+      "id": "A24-T32",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 32: Odd numbered suras whose number of verses is odd and consists of 3 digits.",
+      "locator": "Caption 32",
+      "priority": true
+    },
+    {
+      "id": "A24-T33",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 33: Suras whose number begins with “9” and their number of verses ends with “9.”",
+      "locator": "Caption 33",
+      "priority": true
+    },
+    {
+      "id": "A24-T34",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 34: Same data as in Table 33, after correcting the number of verses in Sura 9.",
+      "locator": "Caption 34",
+      "priority": true
+    },
+    {
+      "id": "A24-T35",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 35: Suras whose digits of sura numbers and verse numbers add up to 21, assuming that Sura 9 consists of 129 verses.",
+      "locator": "Caption 35",
+      "priority": true
+    },
+    {
+      "id": "A24-T36",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 36: Calculations of Table 35, after correcting the verses in Sura 9.",
+      "locator": "Caption 36",
+      "priority": true
+    },
+    {
+      "id": "A24-T37",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 37: Gematrical value of the first and last letters of every sura from the beginning of the Quran to Sura 9.",
+      "locator": "Caption 37",
+      "priority": true
+    },
+    {
+      "id": "A24-T38",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 38: List of all occurrences of the crucial phrase : “LAA ELAAHA ELLA HOO” (There is no other god besides Him), after removing 9:129.",
+      "locator": "Caption 38",
+      "priority": true
+    },
+    {
+      "id": "A24-T39",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 39: All suras and verses from the first occurrence to the last occurrence of “LAA ELAAHA ELLA HOO.”",
+      "locator": "Caption 39",
+      "priority": true
+    },
+    {
+      "id": "A24-T40",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 40: Occurrences of the phrase “LAA ELAAHA ELLA HOO” from the missing Basmalah to the extra Basmalah.",
+      "locator": "Caption 40",
+      "priority": true
+    },
+    {
+      "id": "A24-T41",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 41: The number of verses from 3:81 to the end of Sura 9.",
+      "locator": "Caption 41",
+      "priority": true
+    },
+    {
+      "id": "A24-T42",
+      "kind": "Appendix table",
+      "source": "appendix-024.html",
+      "title": "Table 42: Occurrence of the word “God” from 3:78 to the end of Sura 9",
+      "locator": "Caption 42",
+      "priority": true
+    },
+    {
+      "id": "A24-P",
+      "kind": "Priority appendix",
+      "source": "appendix-024.html",
+      "title": "Appendix 24: Tampering With the Word of God",
+      "locator": "Full appendix",
+      "priority": true
+    },
+    {
+      "id": "A24-H01",
+      "kind": "Appendix section",
+      "source": "appendix-024.html",
+      "title": "THE PHYSICAL EVIDENCE",
+      "locator": "Heading 1",
+      "priority": true
+    },
+    {
+      "id": "A24-H02",
+      "kind": "Appendix section",
+      "source": "appendix-024.html",
+      "title": "The Ultimate Quranic Miracle",
+      "locator": "Heading 2",
+      "priority": true
+    },
+    {
+      "id": "A24-H03",
+      "kind": "Appendix section",
+      "source": "appendix-024.html",
+      "title": "God’s Messenger of the Covenant",
+      "locator": "Heading 3",
+      "priority": true
+    },
+    {
+      "id": "A24-H04",
+      "kind": "Appendix section",
+      "source": "appendix-024.html",
+      "title": "Destined to Purify the Quran",
+      "locator": "Heading 4",
+      "priority": true
+    },
+    {
+      "id": "A24-H05",
+      "kind": "Appendix section",
+      "source": "appendix-024.html",
+      "title": "What Can We Say?",
+      "locator": "Heading 5",
+      "priority": true
+    },
+    {
+      "id": "A24-H06",
+      "kind": "Appendix section",
+      "source": "appendix-024.html",
+      "title": "Why Did God Permit It For 1400 Years??",
+      "locator": "Heading 6",
+      "priority": true
+    },
+    {
+      "id": "A25-T01",
+      "kind": "Appendix table",
+      "source": "appendix-025.html",
+      "title": "Table 1: Total Gematrical Value of “The Seven Pairs” of Quranic Initials.",
+      "locator": "Caption 1",
+      "priority": false
+    },
+    {
+      "id": "A26-T01",
+      "kind": "Appendix table",
+      "source": "appendix-026.html",
+      "title": "Table 1: The Suras & Verses from the First to the Last Occurrence of Abraham.",
+      "locator": "Caption 1",
+      "priority": false
+    },
+    {
+      "id": "A26-T02",
+      "kind": "Appendix table",
+      "source": "appendix-026.html",
+      "title": "Table 2: The Suras and Occurrences of Abraham, Muhammad, and Rashada.",
+      "locator": "Caption 2",
+      "priority": false
+    },
+    {
+      "id": "A26-T03",
+      "kind": "Appendix table",
+      "source": "appendix-026.html",
+      "title": "Table 3: The Suras & First Verse Where Abraham, Muhammad, & Rashada Occur.",
+      "locator": "Caption 3",
+      "priority": false
+    },
+    {
+      "id": "A26-T04",
+      "kind": "Appendix table",
+      "source": "appendix-026.html",
+      "title": "Table 4: The Suras, Verses, and Occurrences of‘Abraham,” “Muhammad,” and “Rashada.”",
+      "locator": "Caption 4",
+      "priority": false
+    },
+    {
+      "id": "A29-T01",
+      "kind": "Appendix table",
+      "source": "appendix-029.html",
+      "title": "Table 1: The Verses Containing the Word “Allah” from the Missing Basmalah to the Extra Basmalah.",
+      "locator": "Caption 1",
+      "priority": true
+    },
+    {
+      "id": "A29-T02",
+      "kind": "Appendix table",
+      "source": "appendix-029.html",
+      "title": "Table 2: Suras & Verses From the Missing Basmalah to the Extra Basmalah.",
+      "locator": "Caption 2",
+      "priority": true
+    },
+    {
+      "id": "A29-T03",
+      "kind": "Appendix table",
+      "source": "appendix-029.html",
+      "title": "Table 3: The Verses Whose Digits Add Up to 10, from the Missing Basmalah to the Extra Basmalah.",
+      "locator": "Caption 3",
+      "priority": true
+    },
+    {
+      "id": "A29-T04",
+      "kind": "Appendix table",
+      "source": "appendix-029.html",
+      "title": "Table 4: The Odd-numbered Suras Whose Number of Verses are Also Odd.",
+      "locator": "Caption 4",
+      "priority": true
+    },
+    {
+      "id": "A29-P",
+      "kind": "Priority appendix",
+      "source": "appendix-029.html",
+      "title": "Appendix 29: The Missing Basmalah",
+      "locator": "Full appendix",
+      "priority": true
+    },
+    {
+      "id": "A38-P",
+      "kind": "Priority appendix",
+      "source": "appendix-038.html",
+      "title": "Appendix 38: 19: The Creator’s Signature",
+      "locator": "Full appendix",
+      "priority": true
+    },
+    {
+      "id": "S001-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-001.html",
+      "title": "Footnote 1:1",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S001-F02",
+      "kind": "Quran footnote candidate",
+      "source": "sura-001.html",
+      "title": "Footnote 1:1-7",
+      "locator": "Footnote block 2",
+      "priority": true
+    },
+    {
+      "id": "S002-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-002.html",
+      "title": "Footnote 2:1",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S002-F07",
+      "kind": "Quran footnote candidate",
+      "source": "sura-002.html",
+      "title": "Footnote 2:23-24",
+      "locator": "Footnote block 7",
+      "priority": true
+    },
+    {
+      "id": "S002-F16",
+      "kind": "Quran footnote candidate",
+      "source": "sura-002.html",
+      "title": "Footnote 2:55",
+      "locator": "Footnote block 16",
+      "priority": true
+    },
+    {
+      "id": "S002-F21",
+      "kind": "Quran footnote candidate",
+      "source": "sura-002.html",
+      "title": "Footnote 2:106",
+      "locator": "Footnote block 21",
+      "priority": true
+    },
+    {
+      "id": "S002-F23",
+      "kind": "Quran footnote candidate",
+      "source": "sura-002.html",
+      "title": "Footnote 2:119",
+      "locator": "Footnote block 23",
+      "priority": true
+    },
+    {
+      "id": "S002-F31",
+      "kind": "Quran footnote candidate",
+      "source": "sura-002.html",
+      "title": "Footnote 2:174-176",
+      "locator": "Footnote block 31",
+      "priority": true
+    },
+    {
+      "id": "S002-F39",
+      "kind": "Quran footnote candidate",
+      "source": "sura-002.html",
+      "title": "Footnote 2:211",
+      "locator": "Footnote block 39",
+      "priority": true
+    },
+    {
+      "id": "S002-F42",
+      "kind": "Quran footnote candidate",
+      "source": "sura-002.html",
+      "title": "Footnote 2:238",
+      "locator": "Footnote block 42",
+      "priority": true
+    },
+    {
+      "id": "S002-F44",
+      "kind": "Quran footnote candidate",
+      "source": "sura-002.html",
+      "title": "Footnote 2:252",
+      "locator": "Footnote block 44",
+      "priority": true
+    },
+    {
+      "id": "S003-F06",
+      "kind": "Quran footnote candidate",
+      "source": "sura-003.html",
+      "title": "Footnote 3:75",
+      "locator": "Footnote block 6",
+      "priority": true
+    },
+    {
+      "id": "S003-F07",
+      "kind": "Quran footnote candidate",
+      "source": "sura-003.html",
+      "title": "Footnote 3:81",
+      "locator": "Footnote block 7",
+      "priority": true
+    },
+    {
+      "id": "S003-F08",
+      "kind": "Quran footnote candidate",
+      "source": "sura-003.html",
+      "title": "Footnote 3:86",
+      "locator": "Footnote block 8",
+      "priority": true
+    },
+    {
+      "id": "S003-F09",
+      "kind": "Quran footnote candidate",
+      "source": "sura-003.html",
+      "title": "Footnote 3:96",
+      "locator": "Footnote block 9",
+      "priority": true
+    },
+    {
+      "id": "S003-F10",
+      "kind": "Quran footnote candidate",
+      "source": "sura-003.html",
+      "title": "Footnote 3:124-125",
+      "locator": "Footnote block 10",
+      "priority": true
+    },
+    {
+      "id": "S004-F13",
+      "kind": "Quran footnote candidate",
+      "source": "sura-004.html",
+      "title": "Footnote 4:79",
+      "locator": "Footnote block 13",
+      "priority": true
+    },
+    {
+      "id": "S005-F03",
+      "kind": "Quran footnote candidate",
+      "source": "sura-005.html",
+      "title": "Footnote 5:12",
+      "locator": "Footnote block 3",
+      "priority": true
+    },
+    {
+      "id": "S005-F04",
+      "kind": "Quran footnote candidate",
+      "source": "sura-005.html",
+      "title": "Footnote 5:19",
+      "locator": "Footnote block 4",
+      "priority": true
+    },
+    {
+      "id": "S005-F06",
+      "kind": "Quran footnote candidate",
+      "source": "sura-005.html",
+      "title": "Footnote 5:38",
+      "locator": "Footnote block 6",
+      "priority": true
+    },
+    {
+      "id": "S006-F12",
+      "kind": "Quran footnote candidate",
+      "source": "sura-006.html",
+      "title": "Footnote 6:124",
+      "locator": "Footnote block 12",
+      "priority": true
+    },
+    {
+      "id": "S006-F17",
+      "kind": "Quran footnote candidate",
+      "source": "sura-006.html",
+      "title": "Footnote 6:149",
+      "locator": "Footnote block 17",
+      "priority": true
+    },
+    {
+      "id": "S006-F18",
+      "kind": "Quran footnote candidate",
+      "source": "sura-006.html",
+      "title": "Footnote 6:157",
+      "locator": "Footnote block 18",
+      "priority": true
+    },
+    {
+      "id": "S007-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-007.html",
+      "title": "Footnote 7:1",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S007-F07",
+      "kind": "Quran footnote candidate",
+      "source": "sura-007.html",
+      "title": "Footnote 7:142",
+      "locator": "Footnote block 7",
+      "priority": true
+    },
+    {
+      "id": "S008-F05",
+      "kind": "Quran footnote candidate",
+      "source": "sura-008.html",
+      "title": "Footnote 8:30",
+      "locator": "Footnote block 5",
+      "priority": true
+    },
+    {
+      "id": "S009-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-009.html",
+      "title": "Footnote 9:1",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S009-F03",
+      "kind": "Quran footnote candidate",
+      "source": "sura-009.html",
+      "title": "Footnote 9:24",
+      "locator": "Footnote block 3",
+      "priority": true
+    },
+    {
+      "id": "S009-F05",
+      "kind": "Quran footnote candidate",
+      "source": "sura-009.html",
+      "title": "Footnote 9:33",
+      "locator": "Footnote block 5",
+      "priority": true
+    },
+    {
+      "id": "S010-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-010.html",
+      "title": "Footnote 10:1",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S010-F02",
+      "kind": "Quran footnote candidate",
+      "source": "sura-010.html",
+      "title": "Footnote 10:15",
+      "locator": "Footnote block 2",
+      "priority": true
+    },
+    {
+      "id": "S011-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-011.html",
+      "title": "Footnote 11:1",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S011-F04",
+      "kind": "Quran footnote candidate",
+      "source": "sura-011.html",
+      "title": "Footnote 11:13",
+      "locator": "Footnote block 4",
+      "priority": true
+    },
+    {
+      "id": "S011-F05",
+      "kind": "Quran footnote candidate",
+      "source": "sura-011.html",
+      "title": "Footnote 11:17",
+      "locator": "Footnote block 5",
+      "priority": true
+    },
+    {
+      "id": "S013-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-013.html",
+      "title": "Footnote 13:1",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S013-F03",
+      "kind": "Quran footnote candidate",
+      "source": "sura-013.html",
+      "title": "Footnote 13:30",
+      "locator": "Footnote block 3",
+      "priority": true
+    },
+    {
+      "id": "S013-F04",
+      "kind": "Quran footnote candidate",
+      "source": "sura-013.html",
+      "title": "Footnote 13:37-38",
+      "locator": "Footnote block 4",
+      "priority": true
+    },
+    {
+      "id": "S014-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-014.html",
+      "title": "Footnote 14:1",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S015-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-015.html",
+      "title": "Footnote 15:1",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S017-F03",
+      "kind": "Quran footnote candidate",
+      "source": "sura-017.html",
+      "title": "Footnote 17:46",
+      "locator": "Footnote block 3",
+      "priority": true
+    },
+    {
+      "id": "S020-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-020.html",
+      "title": "Footnote 20:1",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S021-F03",
+      "kind": "Quran footnote candidate",
+      "source": "sura-021.html",
+      "title": "Footnote 21:30",
+      "locator": "Footnote block 3",
+      "priority": true
+    },
+    {
+      "id": "S021-F08",
+      "kind": "Quran footnote candidate",
+      "source": "sura-021.html",
+      "title": "Footnote 21:96",
+      "locator": "Footnote block 8",
+      "priority": true
+    },
+    {
+      "id": "S022-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-022.html",
+      "title": "Footnote 22:5",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S024-F04",
+      "kind": "Quran footnote candidate",
+      "source": "sura-024.html",
+      "title": "Footnote 24:62",
+      "locator": "Footnote block 4",
+      "priority": true
+    },
+    {
+      "id": "S025-F03",
+      "kind": "Quran footnote candidate",
+      "source": "sura-025.html",
+      "title": "Footnote 25:6",
+      "locator": "Footnote block 3",
+      "priority": true
+    },
+    {
+      "id": "S025-F04",
+      "kind": "Quran footnote candidate",
+      "source": "sura-025.html",
+      "title": "Footnote 25:27-30",
+      "locator": "Footnote block 4",
+      "priority": true
+    },
+    {
+      "id": "S025-F05",
+      "kind": "Quran footnote candidate",
+      "source": "sura-025.html",
+      "title": "Footnote 25:56",
+      "locator": "Footnote block 5",
+      "priority": true
+    },
+    {
+      "id": "S026-F03",
+      "kind": "Quran footnote candidate",
+      "source": "sura-026.html",
+      "title": "Footnote 26:214-223",
+      "locator": "Footnote block 3",
+      "priority": true
+    },
+    {
+      "id": "S027-F02",
+      "kind": "Quran footnote candidate",
+      "source": "sura-027.html",
+      "title": "Footnote 27:18-19",
+      "locator": "Footnote block 2",
+      "priority": true
+    },
+    {
+      "id": "S027-F03",
+      "kind": "Quran footnote candidate",
+      "source": "sura-027.html",
+      "title": "Footnote 27:30",
+      "locator": "Footnote block 3",
+      "priority": true
+    },
+    {
+      "id": "S027-F04",
+      "kind": "Quran footnote candidate",
+      "source": "sura-027.html",
+      "title": "Footnote 27:82",
+      "locator": "Footnote block 4",
+      "priority": true
+    },
+    {
+      "id": "S028-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-028.html",
+      "title": "Footnote 28:1",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S028-F03",
+      "kind": "Quran footnote candidate",
+      "source": "sura-028.html",
+      "title": "Footnote 28:44",
+      "locator": "Footnote block 3",
+      "priority": true
+    },
+    {
+      "id": "S029-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-029.html",
+      "title": "Footnote 29:1",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S029-F02",
+      "kind": "Quran footnote candidate",
+      "source": "sura-029.html",
+      "title": "Footnote 29:14",
+      "locator": "Footnote block 2",
+      "priority": true
+    },
+    {
+      "id": "S029-F06",
+      "kind": "Quran footnote candidate",
+      "source": "sura-029.html",
+      "title": "Footnote 29:48-51",
+      "locator": "Footnote block 6",
+      "priority": true
+    },
+    {
+      "id": "S033-F02",
+      "kind": "Quran footnote candidate",
+      "source": "sura-033.html",
+      "title": "Footnote 33:7",
+      "locator": "Footnote block 2",
+      "priority": true
+    },
+    {
+      "id": "S034-F02",
+      "kind": "Quran footnote candidate",
+      "source": "sura-034.html",
+      "title": "Footnote 34:28",
+      "locator": "Footnote block 2",
+      "priority": true
+    },
+    {
+      "id": "S034-F03",
+      "kind": "Quran footnote candidate",
+      "source": "sura-034.html",
+      "title": "Footnote 34:43",
+      "locator": "Footnote block 3",
+      "priority": true
+    },
+    {
+      "id": "S034-F04",
+      "kind": "Quran footnote candidate",
+      "source": "sura-034.html",
+      "title": "Footnote 34:45",
+      "locator": "Footnote block 4",
+      "priority": true
+    },
+    {
+      "id": "S034-F05",
+      "kind": "Quran footnote candidate",
+      "source": "sura-034.html",
+      "title": "Footnote 34:46",
+      "locator": "Footnote block 5",
+      "priority": true
+    },
+    {
+      "id": "S035-F03",
+      "kind": "Quran footnote candidate",
+      "source": "sura-035.html",
+      "title": "Footnote 35:24",
+      "locator": "Footnote block 3",
+      "priority": true
+    },
+    {
+      "id": "S036-F07",
+      "kind": "Quran footnote candidate",
+      "source": "sura-036.html",
+      "title": "Footnote 36:69",
+      "locator": "Footnote block 7",
+      "priority": true
+    },
+    {
+      "id": "S036-F08",
+      "kind": "Quran footnote candidate",
+      "source": "sura-036.html",
+      "title": "Footnote 36:83",
+      "locator": "Footnote block 8",
+      "priority": true
+    },
+    {
+      "id": "S037-F05",
+      "kind": "Quran footnote candidate",
+      "source": "sura-037.html",
+      "title": "Footnote 37:147",
+      "locator": "Footnote block 5",
+      "priority": true
+    },
+    {
+      "id": "S038-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-038.html",
+      "title": "Footnote 38:1",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S038-F02",
+      "kind": "Quran footnote candidate",
+      "source": "sura-038.html",
+      "title": "Footnote 38:1",
+      "locator": "Footnote block 2",
+      "priority": true
+    },
+    {
+      "id": "S038-F03",
+      "kind": "Quran footnote candidate",
+      "source": "sura-038.html",
+      "title": "Footnote 38:23",
+      "locator": "Footnote block 3",
+      "priority": true
+    },
+    {
+      "id": "S040-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-040.html",
+      "title": "Footnote 40:1",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S040-F09",
+      "kind": "Quran footnote candidate",
+      "source": "sura-040.html",
+      "title": "Footnote 40:78",
+      "locator": "Footnote block 9",
+      "priority": true
+    },
+    {
+      "id": "S041-F04",
+      "kind": "Quran footnote candidate",
+      "source": "sura-041.html",
+      "title": "Footnote 41:41",
+      "locator": "Footnote block 4",
+      "priority": true
+    },
+    {
+      "id": "S041-F05",
+      "kind": "Quran footnote candidate",
+      "source": "sura-041.html",
+      "title": "Footnote 41:42",
+      "locator": "Footnote block 5",
+      "priority": true
+    },
+    {
+      "id": "S041-F06",
+      "kind": "Quran footnote candidate",
+      "source": "sura-041.html",
+      "title": "Footnote 41:43",
+      "locator": "Footnote block 6",
+      "priority": true
+    },
+    {
+      "id": "S041-F08",
+      "kind": "Quran footnote candidate",
+      "source": "sura-041.html",
+      "title": "Footnote 41:53",
+      "locator": "Footnote block 8",
+      "priority": true
+    },
+    {
+      "id": "S042-F02",
+      "kind": "Quran footnote candidate",
+      "source": "sura-042.html",
+      "title": "Footnote 42:2",
+      "locator": "Footnote block 2",
+      "priority": true
+    },
+    {
+      "id": "S042-F04",
+      "kind": "Quran footnote candidate",
+      "source": "sura-042.html",
+      "title": "Footnote 42:24",
+      "locator": "Footnote block 4",
+      "priority": true
+    },
+    {
+      "id": "S043-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-043.html",
+      "title": "Footnote 43:1",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S043-F07",
+      "kind": "Quran footnote candidate",
+      "source": "sura-043.html",
+      "title": "Footnote 43:43",
+      "locator": "Footnote block 7",
+      "priority": true
+    },
+    {
+      "id": "S043-F08",
+      "kind": "Quran footnote candidate",
+      "source": "sura-043.html",
+      "title": "Footnote 43:61",
+      "locator": "Footnote block 8",
+      "priority": true
+    },
+    {
+      "id": "S044-F02",
+      "kind": "Quran footnote candidate",
+      "source": "sura-044.html",
+      "title": "Footnote 44:13",
+      "locator": "Footnote block 2",
+      "priority": true
+    },
+    {
+      "id": "S046-F02",
+      "kind": "Quran footnote candidate",
+      "source": "sura-046.html",
+      "title": "Footnote 46:10",
+      "locator": "Footnote block 2",
+      "priority": true
+    },
+    {
+      "id": "S046-F05",
+      "kind": "Quran footnote candidate",
+      "source": "sura-046.html",
+      "title": "Footnote 46:35",
+      "locator": "Footnote block 5",
+      "priority": true
+    },
+    {
+      "id": "S048-F02",
+      "kind": "Quran footnote candidate",
+      "source": "sura-048.html",
+      "title": "Footnote 48:28",
+      "locator": "Footnote block 2",
+      "priority": true
+    },
+    {
+      "id": "S054-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-054.html",
+      "title": "Footnote 54:1",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S060-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-060.html",
+      "title": "Footnote 60:4",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S072-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-072.html",
+      "title": "Footnote 72:1-28",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S074-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-074.html",
+      "title": "Footnote 74:1",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S074-F03",
+      "kind": "Quran footnote candidate",
+      "source": "sura-074.html",
+      "title": "Footnote 74:30-35",
+      "locator": "Footnote block 3",
+      "priority": true
+    },
+    {
+      "id": "S077-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-077.html",
+      "title": "Footnote 77:20-23",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S081-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-081.html",
+      "title": "Footnote 81:19",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S096-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-096.html",
+      "title": "Footnote 96:1-19",
+      "locator": "Footnote block 1",
+      "priority": true
+    },
+    {
+      "id": "S098-F01",
+      "kind": "Quran footnote candidate",
+      "source": "sura-098.html",
+      "title": "Footnote 98:1-2",
+      "locator": "Footnote block 1",
+      "priority": true
+    }
+  ],
+  "verificationPolicy": {
+    "id": "aev-documented-findings-only",
+    "mode": "verification-only",
+    "authority": "Mathematical findings documented by Rashad Khalifa in the Authorized English Version (AEV): appendices and Quran footnotes.",
+    "arabicCounting": "Only when needed to reproduce a documented finding, using provenance-verified text and explicit documented counting conventions.",
+    "prohibited": [
+      "Exploratory pattern searches",
+      "Arbitrary numerical inputs or combinations",
+      "New miracle claims",
+      "AI-generated interpretations of the mathematical code",
+      "Changing data or counting rules to force a match"
+    ],
+    "sourceReview": "Inventory existing written AEV documentation only; no exploratory mathematical analysis.",
+    "failureHandling": "Retain and disclose differences and pending findings; never modify source or method to force a match."
+  },
+  "evidenceAssets": [
+    {
+      "path": "assets/appendix-001/table-12.png",
+      "sha256": "38b11f87e95a204dd14e2a01e058fd6109178b2cd2ec4b7ba16b0c39d93c4db1"
+    },
+    {
+      "path": "assets/appendix-001/table-13.png",
+      "sha256": "0ad6f590d53c08f8f1001863105753401355d4fef656833cd4eca97e7e95dbf7"
+    },
+    {
+      "path": "assets/appendix-001/table-16.png",
+      "sha256": "536170e85ea95d660a848ee6df2faf47611afc6210f727ac022994b5e8d4da6d"
+    },
+    {
+      "path": "assets/appendix-001/table-17.png",
+      "sha256": "ba8f1699068ee0fada919870a06a1df6cd1a5e251a77248826e54ed69850c115"
+    },
+    {
+      "path": "assets/appendix-001/table-18.png",
+      "sha256": "33b82975ed51f1144454d4fd8783879ac2457f534e10af7b5b7119a8a42a7557"
+    },
+    {
+      "path": "assets/appendix-001/table-26.png",
+      "sha256": "e29b3f9e9e4b07890d8b5aba783fcbfa1d1d90c2992ec73250bb4019da5e23cd"
+    },
+    {
+      "path": "assets/appendix-002/table-02.png",
+      "sha256": "cdb9d919f2c1dea9f360d70647cbd1d0355394c96cc7e33193ab9b60c7319ce0"
+    },
+    {
+      "path": "assets/appendix-002/table-07.png",
+      "sha256": "b6568bc74d0ba21fd29b8600dee57c1370d35c9ed999daadfef4475c088add2a"
+    },
+    {
+      "path": "assets/appendix-002/table-08.png",
+      "sha256": "746a780b413cb87275485c56bfb05fe37deb8a7c4bac733e43be92aa301eeb98"
+    },
+    {
+      "path": "assets/appendix-002/table-01.png",
+      "sha256": "41b20f05963af65c86576b10c8366596cbc4bd523c637075781c26ad67fd430e"
+    },
+    {
+      "path": "assets/appendix-002/table-03.png",
+      "sha256": "e512e3a1661e004ae72fb882250281f228497cc88adc9522e9cd60c4ac805ab9"
+    },
+    {
+      "path": "assets/appendix-002/table-04.png",
+      "sha256": "b895106f5cfac407dfb37f073190b2e87d20142d4946665778e3b72c7f0ff141"
+    },
+    {
+      "path": "assets/appendix-002/table-05.png",
+      "sha256": "b23ca02643d5af8428940cdda1136997aa36726fa5c5dff5fe642c6e17e49360"
+    },
+    {
+      "path": "assets/appendix-002/table-11.png",
+      "sha256": "1df35d626ac5a8ec6967a297f1b9b6015faba4ad5897ce1bd9b9a1f7606e7239"
+    },
+    {
+      "path": "assets/appendix-024/table-011.png",
+      "sha256": "cc8922dbb8f0e31e6033352d942aab24fba603f5bdcdeddb27e1fa531941b172"
+    },
+    {
+      "path": "assets/appendix-002/box-432-digit-run-2.png",
+      "sha256": "2298b416aa13d204cf659e88b01ca2de0e31057e5da6f5617c33af19d6531557"
+    }
+  ]
+}

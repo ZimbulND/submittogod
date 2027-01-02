@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search the Quran &amp; AEV | SubmitToGod.org</title>
+  <meta name="description" content="Search Rashad Khalifa’s Authorized English Version by Quran verse reference, phrase, chapter, footnote or appendix. Open the original AEV source directly.">
+  <link rel="canonical" href="https://submittogod.org/search">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Submit To GOD Alone">
+  <meta property="og:title" content="Search the Quran &amp; AEV | SubmitToGod.org">
+  <meta property="og:description" content="Find Quran references, English verses, AEV footnotes, appendices and study pages by keyword.">
+  <meta property="og:url" content="https://submittogod.org/search">
+  <link rel="stylesheet" href="discovery.css">
+  <link rel="stylesheet" href="search.css">
+  <script src="search.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><div class="nav-wrap">
+    <a class="brand" href="index.html">Submit To GOD Alone</a>
+    <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="start-here.html">Start Here</a><a href="quran.html">Quran</a><a href="evidence.html">Evidence</a><a href="verification.html">Verify</a><a href="search.html" aria-current="page">Search</a><a href="appendices.html">Appendices</a><a href="contact.html">Contact</a></nav>
+  </div></header>
+  <main id="main" tabindex="-1">
+    <section class="page-intro"><div class="wrap narrow">
+      <h1>Search the Quran and AEV</h1>
+      <p class="lede">Find a verse, phrase, chapter, footnote, appendix or study page in the Authorized English Version translated by Rashad Khalifa. Every result links back to the original source.</p>
+      <div class="search-panel">
+        <form id="search-form" role="search" aria-label="Search site content">
+          <label for="search-query">Verse reference or keywords</label>
+          <div class="search-input-row"><input id="search-query" type="search" maxlength="200" placeholder="e.g. 22:5 or resurrection" autocomplete="off" required><button class="button primary" type="submit" id="search-submit" disabled>Search</button></div>
+          <label for="search-scope">Search within</label>
+          <select id="search-scope">
+            <option value="all">All searchable content</option>
+            <option value="quran">Quran verses and suras</option>
+            <option value="footnote">AEV footnotes</option>
+            <option value="appendix">AEV appendices</option>
+            <option value="book">AEV front matter and index</option>
+            <option value="page">Website study pages</option>
+          </select>
+          <p id="search-hint" class="search-hint">Use a reference such as 17:36, words such as Submission, or a phrase in quotation marks. Multiple words must appear in the same searchable passage.</p>
+        </form>
+        <noscript><p>Interactive search needs JavaScript. You can still browse <a href="quran-chapters.html">all 114 suras</a>, <a href="aev-index.html">the AEV index</a> and <a href="appendices.html">all 38 appendices</a>.</p></noscript>
+      </div>
+    </div></section>
+    <div class="wrap narrow content">
+      <section aria-label="Search results">
+        <p id="search-status" role="status" aria-live="polite" class="search-status">Enter a reference or keyword to begin.</p>
+        <ul id="search-results" class="search-results"></ul>
+        <button class="button" id="search-more" type="button" hidden>Show more results</button>
+      </section>
+      <section class="search-browse">
+        <h2>Browse the sources directly</h2>
+        <div class="actions"><a class="button" href="quran-chapters.html">All 114 suras</a><a class="button" href="aev-index.html">AEV subject index</a><a class="button" href="appendices.html">All 38 appendices</a><a class="button" href="verification.html">Verify Code 19</a></div>
+        <p class="search-hint">This is a text-navigation tool. It searches the site's English AEV text, including numbered verses, unnumbered openings, footnotes, appendix prose, headings and captions, and selected pages. Image-only tables and large numeric blocks are not indexed. Search excerpts normalize whitespace and may be shortened; the linked source is the full text. It does not calculate word frequencies, look for new miracles, or interpret scripture. Your query is processed in your browser; no third-party search, AI service or analytics is used.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><div><strong>SubmitToGod.org</strong><p>Worship GOD Alone.</p></div><div class="footer-links"><a href="quran.html">Authorized English Version</a><a href="contact.html">Contact</a></div></div></footer>
+</body>
+</html>
