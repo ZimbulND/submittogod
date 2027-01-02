@@ -1,0 +1,958 @@
+{
+  "schema": 1,
+  "suite": "SubmitToGod.org AEV search (navigation only)",
+  "scope": "Numbered and unnumbered opening verses, continuation text, AEV footnotes, appendix headings/prose/captions, front matter, chapter names and site pages. No image OCR or large table/number-block search.",
+  "counts": {
+    "numberedVerses": 6234,
+    "unnumberedOpenings": 112,
+    "continuationRows": 6,
+    "suras": 114,
+    "appendices": 38,
+    "footnotes": 414
+  },
+  "chapters": [
+    [
+      1,
+      "The Key",
+      "Al-Fãtehah",
+      7
+    ],
+    [
+      2,
+      "The Heifer",
+      "Al-Baqarah",
+      286
+    ],
+    [
+      3,
+      "The Amramites",
+      "Ãli-’Imrãn",
+      200
+    ],
+    [
+      4,
+      "Women",
+      "Al-Nesã’",
+      176
+    ],
+    [
+      5,
+      "The Feast",
+      "Al-Mã’edah",
+      120
+    ],
+    [
+      6,
+      "Livestock",
+      "Al-An‘ãm",
+      165
+    ],
+    [
+      7,
+      "The Purgatory",
+      "Al-A‘arãf",
+      206
+    ],
+    [
+      8,
+      "The Spoils of War",
+      "Al-Anfãl",
+      75
+    ],
+    [
+      9,
+      "Ultimatum",
+      "Barã’ah",
+      127
+    ],
+    [
+      10,
+      "Jonah",
+      "Younus",
+      109
+    ],
+    [
+      11,
+      "Hood",
+      "Hûd",
+      123
+    ],
+    [
+      12,
+      "Joseph",
+      "Yousuf",
+      111
+    ],
+    [
+      13,
+      "Thunder",
+      "Al-Ra‘ad",
+      43
+    ],
+    [
+      14,
+      "Abraham",
+      "Ibrahîm",
+      52
+    ],
+    [
+      15,
+      "Al-Hijr Valley",
+      "Al-Hijr",
+      99
+    ],
+    [
+      16,
+      "The Bee",
+      "Al-Nahl",
+      128
+    ],
+    [
+      17,
+      "The Children of Israel",
+      "Banî Israel",
+      111
+    ],
+    [
+      18,
+      "The Cave",
+      "Al-Kahf",
+      110
+    ],
+    [
+      19,
+      "Mary",
+      "Maryam",
+      98
+    ],
+    [
+      20,
+      "T.H.",
+      "TãHã",
+      135
+    ],
+    [
+      21,
+      "The Prophets",
+      "Al-Anbyã’",
+      112
+    ],
+    [
+      22,
+      "Pilgrimage",
+      "Al-Hajj",
+      78
+    ],
+    [
+      23,
+      "The Believers",
+      "Al-Mu’minûn",
+      118
+    ],
+    [
+      24,
+      "Light",
+      "Al-Noor",
+      64
+    ],
+    [
+      25,
+      "The Statute Book",
+      "Al-Furqãn",
+      77
+    ],
+    [
+      26,
+      "The Poets",
+      "Al-Shu‘arã’",
+      227
+    ],
+    [
+      27,
+      "The Ant",
+      "Al-Naml",
+      93
+    ],
+    [
+      28,
+      "History",
+      "Al-Qasas",
+      88
+    ],
+    [
+      29,
+      "The Spider",
+      "Al-‘Ankaboot",
+      69
+    ],
+    [
+      30,
+      "The Romans",
+      "Al-Room",
+      60
+    ],
+    [
+      31,
+      "Luqmaan",
+      "Luqmãn",
+      34
+    ],
+    [
+      32,
+      "Prostration",
+      "Al-Sajdah",
+      30
+    ],
+    [
+      33,
+      "The Parties",
+      "Al-Ahzãb",
+      73
+    ],
+    [
+      34,
+      "Sheba",
+      "Saba’",
+      54
+    ],
+    [
+      35,
+      "Initiator",
+      "Faater",
+      45
+    ],
+    [
+      36,
+      "Y.S.",
+      "Yã Sîn",
+      83
+    ],
+    [
+      37,
+      "The Arrangers",
+      "Al-Sãffãt",
+      182
+    ],
+    [
+      38,
+      "S.",
+      "Saad",
+      88
+    ],
+    [
+      39,
+      "The Throngs",
+      "Al-Zumar",
+      75
+    ],
+    [
+      40,
+      "Forgiver",
+      "Ghãfer",
+      85
+    ],
+    [
+      41,
+      "Detailed",
+      "Fussilat",
+      54
+    ],
+    [
+      42,
+      "Consultation",
+      "Al-Shoorã",
+      53
+    ],
+    [
+      43,
+      "Ornaments",
+      "Al-Zukhruf",
+      89
+    ],
+    [
+      44,
+      "Smoke",
+      "Al-Dukhãn",
+      59
+    ],
+    [
+      45,
+      "Kneeling",
+      "Al-Jãtheyah",
+      37
+    ],
+    [
+      46,
+      "The Dunes",
+      "Al-Ahqãf",
+      35
+    ],
+    [
+      47,
+      "Muhammad",
+      "Muhammad",
+      38
+    ],
+    [
+      48,
+      "Victory",
+      "Al-Fatt-h",
+      29
+    ],
+    [
+      49,
+      "The Walls",
+      "Al-Hujurãt",
+      18
+    ],
+    [
+      50,
+      "Q.",
+      "Qãf",
+      45
+    ],
+    [
+      51,
+      "Drivers of the Winds",
+      "Al-Dhãreyãt",
+      60
+    ],
+    [
+      52,
+      "Mount Sinai",
+      "Al-Toor",
+      49
+    ],
+    [
+      53,
+      "The Stars",
+      "Al-Najm",
+      62
+    ],
+    [
+      54,
+      "The Moon",
+      "Al-Qamar",
+      55
+    ],
+    [
+      55,
+      "Most Gracious",
+      "Al-Rahmaan",
+      78
+    ],
+    [
+      56,
+      "The Inevitable",
+      "Al-Waaqe‘ah",
+      96
+    ],
+    [
+      57,
+      "Iron",
+      "Al-Hadeed",
+      29
+    ],
+    [
+      58,
+      "The Debate",
+      "Al-Mujaadalah",
+      22
+    ],
+    [
+      59,
+      "Exodus",
+      "Al-Hashr",
+      24
+    ],
+    [
+      60,
+      "The Test",
+      "Al-Mumtahanah",
+      13
+    ],
+    [
+      61,
+      "The Column",
+      "Al-Suff",
+      14
+    ],
+    [
+      62,
+      "Friday",
+      "Al-Jumu‘ah",
+      11
+    ],
+    [
+      63,
+      "The Hypocrites",
+      "Al-Munaafeqoon",
+      11
+    ],
+    [
+      64,
+      "Mutual Blaming",
+      "Al-Taghaabun",
+      18
+    ],
+    [
+      65,
+      "Divorce",
+      "Al-Talaaq",
+      12
+    ],
+    [
+      66,
+      "Prohibition",
+      "Al-Tahreem",
+      12
+    ],
+    [
+      67,
+      "Kingship",
+      "Al-Mulk",
+      30
+    ],
+    [
+      68,
+      "The Pen",
+      "Al-Qalam",
+      52
+    ],
+    [
+      69,
+      "Incontestable",
+      "Al-Haaqqah",
+      52
+    ],
+    [
+      70,
+      "The Heights",
+      "Al-Ma‘aarej",
+      44
+    ],
+    [
+      71,
+      "Noah",
+      "Noah",
+      28
+    ],
+    [
+      72,
+      "Jinns",
+      "Al-Jinn",
+      28
+    ],
+    [
+      73,
+      "Cloaked",
+      "Al-Muzzammil",
+      20
+    ],
+    [
+      74,
+      "The Hidden Secret",
+      "Al-Muddath-thir",
+      56
+    ],
+    [
+      75,
+      "Resurrection",
+      "Al-Qeyaamah",
+      40
+    ],
+    [
+      76,
+      "The Human",
+      "Al-Insaan",
+      31
+    ],
+    [
+      77,
+      "Dispatched",
+      "Al-Mursalaat",
+      50
+    ],
+    [
+      78,
+      "The Event",
+      "Al-Naba’",
+      40
+    ],
+    [
+      79,
+      "The Snatchers",
+      "Al-Naaze‘aat",
+      46
+    ],
+    [
+      80,
+      "He Frowned",
+      "‘Abasa",
+      42
+    ],
+    [
+      81,
+      "The Rolling",
+      "Al-Takweer",
+      29
+    ],
+    [
+      82,
+      "The Shattering",
+      "Al-Infitaar",
+      19
+    ],
+    [
+      83,
+      "The Cheaters",
+      "Al-Mutaffifeen",
+      36
+    ],
+    [
+      84,
+      "The Rupture",
+      "Al-Inshiqaaq",
+      25
+    ],
+    [
+      85,
+      "The Galaxies",
+      "Al-Burooj",
+      22
+    ],
+    [
+      86,
+      "The Bright Star",
+      "Al-Taareq",
+      17
+    ],
+    [
+      87,
+      "The Most High",
+      "Al-A‘alaa",
+      19
+    ],
+    [
+      88,
+      "Overwhelming",
+      "Al-Ghaasheyah",
+      26
+    ],
+    [
+      89,
+      "Dawn",
+      "Al-Fajr",
+      30
+    ],
+    [
+      90,
+      "The Town",
+      "Al-Balad",
+      20
+    ],
+    [
+      91,
+      "The Sun",
+      "Al-Shams",
+      15
+    ],
+    [
+      92,
+      "The Night",
+      "Al-Layl",
+      21
+    ],
+    [
+      93,
+      "The Forenoon",
+      "Al-Duhaa",
+      11
+    ],
+    [
+      94,
+      "Cooling the Temper",
+      "Al-Sharrhh",
+      8
+    ],
+    [
+      95,
+      "The Fig",
+      "Al-Teen",
+      8
+    ],
+    [
+      96,
+      "The Embryo",
+      "Al-‘Alaq",
+      19
+    ],
+    [
+      97,
+      "Destiny",
+      "Al-Qadr",
+      5
+    ],
+    [
+      98,
+      "Proof",
+      "Al-Bayyinah",
+      8
+    ],
+    [
+      99,
+      "The Quake",
+      "Al-Zalzalah",
+      8
+    ],
+    [
+      100,
+      "The Gallopers",
+      "Al-‘Aadeyaat",
+      11
+    ],
+    [
+      101,
+      "The Shocker",
+      "Al-Qaare‘ah",
+      11
+    ],
+    [
+      102,
+      "Hoarding",
+      "Al-Takaathur",
+      8
+    ],
+    [
+      103,
+      "The Afternoon",
+      "Al-‘Asr",
+      3
+    ],
+    [
+      104,
+      "The Backbiter",
+      "Al-Humazah",
+      9
+    ],
+    [
+      105,
+      "The Elephant",
+      "Al-Feel",
+      5
+    ],
+    [
+      106,
+      "Quraish Tribe",
+      "Quraish",
+      4
+    ],
+    [
+      107,
+      "Charity",
+      "Al-Maa‘oon",
+      7
+    ],
+    [
+      108,
+      "Bounty",
+      "Al-Kawthar",
+      3
+    ],
+    [
+      109,
+      "The Disbelievers",
+      "Al-Kaaferoon",
+      6
+    ],
+    [
+      110,
+      "Triumph",
+      "Al-Nassr",
+      3
+    ],
+    [
+      111,
+      "Thorns",
+      "Al-Masad",
+      5
+    ],
+    [
+      112,
+      "Absoluteness",
+      "Al-Ikhlaas",
+      4
+    ],
+    [
+      113,
+      "Daybreak",
+      "Al-Falaq",
+      5
+    ],
+    [
+      114,
+      "People",
+      "Al-Naas",
+      6
+    ]
+  ],
+  "sources": {
+    "aev-index.html": "2e93381350e998f91c959a9ac81712d7e4e9b4189712b6851c94424776fe20d5",
+    "appendices.html": "6bd6521275e6e0d29c8c172940ce74f5c1b4d094997dc01156727585d12f8ecc",
+    "appendix-001.html": "11f58a2baf399201cf815205dde88c036e6892168201a0d2f5b2768ee67e4cce",
+    "appendix-002.html": "d2b8597749c282773c0e811d91b4eafece697097421db15136542822ffbb449a",
+    "appendix-003.html": "bc430e1c23a4024b72eae169732df8a16df65e37c80b900580bd0aaedfc3bc78",
+    "appendix-004.html": "09303018f7e5bd99d0abd96bf6b2a691a16e53ca6464e71b5cda2333fbf0d5b9",
+    "appendix-005.html": "a9b617b7443f1dfdc9284e50390dbd5c28123a3cf6865162b85dcb0390ec1f71",
+    "appendix-006.html": "21d415caefeb9e84d6447de0296f58060c09cd1b22f0ec85674df4d15eaecc8e",
+    "appendix-007.html": "e4ef255d346a1653c9f28eca15cdb9fb3f644c17bb8068cbf4bb39b0f8861326",
+    "appendix-008.html": "11ccf1ea3e7819decd6593f51f3fe11ce91184171a523abe7f430ca4dad633e0",
+    "appendix-009.html": "70c0a650c6ad9dcafc8ccf7931aeae9d9187c2eeb83df6846e8ccaa9c4078e3d",
+    "appendix-010.html": "8f0a893b93aff87d80bd0591b78b36e0e5a7edde35975e2c7f1b9d5cb38ffd76",
+    "appendix-011.html": "841417ee7ba0ac9bc179dca88f22675ebad574c7cb776b99b7d2145e1a7a9f66",
+    "appendix-012.html": "5476c7cb14959e5e4e18f8c1ccde83840cbdd4c12de764e735fb8b31388400ea",
+    "appendix-013.html": "0e6074961adbdd1143020db9009a4847d37de97abacb8e7868e15d8391984017",
+    "appendix-014.html": "dad28453a40e31e2d39dedc59e44f66ef55bc35b23648f5166283527c74650cf",
+    "appendix-015.html": "b5f3a68eb24f32e7da0fcafcf39f370ce7f3647ffa124ac85b9c8078f1dc2662",
+    "appendix-016.html": "a2703055870f3e00f7e5054edaa5e3ae6196a640d9d2d7782e282bde436d267f",
+    "appendix-017.html": "94043bb0477bfbed21e362cbcd6ccddaf6962742f416bda898c55298ea51209d",
+    "appendix-018.html": "60b26117ee3931b0464af3b1759623f9d11867ab9817e6c150e4b805edfe1845",
+    "appendix-019.html": "38a71432972f2bd2315f2a8a351972dd2c60572b148416abb018e1b544de449e",
+    "appendix-020.html": "35a6a29dc92ee38543dd37b0bca4fc6ad0a023c5cfb66177108d1fafc07f2eb1",
+    "appendix-021.html": "4743f797241e3f568e9081b6fd34e9b207be831570656e478a9ec97384f19a2b",
+    "appendix-022.html": "d07eedc9af8eec3718638e79c5e971c849629551609e5bb3a306b6f02a581474",
+    "appendix-023.html": "ed4fb40847768109509857606fe4e2166e0ea6c7752818720e5ce59c8e32b521",
+    "appendix-024.html": "531c0fa3c8d03b69f9884a10bffef9ff53c00205eec0ce80f45298bc5d977c44",
+    "appendix-025.html": "cf6e94f4edb33c8479eb28b1a35dbd9a6110450e8bdda2fc2d44cd4e230e5a2f",
+    "appendix-026.html": "9c494c07dc3c4b1ab226a8c609bc67744a17cedb53a587dbdf4cb02434ed32db",
+    "appendix-027.html": "201c74937593ec43746afdbd47b930342fb38909079acbe85d9d8a86df52c8a8",
+    "appendix-028.html": "53688b0dc2545f0c515debaf594d784ca7d461088fab9cb5ccc787a30d0f58ad",
+    "appendix-029.html": "3c8f8a87205e0b512d96ab4d926e2fdf329d0fe39b23af4eb1ea0149dc8399e1",
+    "appendix-030.html": "bd01235374462fa10572adafe06675638d25f83256a8854a1be141fed4bc8687",
+    "appendix-031.html": "1b5e63b777d1ad111cfface4b8f35d9d8d452ba9dd77a7cfc286ac2c4318b0c3",
+    "appendix-032.html": "cf6249b7181de4df713f642ba4983b4b2bfec51f7daead971ebb0443da16ffaa",
+    "appendix-033.html": "380101a9520e52be494db1a1263a4e08454e822c56681a1aaf64d8fc974dda68",
+    "appendix-034.html": "3869faf8a3f09de8588b91b1782443ec8f64f6f2e5244a683ddd813834a5efce",
+    "appendix-035.html": "1983cfbc7fd95f8be1fa39df98ebe3ce717d60a0f40feadd25c60957cff5d676",
+    "appendix-036.html": "0fdf12a8edb2fb0c68749379d36516e98c942cf3f27b59118000c28abc6cdd9a",
+    "appendix-037.html": "ff8a47e30d665fb504d5142eed04299696e4b15616e20cf444bebdae99b44a48",
+    "appendix-038.html": "1462d4dbdb5f1cb899b1a6e21f99ab16011db3c8492169d902782655d7063d52",
+    "contact.html": "ec588a2ffeffc7a87e1a631a3d9826ffccb590295dadb931504898d2bc93bb28",
+    "evidence.html": "a4fc7398911758d0a7d2a84e28134c3e570253d1a4d60b1bcffd45ec7c896b06",
+    "index.html": "3463770eebfa5680b6b25e681cd200a4430c4462fb3c2fe5300d6819f0ae4b84",
+    "introduction.html": "1755e7034ae4f57ed01afdd93c1879a60c07f353b65c9868883c18c0c32a6fe0",
+    "preface.html": "39cf9701904df347793f87b5892c7089283250cec8147385cc37cd5561336cb3",
+    "proclaiming-one-unified-religion.html": "bb68a65e9dd1395826d9af5f802d17f88e93adbf764b4c800c5afe6095db9a18",
+    "quran-chapters.html": "800f48167ba5f48b1cd81aabb2b6d4911de0319842316929530a22616b651aa8",
+    "quran.html": "f517940b7c84712d1e7453fc26982228017cd12ea81cd537e2eeac07c52fa853",
+    "start-here.html": "f1d2de5a49154300b93ed32bb634efb13f37a44c341e9ba1af0e3c890052a540",
+    "sura-001.html": "0dfe9afe13c7cc99f414edd6f91a777ea349a2737c8d06c362412c842944fb39",
+    "sura-002.html": "5ea36136be2fe42772a5ca35e00ea20717d32cba08148d35a12eb08f9b1f64c1",
+    "sura-003.html": "efdca0ba45184d58f9b227e403d60c5d9d94686fc18a62da754316a265fa21b2",
+    "sura-004.html": "d786f92398adee185ddc6e3350ffd424e734dca9f028fa97e3f2942fdcbfaba8",
+    "sura-005.html": "9be5d6dfa81f1f1a9f5d4abe5a0121c4c6b2bde6380d03c20ebfa690c7125402",
+    "sura-006.html": "5b1295527d237b3fa4a427790e4a0919e98261e25374a4d0de2592dad783cbf4",
+    "sura-007.html": "f469a1494265139a9813ce603cb929240ea72b3be1044578dad47faad0f096ab",
+    "sura-008.html": "690fb136cd902eebf776dfeb039bdf30bb11cbffa67c25c8ab9228a8512d70ec",
+    "sura-009.html": "33b58600b4e329e4e0ca98d10f1d0fbe8cea367802fc907a8efda3b037a91f1a",
+    "sura-010.html": "b0498d91473ff638a55e648b2bf4055aa45f8921841e846635591dd6466f6f7b",
+    "sura-011.html": "f3157bb0c9d87b1f5d9cb7d9e19392f585c71919379e2a0d676789cf227f00a9",
+    "sura-012.html": "b98182e8676588d4698798b9fe8c58cfa42c13d633e05b18c0a882e1e6c90329",
+    "sura-013.html": "e39eed3f95c7f6d6646615784fd680067ee178bc837dd3144ee5a77e9a493565",
+    "sura-014.html": "da481b9f94c52dd22731ac64cf799acad3a3579646adadb8418feeb5689f90f3",
+    "sura-015.html": "28f38e38b167e69b62d767d229e4a945fb038d4aa6bd8827b80762bbabf46777",
+    "sura-016.html": "ef1444085e3f6b207c0c38aea012bb32465f1618056521fc4c4f3e4b8c207ffd",
+    "sura-017.html": "8efe9dae63b4c9219dac4ac387feab3932e8e4b33e3a1cdec70ddf3eaff3f34c",
+    "sura-018.html": "304848dd07b7e279e7f242fd39845c69b88b4e6c0ae351de2acee0cb54330ac5",
+    "sura-019.html": "785d420d1311c0a03cfc2ce0d1664614e7fde83e1a50be442d709ee9de129f8f",
+    "sura-020.html": "5b60f234a8e99c22e273e301ca67a00a547fe60b454db92da04ae14233c32a5f",
+    "sura-021.html": "1e21deaa46c8ac9b3d2bb7aeefb35fcb3cd3c80ac31329c984d7bdc3f142aa8a",
+    "sura-022.html": "739644f1a8a920e9cd6d8e00edbc11d26f0b669932fd6677152a39be835bcd90",
+    "sura-023.html": "ef2a1e866c9c8fd858a9b17b7c4a802ad4eb27cfea30b4733edb9199f767e4e0",
+    "sura-024.html": "ef7023a321cdade02f0a0163ab46aeb480280017005250a3f0edff4252184221",
+    "sura-025.html": "e2b76f84b8eb9fb199f1e41defa9dc2d8504bd93ef1ed84e92af9e884e571a4f",
+    "sura-026.html": "98df7c222cc62c54841d4eddb7dea8a8662be0e63fbf0d654e28874529cf0e94",
+    "sura-027.html": "9e1b86b0e43a235fd0abfbc85615cd4eeef8cfb2ad9c0898dc7454eed6d43f12",
+    "sura-028.html": "135abaf3a7913806c6805324a8a087d9db748aa31dadd252b6847c5f1a0586be",
+    "sura-029.html": "d2a7261323fdad2685cf0da9bf210d9a53569535404c90b119d99efb3483361c",
+    "sura-030.html": "318ad1132e6299a15233b7427aa3b387a295ee44c5f9c7d7e3fa6e62865ac8d9",
+    "sura-031.html": "63219a819fb220dac5087772e64865abc23b09025751b1a74302535a2d7f13de",
+    "sura-032.html": "7608d18d5df98082b5c6e874d4bf1ed96a71fae17d737115084f03834fb849db",
+    "sura-033.html": "1683eca9c90a29e239d9fe82b43c1269a67c6ad2618e0b5f06c178ad749eb2f4",
+    "sura-034.html": "3df026b9cc42260878753e0679e27b6a29fb80b619ee06f82e03cdbb063af005",
+    "sura-035.html": "83080793eb0532d6bd89303ce8a847ba5ac6c594f760afeff36a22644304a3ca",
+    "sura-036.html": "4ea01add19d22fd5723a1c49ce3de25875cab82bef2b44d90cb54f51cce84383",
+    "sura-037.html": "ad1e47b013666b8f1e4e45f15fe1b2e6eee5c9c094ad9763883a34d711d1f9cc",
+    "sura-038.html": "825fa06ebb060f52de90a98425d981addd211d64dac2265c3a7b4c6474216a96",
+    "sura-039.html": "f5703ff87bab975603cbb290df0c9645eec760a2a4ab08e1b2d92a1bea9212a7",
+    "sura-040.html": "3b5417d42d08a2d459cc761b85c66356052290a5beb1e113f310fd5501083189",
+    "sura-041.html": "8e7d5295223c1fa8063a81e1a287d01c8f4c9569b03dc0ff24c0231aebc25e1e",
+    "sura-042.html": "06d1050a87127b546b2161a1b12253d6299786765a123b75fc5612f2b4cb16e7",
+    "sura-043.html": "f78401bb84fe3eb27d707eb86c867982e2de7dca08ff288699c594eb2acb99e5",
+    "sura-044.html": "525b5f9c5e7b5876134c907f0b2071c9efa9c291b4c2cca8e4a79f42c546c2f5",
+    "sura-045.html": "9e5d00a9790ff983b9c261a36de8b35c8d8c23a6b8a04c4bbf2348cbd7ef9783",
+    "sura-046.html": "952205fb5d45199d2009f1b023b5227b8872bc894b439abaf43185bc4390539c",
+    "sura-047.html": "7dc482c5263fe11113a8e550e62ec59ef1498449168264297c535d3f5ea05df5",
+    "sura-048.html": "e2ebdc850d9bcb2392de42e5c04610493493dabfeb8d1099a9907fd1c4191998",
+    "sura-049.html": "2968bc29ed5f48aa32d273b4f3584e975a88f2ca5b5723656b9d99eba5baf588",
+    "sura-050.html": "2cfeda8dcb24984d77776d8ee8c396c83401ada2abd23662a0bcd49cecaa5760",
+    "sura-051.html": "307150b4e772e0659dbb3702e92eba80f09fd7be79454fa81c45333edd0aa728",
+    "sura-052.html": "c769b1d409f17237b66e4d2e351004114dcdd1e0d8f3cf8d137cc1cb3e9697cf",
+    "sura-053.html": "4d38b9bdace8cfce418551f5e3978d8802e4c92900144cb20347ac6a383ffbcf",
+    "sura-054.html": "a7f539dc138a1e14abd399689225eb726addaf651531538103b7f6783c635a2a",
+    "sura-055.html": "22f11977ae05c39f1744f5351c37670fb9dc7ffefb7a7cf7fed1a1f0b2d44e38",
+    "sura-056.html": "30f8b4b17560e537ecce51610b431b8e4986fd203936ba291259cbf6051086b5",
+    "sura-057.html": "8ffadc1e9b7ca91d2e0dca94e6c9c25b7f5ab5e6d2028bc50d457ec5c8f09c66",
+    "sura-058.html": "135d464e98a7fe75d8d4cc57af9fe4eb03b1e3eb340375ff5f919aacb1f1a6b2",
+    "sura-059.html": "76a1f127619bedf70aa2b369e5c8983ebe5382b9ff4b959003526accb611f6da",
+    "sura-060.html": "b50f68a3ff8dbb9817d42a989a81a63432faf21a3cf31965d81be5bc7405682d",
+    "sura-061.html": "e7e9c303e27e301b7f5b73641853fb7777196f46c3481e2b91de4b86a9066eac",
+    "sura-062.html": "1873dd74e68c5430f529df529ba517e77f776e5b8e7234ff29b3c3bd628c50fc",
+    "sura-063.html": "b76937c30aa925ad7a74e0483d8139c2ae7827057d9401ef6edd22658fa506e4",
+    "sura-064.html": "3ff35fb755bf625a16108b3d7e8687abdb3d3936e5b25ec5926743737dd030f9",
+    "sura-065.html": "ea9cf06d14775ed32efe9e657ec629d50bf49d8b500d1131e145c3b85eb3ee0f",
+    "sura-066.html": "10ee45a595ad85ab14e26aff6d23c1d3a9c482454c20107c452bf216e12600b7",
+    "sura-067.html": "9547f756cbf73afdde1b992bdff49af0f840ac0b5fe3c70a3ddeb7f713c8f0fa",
+    "sura-068.html": "278ed34d26680a0ec5a757adf752a24391dad47be86616c19ed2acfc62b07a1b",
+    "sura-069.html": "505e503bf4db2498ebe0df8854a022f1704a1f88a8a62348ba26b525d6a0df26",
+    "sura-070.html": "e16aa6a3af4ce2c6b95ed5987a56d0a589cca0d91f3ee24b99371478d2a3bc05",
+    "sura-071.html": "0fb38c995d68102d540726f90f54241600866dfe2d0e9545d9fa0bfcfe06e083",
+    "sura-072.html": "bc1ca2a2da807701128cb2bb8da7a5cf940eff7eb607c02491dfb68e634673f5",
+    "sura-073.html": "0314e3cb1dda8ee429ab5e40985b4616aa28e888c9a9b9a482b645032979c9af",
+    "sura-074.html": "bf6c9c79d67c3745aeb67bd46600083f918f44a9edcfb49eb8fd8090d5847410",
+    "sura-075.html": "4bd7a38723ebec6a0025255cbf7dbc75bd0f3c3aeed6635a4cbd5418f564c57b",
+    "sura-076.html": "84cc21877f406510e988df67eeb15f94e572c93e4659f695c8c6b2b9ea3cf1bc",
+    "sura-077.html": "ade2bf1449be73c80f8b76318d7d1246924c5c621678c25b7af192c77b7025fb",
+    "sura-078.html": "d460861e180a5148d359dc653291ec672fa9a320b6c8cda4dc514baf2cf5bafd",
+    "sura-079.html": "a4c92211144ef3e22c7edde0f2653a906697bbb5fa133b2c51140e5110f8b762",
+    "sura-080.html": "eb8bbcae140135b3d440a6d4271b33abe5861646f726cc6a39f1c667a97c10a2",
+    "sura-081.html": "50249728cd864c6b1413bb6ceb767c914443a171bcde3822f7ecfce2094957d4",
+    "sura-082.html": "f488361c21d3680948029e9658fbc8a58663d23efb88ebf1d49b3e181bb12cba",
+    "sura-083.html": "fb66281b0981ea7bcdb572216a1d6ad93a17019d250df8adaf62737fe39a9da0",
+    "sura-084.html": "0b8b4d3a05b850ac67aa510d4797d11258996ffb8808858c9f29b14c5b716ff6",
+    "sura-085.html": "35fc90553463c1ec06d38e136d6d30cbc7bb68dc7bff322678f2a29e21897494",
+    "sura-086.html": "30a683f727cea4963c6249851350572064877446602069612b38faa19ba650ab",
+    "sura-087.html": "b72bb4f8e3b4f3ed3c9cc156a83c395fabe21e4f018a4e153388a8ad0fe3d625",
+    "sura-088.html": "0b257b9966f8d3a15e5ca34dd6283f890004b9ddbeea501de817965aeab083b5",
+    "sura-089.html": "4f49c0a5a1d7ba231de37c4b7727313289a7439302b98b5327a9b256164f7be3",
+    "sura-090.html": "65d2f1207f8752aea84d763cf9e2cfd16ecc382c6f2e4f275880829037af2dc8",
+    "sura-091.html": "c417a3f2cd46524c1f1019358c7e243c857f8b2502f32eca974cd9bbebbfaa16",
+    "sura-092.html": "b3b7ade11ec97c87dc15f90094f09d0b46235be5222d74f79e34dcb48754e7b0",
+    "sura-093.html": "1a541397f240576fcf4075d83bf2e2d1569bbf31fee11fe5c3de595973cb8a24",
+    "sura-094.html": "bcfaa3308278a2b777faefc229b8cd18636c9bbe8e6194853062191063451513",
+    "sura-095.html": "8f6474549ecdc6ca7c846b41b79ad1c3501b44b5792363222a1f4882dd1f37f5",
+    "sura-096.html": "6d0b460405d0a1239f6decd79e5a9239f54bff3a63c968ea9cb909596d9631cb",
+    "sura-097.html": "373b21a3a9418835a85eb168dc68cf50539c61c7d9f680d78edcd37e370d85fa",
+    "sura-098.html": "ee34d09f79ba1a4ecf971a069eee377da462317917bb788dd75f5f1f2428a092",
+    "sura-099.html": "2ae4fd599107e9bee83dc28185d7213e673a96c03ba27b9ca98b460b6a276c9c",
+    "sura-100.html": "780cd7392e24226c504b7c2a43602dc137be1db7227b0c201b3c179bbc3b7d38",
+    "sura-101.html": "72226d0060acf0ccaf4beef992c6f580350bbfcbb1b9b674b389b68438614eb6",
+    "sura-102.html": "e1f4052643b0636aa3ccec7f4697ecd38f44dd490e5005aaf1282c7dc7535623",
+    "sura-103.html": "cf7c2b048e5223272aa345a9d313efa1f524107b2ce4cb0a0b8bd18fbcf77ac5",
+    "sura-104.html": "343d7ac47189a05d675b5822541de4388cc152b2b11a63e803f30e95b9b066e6",
+    "sura-105.html": "585a1d09c7f7774aed264cbd09687554ca91f45b340b41cf056523f2c0cd28dc",
+    "sura-106.html": "5304321113dec45a0f3fccdfc10a3b87a4cfceb32d4eec87f7665d03a1c677a4",
+    "sura-107.html": "252c039d6c30a7cef8366c6d72cd0b4fbdc44a33ab9709e9aff9c57f964ffc57",
+    "sura-108.html": "2154158504e7d42c67bc69845d76c7ec170a10498422261092c11ea33b391fe3",
+    "sura-109.html": "1c36c508012d7e25deefa3c60b00dde18d705ea1266ee6aaba9022eb218a617b",
+    "sura-110.html": "694273ad0ba0bbdbb7f2f59a97523109aa20adf1412dbf5b90dfd060eb7259c8",
+    "sura-111.html": "c821d8aa2a6730efb90bd2bca6ee4df9382ab95cc9e4b5a837a969dc80497bb4",
+    "sura-112.html": "76efd06a29ff67df33ad71fdabbf5f93d009a42d992621e33fd43e17077b4ffb",
+    "sura-113.html": "49e4e8eff0f3d3754eecc682e43ea78cc248ca6cfed3df754763c68a53f82ce7",
+    "sura-114.html": "f5b29b48eeae29bd75ed35dad148113d655f6138494939c63d5cf61e9668f6d2",
+    "verification-register.html": "577424733fac155a94dcb5c985e7fd241010720c509ff6d23c487d0e214f84e9",
+    "verification.html": "2126d77c9c478621dd688fdf9883fc821f541a6d5f4ebe48c9631f7aae80dba8"
+  },
+  "shards": [
+    {
+      "kind": "verse",
+      "file": "verse-01.json",
+      "count": 646,
+      "sha256": "79a6a7844463949c82f21b66f98e198f0ebec62fc52612fcb837ed2bf643d44e"
+    },
+    {
+      "kind": "verse",
+      "file": "verse-02.json",
+      "count": 666,
+      "sha256": "c5b2da0bfd92c2ead5d7eba5bb548db0cce2f638b9218e23514a7de25be7d870"
+    },
+    {
+      "kind": "verse",
+      "file": "verse-03.json",
+      "count": 807,
+      "sha256": "14f51bab4d1b376031945005e6e890db4b8ab0a2f28bd7222ae034d795ccc68a"
+    },
+    {
+      "kind": "verse",
+      "file": "verse-04.json",
+      "count": 997,
+      "sha256": "27cf5a5f5581dab037f97984bfadb69fb5060db5ff2c3f3599f6136658e186c9"
+    },
+    {
+      "kind": "verse",
+      "file": "verse-05.json",
+      "count": 960,
+      "sha256": "a843e4eb7062809f2ad03512c6ada4d5c203e32c0dcdad86e54b25eaf19d7d23"
+    },
+    {
+      "kind": "verse",
+      "file": "verse-06.json",
+      "count": 1039,
+      "sha256": "26b6621cf789ec347c62c5c3d63be3f1cac4573302126904971fc30c98b96071"
+    },
+    {
+      "kind": "verse",
+      "file": "verse-07.json",
+      "count": 1119,
+      "sha256": "41c2e072d1a8e44abaf7012fe97b73367d61bd46d4231cc8e48f2ae255c7b3e3"
+    },
+    {
+      "kind": "opening",
+      "file": "opening-01.json",
+      "count": 112,
+      "sha256": "716daf5508ded427e325c9a809d29d3337b312297d0db790d9ec7a3c6476beaf"
+    },
+    {
+      "kind": "chapter",
+      "file": "chapter-01.json",
+      "count": 114,
+      "sha256": "1c1e4274d3be9d2142a379bb7905af331d60372d001b1bbb040fd477b503341e"
+    },
+    {
+      "kind": "footnote",
+      "file": "footnote-01.json",
+      "count": 414,
+      "sha256": "e598d8ed42a4254d384f0dba4e345dbf791c969355055323acf45f0ca2ec69b5"
+    },
+    {
+      "kind": "appendix",
+      "file": "appendix-01.json",
+      "count": 611,
+      "sha256": "93f6b09675d29697d2ecdf971c3167b9800fc87fbfdd5fc1c02095b44f9c18f6"
+    },
+    {
+      "kind": "appendix",
+      "file": "appendix-02.json",
+      "count": 446,
+      "sha256": "72f65e964ab2382b0d5206cc504c78a9d23406cbaba5424c1211256ef7af55a2"
+    },
+    {
+      "kind": "book",
+      "file": "book-01.json",
+      "count": 1010,
+      "sha256": "819f12e6c945540f1661c854aef95c2e667f490bd266d42f02d7bd16de6a2223"
+    },
+    {
+      "kind": "book",
+      "file": "book-02.json",
+      "count": 828,
+      "sha256": "8c945234e20eb68e249f44944768f722eebe13d825d8ed7425afd7bfcf6071a4"
+    },
+    {
+      "kind": "page",
+      "file": "page-01.json",
+      "count": 281,
+      "sha256": "7cc6e2ba136bfa58762f43cadb3fee33b0620d9670403ab71afec86d4b6a7b6d"
+    }
+  ]
+}
